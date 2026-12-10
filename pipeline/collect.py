@@ -59,8 +59,9 @@ HN_DELAY = 1.1        # ≤ 1 req/s
 GH_DELAY = 1.0        # 60/h unauth ≈ 1/min; auth 5000/h
 EPSS_DELAY = 1.0
 
-# History: 60 weeks, fetched in monthly chunks
+# History: 60 weeks for full run; 12 weeks for --quick on-demand refresh
 HISTORY_WEEKS = 60
+HISTORY_WEEKS_QUICK = 12
 
 
 # ---------------------------------------------------------------------------
@@ -124,8 +125,8 @@ def _flag_text(text: str) -> list[str]:
 # ---------------------------------------------------------------------------
 
 def _retry_get(url: str, params: dict | None = None, headers: dict | None = None,
-               timeout: int = 20) -> requests.Response:
-    @retry(stop=stop_after_attempt(4), wait=wait_exponential(multiplier=1, min=2, max=30))
+               timeout: int = 20, max_attempts: int = 4) -> requests.Response:
+    @retry(stop=stop_after_attempt(max_attempts), wait=wait_exponential(multiplier=1, min=2, max=30))
     def _get() -> requests.Response:
         resp = requests.get(url, params=params, headers=headers, timeout=timeout)
         resp.raise_for_status()
@@ -166,10 +167,10 @@ def _arxiv_date_range(weeks_back: int) -> tuple[str, str]:
 
 
 def fetch_arxiv(theme: dict[str, Any], config: dict[str, Any],
-                dry_run: bool = False) -> list[dict[str, Any]]:
+                dry_run: bool = False, quick: bool = False) -> list[dict[str, Any]]:
     """
-    Fetch arXiv papers for a theme over the full history window (60 weeks),
-    in monthly chunks (≈4-week slices) to respect rate limits.
+    Fetch arXiv papers for a theme over the history window, in monthly chunks.
+    quick=True uses a 12-week window (3 chunks) for fast on-demand refresh.
     Returns list of item dicts.
     """
     items: list[dict[str, Any]] = []
@@ -188,12 +189,13 @@ def fetch_arxiv(theme: dict[str, Any], config: dict[str, Any],
                            "https://arxiv.org/abs/0000.00000",
                            datetime.now(tz=timezone.utc).date().isoformat())]
 
-    # Fetch in ~4-week chunks over 60 weeks
+    # Fetch in ~4-week chunks over the history window
+    history_weeks = HISTORY_WEEKS_QUICK if quick else HISTORY_WEEKS
     chunk_weeks = 4
-    total_chunks = HISTORY_WEEKS // chunk_weeks
+    total_chunks = history_weeks // chunk_weeks
 
     for chunk_idx in range(total_chunks):
-        weeks_end = HISTORY_WEEKS - chunk_idx * chunk_weeks
+        weeks_end = history_weeks - chunk_idx * chunk_weeks
         weeks_start = weeks_end - chunk_weeks
         end_dt = datetime.now(tz=timezone.utc) - timedelta(weeks=weeks_start)
         start_dt = datetime.now(tz=timezone.utc) - timedelta(weeks=weeks_end)
@@ -210,11 +212,17 @@ def fetch_arxiv(theme: dict[str, Any], config: dict[str, Any],
             "sortOrder": "descending",
         }
 
+        # In quick mode: 1 attempt, 10s HTTP timeout, 1s sleep — so a fully down arXiv
+        # costs at most 3 chunks × 6 themes × 11s = 198s. Still within the 300s budget.
+        arxiv_attempts = 1 if quick else 4
+        arxiv_http_timeout = 10 if quick else 20
+        arxiv_sleep = 1.0 if quick else ARXIV_DELAY
         try:
-            resp = _retry_get(ARXIV_API, params=params)
+            resp = _retry_get(ARXIV_API, params=params,
+                              timeout=arxiv_http_timeout, max_attempts=arxiv_attempts)
         except Exception as exc:
             print(f"[arXiv] chunk {chunk_idx+1}/{total_chunks} failed: {exc}", file=sys.stderr)
-            time.sleep(ARXIV_DELAY)
+            time.sleep(arxiv_sleep)
             continue
 
         # arXiv returns Atom XML — parse with minimal regex to avoid lxml dep
@@ -249,8 +257,8 @@ _hn_cache: dict[str, Any] = {}
 
 
 def fetch_hn(theme: dict[str, Any], config: dict[str, Any],
-             dry_run: bool = False) -> list[dict[str, Any]]:
-    """Fetch HN stories for a theme over 60 weeks."""
+             dry_run: bool = False, quick: bool = False) -> list[dict[str, Any]]:
+    """Fetch HN stories for a theme. quick=True uses a 12-week window."""
     items: list[dict[str, Any]] = []
     attack_re = _build_pattern(theme["attack_keywords"])
     defence_re = _build_pattern(theme["defence_keywords"])
@@ -263,7 +271,8 @@ def fetch_hn(theme: dict[str, Any], config: dict[str, Any],
                            f"https://news.ycombinator.com/item?id=99999",
                            datetime.now(tz=timezone.utc).date().isoformat())]
 
-    cutoff = datetime.now(tz=timezone.utc) - timedelta(weeks=HISTORY_WEEKS)
+    history_weeks = HISTORY_WEEKS_QUICK if quick else HISTORY_WEEKS
+    cutoff = datetime.now(tz=timezone.utc) - timedelta(weeks=history_weeks)
     cutoff_ts = int(cutoff.timestamp())
 
     for kw in all_keywords:
@@ -478,6 +487,9 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Collect AI threat data for all themes.")
     parser.add_argument("--dry-run", action="store_true",
                         help="Return synthetic items to verify plumbing; no real HTTP calls.")
+    parser.add_argument("--quick", action="store_true",
+                        help="Fetch only the last 12 weeks (3 arXiv chunks). "
+                             "Faster for on-demand refresh; use full run for daily CI.")
     parser.add_argument("--config", default=str(CONFIG_PATH),
                         help="Path to themes.yaml config file.")
     args = parser.parse_args()
@@ -485,22 +497,26 @@ def main() -> None:
     config = load_config(Path(args.config))
     themes = config["themes"]
     dry_run: bool = args.dry_run
+    quick: bool = args.quick
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)
 
     all_items: list[dict[str, Any]] = []
 
+    if quick:
+        print(f"[collect] Quick mode: fetching last {HISTORY_WEEKS_QUICK} weeks only")
+
     # --- arXiv (zone 1) ---
     print("[collect] Fetching arXiv...")
     for theme in themes:
-        items = fetch_arxiv(theme, config, dry_run=dry_run)
+        items = fetch_arxiv(theme, config, dry_run=dry_run, quick=quick)
         all_items.extend(items)
         print(f"  {theme['id']}: {len(items)} arXiv items")
 
     # --- Hacker News (zone 2) ---
     print("[collect] Fetching Hacker News...")
     for theme in themes:
-        items = fetch_hn(theme, config, dry_run=dry_run)
+        items = fetch_hn(theme, config, dry_run=dry_run, quick=quick)
         all_items.extend(items)
         print(f"  {theme['id']}: {len(items)} HN items")
 
@@ -529,10 +545,15 @@ def main() -> None:
     print(f"[collect] Wrote {EPSS_FILE}")
 
     # Write items to data/items.jsonl
+    # Even if some sources failed we still write what we have so analyse.py can proceed
     with open(ITEMS_FILE, "w") as f:
         for item in all_items:
             f.write(json.dumps(item) + "\n")
     print(f"[collect] Wrote {len(all_items)} items → {ITEMS_FILE}")
+    if not all_items:
+        print("[collect] WARNING: No items collected from any source — "
+              "data.json will not be updated.", file=sys.stderr)
+        # Exit 0 so the pipeline does not error; analyse.py will guard against empty input
 
 
 if __name__ == "__main__":

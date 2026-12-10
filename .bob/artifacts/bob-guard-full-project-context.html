@@ -1,0 +1,318 @@
+
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>BOB Guard — Full Project Context</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "Segoe UI", system-ui, sans-serif; font-size: 14px; line-height: 1.6; background: #ffffff; color: #1f2328; padding: 32px 24px; }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  h1 { font-size: 22px; font-weight: 700; margin-bottom: 4px; }
+  h2 { font-size: 16px; font-weight: 600; margin: 28px 0 8px; border-bottom: 1px solid #e5e7eb; padding-bottom: 4px; }
+  h3 { font-size: 13px; font-weight: 600; margin: 16px 0 6px; color: #57606a; text-transform: uppercase; letter-spacing: 0.04em; }
+  p { margin-bottom: 10px; }
+  ul, ol { padding-left: 20px; margin-bottom: 10px; }
+  li { margin-bottom: 3px; }
+  code { font-family: "SF Mono", "Fira Code", monospace; font-size: 12px; background: #f7f8fa; border: 1px solid #e5e7eb; border-radius: 3px; padding: 1px 5px; }
+  pre { background: #f7f8fa; border: 1px solid #e5e7eb; border-radius: 6px; padding: 12px 14px; font-size: 12px; overflow-x: auto; margin-bottom: 12px; white-space: pre-wrap; }
+  table { width: 100%; border-collapse: collapse; margin-bottom: 14px; font-size: 13px; }
+  th { background: #f7f8fa; text-align: left; padding: 6px 10px; border: 1px solid #e5e7eb; font-weight: 600; }
+  td { padding: 5px 10px; border: 1px solid #e5e7eb; vertical-align: top; }
+  .tag { display: inline-block; font-size: 11px; font-weight: 600; padding: 1px 7px; border-radius: 10px; margin-right: 4px; }
+  .tag-done { background: #dcfce7; color: #166534; }
+  .tag-warn { background: #fef9c3; color: #854d0e; }
+  .tag-info { background: #dbeafe; color: #1e40af; }
+  .section { margin-bottom: 24px; }
+  .muted { color: #57606a; font-size: 12px; }
+  .file { font-family: "SF Mono", "Fira Code", monospace; font-size: 12px; color: #3b82d4; }
+  footer { margin-top: 48px; padding-top: 12px; border-top: 1px solid #e5e7eb; text-align: center; font-size: 12px; color: #57606a; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>BOB Guard — Full Project Context</h1>
+  <p class="muted">Handoff document · Generated 2026-12-10 · Use this as the first message in a new task to restore full context.</p>
+
+  
+  <div class="section">
+    <h2>1. What is BOB Guard?</h2>
+    <p><strong>BOB Guard</strong> (originally "AI Storm Watch") is a daily AI-threat forecast dashboard. It monitors live sources for 6 AI attack themes, computes momentum scores, and surfaces threats to 4 user roles. A Bob MCP server lets Bob answer "Is my project exposed today?"</p>
+    <p><strong>Repo:</strong> <code>siddarthhh/BOB-Guard</code> (GitHub, branch: <code>main</code>) · <strong>Local:</strong> <code>/Users/vivek/Documents/BOB-Guard</code></p>
+  </div>
+
+  
+  <div class="section">
+    <h2>2. Three-Person Ownership Split</h2>
+    <table>
+      <tr><th>Person</th><th>Owns</th><th>Status</th></tr>
+      <tr><td><strong>A</strong></td><td><code>pipeline/</code>, <code>config/themes.yaml</code>, <code>data/</code></td><td><span class="tag tag-done">✓ Done</span></td></tr>
+      <tr><td><strong>B</strong></td><td><code>src/</code>, <code>package.json</code></td><td><span class="tag tag-done">✓ Done</span></td></tr>
+      <tr><td><strong>C</strong></td><td><code>analysis/</code>, <code>mcp/</code>, <code>.github/workflows/</code>, <code>tests/safety/</code></td><td><span class="tag tag-done">✓ Done</span></td></tr>
+    </table>
+    <p><strong>Rule:</strong> A, B, C never edit the same files. <code>public/data.json</code> is C's output and B's input.</p>
+  </div>
+
+  
+  <div class="section">
+    <h2>3. Complete Folder Structure</h2>
+    <pre>BOB-Guard/
+├── PROJECT.md                        ← source of truth (all read)
+├── config/
+│   ├── themes.yaml                   ← A edits; B+C read only
+│   └── schema.json                   ← C owns (JSON Schema for data.json)
+├── pipeline/                         ← A owns
+│   ├── collect.py                    ← fetches arXiv, HN, GH Advisories, CISA KEV, EPSS
+│   ├── blast_radius.py               ← deps.dev + OSV scan, never installs packages
+│   ├── requirements.txt              ← pipeline deps only
+│   └── tests/test_collect.py         ← 26 mock-HTTP tests (all passing)
+├── data/                             ← A writes; C reads
+│   ├── items.jsonl                   ← raw collected items (gitignored)
+│   ├── blast_radius.json             ← raw blast-radius scan (gitignored)
+│   └── epss.json                     ← EPSS score cache (gitignored)
+├── analysis/                         ← C owns
+│   ├── analyse.py                    ← computes all metrics → public/data.json
+│   └── scorecard.py                  ← git-history precision vs base_rate
+├── public/
+│   ├── data.json                     ← C writes; B reads (offline fallback, committed)
+│   └── data.json.bak                 ← backup of last-good sample data (gitignored)
+├── requirements-demo.txt             ← langflow==1.2.0, langchain==0.1.0
+├── mcp/                              ← C owns
+│   └── server.py                     ← 3 MCP tools: get_forecast, explain_storm, check_project
+├── .github/workflows/
+│   └── daily.yml                     ← C owns; runs at 02:00 UTC
+├── tests/safety/
+│   └── test_injection.py             ← 9 safety tests (all passing)
+├── src/                              ← B owns
+│   ├── types/data.ts                 ← full TypeScript mirror of data.json contract
+│   ├── hooks/useData.ts              ← loads data.json + refresh() + refreshing state
+│   ├── hooks/useRoleSortedThemes.ts  ← role sort logic + topTwoIds
+│   ├── components/StormMap.tsx       ← D3 scatter x=zone, y=harm_score; Day/Week/Month/Year tabs
+│   ├── components/HypeHarmScatter.tsx← x=hype, y=harm; diamond = silent_threat
+│   ├── components/RoleFilter.tsx     ← 4 role buttons
+│   ├── components/EvidenceTimeline.tsx← plain text only; UNTRUSTED/FLAGGED badges
+│   ├── components/BlastRadiusTree.tsx← collapsible D3 tree; CVE leaves by EPSS/KEV
+│   ├── components/Scorecard.tsx      ← precision bar chart; shows even when ≤ base_rate
+│   ├── App.tsx                       ← shared state: selectedTheme/timeGranularity/role
+│   ├── index.css
+│   └── main.tsx
+├── index.html                        ← title: "BOB Guard"
+├── vite.config.ts                    ← refreshPlugin: POST /api/refresh runs pipeline
+├── package.json                      ← react 19 + d3 v7 + vite 8 + typescript
+├── tsconfig.json / tsconfig.app.json / tsconfig.node.json
+└── .gitignore</pre>
+  </div>
+
+  
+  <div class="section">
+    <h2>4. The 6 Attack Themes</h2>
+    <table>
+      <tr><th>ID</th><th>Label</th><th>Packages matched</th></tr>
+      <tr><td><code>prompt_injection</code></td><td>Prompt Injection</td><td>—</td></tr>
+      <tr><td><code>agent_mcp</code></td><td>Agent / MCP Attacks</td><td>langflow, langchain, llama-index, mcp</td></tr>
+      <tr><td><code>model_supply_chain</code></td><td>Model Supply Chain</td><td>transformers, torch, vllm, ollama, mlflow, gradio</td></tr>
+      <tr><td><code>data_poisoning</code></td><td>Data Poisoning</td><td>—</td></tr>
+      <tr><td><code>jailbreaks</code></td><td>Jailbreaks</td><td>—</td></tr>
+      <tr><td><code>data_leakage</code></td><td>Data Leakage</td><td>—</td></tr>
+    </table>
+  </div>
+
+  
+  <div class="section">
+    <h2>5. Data Flow</h2>
+    <pre>Sources (arXiv, HN, GH Advisories, CISA KEV, EPSS)
+  → pipeline/collect.py     → data/items.jsonl + data/epss.json
+  → pipeline/blast_radius.py→ data/blast_radius.json
+  → analysis/analyse.py     → public/data.json  (sample=false)
+  → analysis/scorecard.py   → updates scorecard object in public/data.json
+  → React dashboard         reads public/data.json (offline-safe)
+  → mcp/server.py           reads public/data.json (no external calls)</pre>
+  </div>
+
+  
+  <div class="section">
+    <h2>6. Core Metric Definitions (§6)</h2>
+    <pre>momentum = (count_7d - mean_prev8_7d) / sqrt(mean_prev8_7d + 1)
+attack_momentum  = mean(momentum) over arXiv, HN, GH Advisories  [attack items]
+defence_momentum = mean(momentum) over arXiv, HN                  [defence items]
+gap              = attack_momentum - defence_momentum
+breakout         = True if attack_momentum &gt; 1 in ≥ 2 sources
+zone_heat(z)     = items_zone_z_last_28d / max(1, mean_28d_prev8)
+storm_position   = zone-weighted heat centroid (1.0–4.0, null if no items)
+hype_score       = rank by HN items, normalised 0–100, 28-day
+harm_score       = rank by (EPSS_total + KEV_count), normalised 0–100, 28-day
+kev_count        = KEV entries matching theme, last 28 days
+max_epss         = highest EPSS score of any matching CVE, last 28 days
+silent_threat    = hype_score &lt; 50 AND harm_score &gt;= 50</pre>
+  </div>
+
+  
+  <div class="section">
+    <h2>7. data.json Contract (§7)</h2>
+    <pre>Top level:
+  sample: boolean          // true = demo, false = real pipeline
+  generated_at: string     // ISO-8601 UTC
+  sources[]: { name, ok, items, last_success, permission }
+  themes[]: (see below)
+  blast_radius: (see below)
+  scorecard: { forecasts, hits, precision, base_rate }  // all nullable
+
+Per theme:
+  id, label
+  attack_momentum, defence_momentum, gap, breakout
+  storm_position: number | null
+  hype_score, harm_score (0–100)
+  kev_count, max_epss: number | null
+  silent_threat: boolean
+  zones: { "1"–"4": { heat, count_28d } }
+  weeks[12]: { window_end, items, attack_momentum, defence_momentum,
+               gap, storm_position, hype_score, harm_score }  // oldest first
+  evidence[≤5]: { source, id, title, url, published, zone,
+                  side, trusted:false, flags[] }
+
+blast_radius:
+  scanned_at, source_file
+  packages[]: { name, version, parent: string|null }
+  vulnerabilities[]: { id, url, package, theme_ids[], epss, in_kev, safe_version }</pre>
+  </div>
+
+  
+  <div class="section">
+    <h2>8. Dashboard Components (Task B)</h2>
+    <table>
+      <tr><th>Component</th><th>What it does</th><th>Key behaviour</th></tr>
+      <tr><td><code>StormMap.tsx</code></td><td>D3 scatter: x=zone, y=harm_score, size=harm_score, colour=breakout</td><td>Day/Week/Month/Year granularity tabs; hover tooltip; click → filter all views</td></tr>
+      <tr><td><code>HypeHarmScatter.tsx</code></td><td>x=hype_score, y=harm_score</td><td>Diamond marker for silent_threat; quadrant shading</td></tr>
+      <tr><td><code>RoleFilter.tsx</code></td><td>4 role buttons</td><td>Dims off-role to 30% opacity; re-sorts theme list per role</td></tr>
+      <tr><td><code>EvidenceTimeline.tsx</code></td><td>Evidence items as plain text only</td><td>UNTRUSTED on all; FLAGGED—PLANTED TEST or FLAGGED on flagged items; never innerHTML</td></tr>
+      <tr><td><code>BlastRadiusTree.tsx</code></td><td>Collapsible D3 tree</td><td>CVE leaves: red=KEV, orange=EPSS≥0.5, grey=other; click to collapse</td></tr>
+      <tr><td><code>Scorecard.tsx</code></td><td>Precision vs base_rate bar chart</td><td>Shows bars for any non-null data; orange=precision≤base_rate; green=beats baseline</td></tr>
+    </table>
+  </div>
+
+  
+  <div class="section">
+    <h2>9. Role Sort Rules</h2>
+    <table>
+      <tr><th>Role</th><th>Sort order</th></tr>
+      <tr><td>Developer</td><td>agent_mcp + prompt_injection first → harm_score desc</td></tr>
+      <tr><td>Vehicle Engineer</td><td>model_supply_chain + data_poisoning first → harm_score desc</td></tr>
+      <tr><td>Security Lead</td><td>kev_count desc → max_epss desc</td></tr>
+      <tr><td>R&amp;D Lead</td><td>gap desc</td></tr>
+    </table>
+    <p>Top 2 themes highlighted with orange border. Off-role themes dim to 30% opacity (not hidden).</p>
+  </div>
+
+  
+  <div class="section">
+    <h2>10. MCP Server Tools (Task C3)</h2>
+    <table>
+      <tr><th>Tool</th><th>Returns</th><th>Safety rule</th></tr>
+      <tr><td><code>get_forecast(role)</code></td><td>Sorted theme list per role rules</td><td>No flagged text in output</td></tr>
+      <tr><td><code>explain_storm(theme)</code></td><td>12-week trend narrative + top clean evidence</td><td>Flagged items excluded</td></tr>
+      <tr><td><code>check_project()</code></td><td>blast_radius scan date, packages, CVEs</td><td>No external calls</td></tr>
+    </table>
+  </div>
+
+  
+  <div class="section">
+    <h2>11. GitHub Actions (Task C4)</h2>
+    <p>File: <code>.github/workflows/daily.yml</code> · Runs at <strong>02:00 UTC daily</strong></p>
+    <p>Steps: collect.py → blast_radius.py → analyse.py → scorecard.py → schema-validate → commit public/data.json</p>
+    <p><strong>dry_run=true by default</strong> (set false to actually commit + file issues)</p>
+    <p>Issues filed (max 3/run, no duplicates):</p>
+    <ul>
+      <li><code>[BOB Guard] Exposure: &lt;CVE-ID&gt;</code> — EPSS ≥ 0.5 or in_kev=true</li>
+      <li><code>[BOB Guard] Silent threat: &lt;theme&gt;</code> — silent_threat=true</li>
+      <li><code>[BOB Guard] Research gap: &lt;theme&gt;</code> — attack_momentum&gt;1 AND defence_momentum≤0</li>
+    </ul>
+  </div>
+
+  
+  <div class="section">
+    <h2>12. Trust / Safety Layer</h2>
+    <ul>
+      <li>All external items: <code>trusted: false</code></li>
+      <li>Planted injection fixture: <code>flags: ["injection_test"]</code> — renders as <strong>FLAGGED — PLANTED TEST</strong></li>
+      <li><code>EvidenceTimeline.tsx</code>: never uses <code>dangerouslySetInnerHTML</code> or <code>.innerHTML =</code></li>
+      <li>MCP server strips all items with non-empty <code>flags[]</code> from every response</li>
+      <li><code>analyse.py</code> never echoes flagged text to output</li>
+      <li>9 safety tests in <code>tests/safety/test_injection.py</code> — all passing</li>
+    </ul>
+  </div>
+
+  
+  <div class="section">
+    <h2>13. On-Demand Refresh Button</h2>
+    <p>"⟳ Refresh Data" button in the dashboard header:</p>
+    <ul>
+      <li>POSTs to <code>/api/refresh</code> (Vite dev plugin in <code>vite.config.ts</code>)</li>
+      <li>Runs real pipeline: <code>collect.py</code> → <code>blast_radius.py</code> → <code>analyse.py</code></li>
+      <li><strong>analyse.py guard:</strong> if no real items collected (all [DRY-RUN]), aborts without overwriting <code>data.json</code></li>
+      <li><strong>Backup:</strong> <code>public/data.json.bak</code> restored on pipeline failure</li>
+      <li>Shows spinning ⟳ while running; dashboard auto-reloads on completion</li>
+    </ul>
+    <p><span class="tag tag-warn">⚠ Note</span> First real refresh takes 2–5 min (fetching 60 weeks of arXiv at 3.5s/req)</p>
+  </div>
+
+  
+  <div class="section">
+    <h2>14. Test Results</h2>
+    <table>
+      <tr><th>Suite</th><th>File</th><th>Result</th></tr>
+      <tr><td>Pipeline mock-HTTP tests</td><td><code>pipeline/tests/test_collect.py</code></td><td><span class="tag tag-done">26/26 passed</span></td></tr>
+      <tr><td>Safety / injection tests</td><td><code>tests/safety/test_injection.py</code></td><td><span class="tag tag-done">9/9 passed</span></td></tr>
+      <tr><td>TypeScript build</td><td><code>npm run build</code></td><td><span class="tag tag-done">0 type errors</span></td></tr>
+    </table>
+    <p>Run with: <code>.venv/bin/python -m pytest pipeline/tests/ tests/safety/ -v</code></p>
+  </div>
+
+  
+  <div class="section">
+    <h2>15. Key Commands</h2>
+    <table>
+      <tr><th>What</th><th>Command</th></tr>
+      <tr><td>Start dashboard</td><td><code>npm run dev</code> → http://localhost:5173</td></tr>
+      <tr><td>Build (type-check)</td><td><code>npm run build</code></td></tr>
+      <tr><td>Run all tests</td><td><code>.venv/bin/python -m pytest pipeline/tests/ tests/safety/ -v</code></td></tr>
+      <tr><td>Run pipeline locally (dry-run)</td><td><code>.venv/bin/python pipeline/collect.py --dry-run</code></td></tr>
+      <tr><td>Run pipeline locally (real)</td><td><code>.venv/bin/python pipeline/collect.py</code></td></tr>
+      <tr><td>Run analysis</td><td><code>.venv/bin/python analysis/analyse.py</code></td></tr>
+      <tr><td>Start MCP server</td><td><code>.venv/bin/pip install mcp &amp;&amp; .venv/bin/python mcp/server.py</code></td></tr>
+      <tr><td>Push to GitHub</td><td>Use PAT: <code>git push https://&lt;USER&gt;:&lt;PAT&gt;@github.com/siddarthhh/BOB-Guard.git main</code></td></tr>
+    </table>
+  </div>
+
+  
+  <div class="section">
+    <h2>16. Open Items / Known Gaps</h2>
+    <ul>
+      <li><span class="tag tag-warn">Pending</span> <strong>GitHub push credentials</strong> — needs PAT or SSH key setup for <code>siddarthhh/BOB-Guard</code></li>
+      <li><span class="tag tag-warn">Pending</span> <strong>MCP package</strong> — <code>pip install mcp</code> not yet done in .venv; server.py requires it</li>
+      <li><span class="tag tag-warn">Pending</span> <strong>Live pipeline run</strong> — first real <code>collect.py</code> (no --dry-run) not yet executed; <code>public/data.json</code> is still sample data</li>
+      <li><span class="tag tag-info">Note</span> <strong>Day-granularity view</strong> — slots Mon–Sun shown, but weeks[] has weekly resolution; day-level breakdown needs daily items (not in current data model)</li>
+      <li><span class="tag tag-info">Note</span> <strong>scorecard.py</strong> needs ≥2 non-sample git snapshots to produce non-null values; demo data seeded manually (24 forecasts, precision=42%, base_rate=33%)</li>
+      <li><span class="tag tag-info">Note</span> <strong>Branch-proposal workflow</strong> (should-have) — Bob writes fix, human approves — not yet implemented</li>
+    </ul>
+  </div>
+
+  
+  <div class="section">
+    <h2>17. 3-Minute Demo Script</h2>
+    <table>
+      <tr><th>Time</th><th>Who</th><th>Action</th></tr>
+      <tr><td>0:00–0:20</td><td>C</td><td>Open dashboard. Storm map visible. "AI attack on prompt injection just dropped."</td></tr>
+      <tr><td>0:20–0:50</td><td>B</td><td>Click prompt-injection bubble → evidence filtered. Point to <strong>FLAGGED — PLANTED TEST</strong>. "We planted this — the system flagged it, never executed it."</td></tr>
+      <tr><td>0:50–1:20</td><td>B</td><td>Switch to Security Lead. Silent-threat diamond visible (Model Supply Chain). "High harm, no buzz."</td></tr>
+      <tr><td>1:20–1:50</td><td>A</td><td>Show blast-radius tree → langflow → CVE-2025-3248 · EPSS 0.72. GitHub Issue filed.</td></tr>
+      <tr><td>1:50–2:20</td><td>C</td><td>Bob chat: <code>check_project()</code> → scan date + CVE. <code>explain_storm("prompt_injection")</code> → trend summary.</td></tr>
+      <tr><td>2:20–2:50</td><td>C</td><td>Scorecard: precision 42% vs base rate 33% — beats baseline.</td></tr>
+      <tr><td>2:50–3:00</td><td>All</td><td>"BOB Guard: daily AI threat forecasting, powered by open data, trusted by design."</td></tr>
+    </table>
+  </div>
+
+  <footer>Made with IBM Bob</footer>
+</div>
+</body>
+</html>

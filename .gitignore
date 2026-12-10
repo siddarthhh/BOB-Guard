@@ -32,3 +32,4 @@ htmlcov/
 
 # Temp scaffold (deleted)
 _vite_tmp/
+public/data.json.bak

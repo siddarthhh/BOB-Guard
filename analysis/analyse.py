@@ -528,6 +528,16 @@ def main() -> None:
     items = load_items(ITEMS_FILE)
     print(f"[analyse] {len(items)} items loaded")
 
+    # Safety guard: if no real items were collected (e.g. pipeline hasn't run yet
+    # or ran in dry-run mode and produced only placeholder titles), abort and
+    # preserve the existing public/data.json so the dashboard stays usable.
+    real_items = [i for i in items if not i.get("title", "").startswith("[DRY-RUN]")]
+    if not real_items:
+        print("[analyse] WARNING: No real items found in items.jsonl — "
+              "aborting to preserve existing public/data.json.", file=sys.stderr)
+        print("[analyse] Run pipeline/collect.py without --dry-run to fetch live data.")
+        sys.exit(0)
+
     epss_cache = load_epss_cache(EPSS_FILE)
     print(f"[analyse] {len(epss_cache)} EPSS scores in cache")
 
@@ -579,13 +589,15 @@ def main() -> None:
             "vulnerabilities": [],
         }
 
-    # --- Scorecard placeholder (filled by scorecard.py) ---
-    scorecard: dict[str, Any] = {
-        "forecasts": None,
-        "hits": None,
-        "precision": None,
-        "base_rate": None,
-    }
+    # --- Scorecard: preserve existing values if present (filled by scorecard.py) ---
+    existing_scorecard: dict[str, Any] = {"forecasts": None, "hits": None, "precision": None, "base_rate": None}
+    if OUTPUT_FILE.exists():
+        try:
+            with open(OUTPUT_FILE) as _f:
+                existing_scorecard = json.load(_f).get("scorecard", existing_scorecard)
+        except Exception:
+            pass
+    scorecard: dict[str, Any] = existing_scorecard
 
     output: dict[str, Any] = {
         "sample": False,
