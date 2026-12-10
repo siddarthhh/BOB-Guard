@@ -1,2 +1,18 @@
+# Example AI assistant, used only as a scan target. NEVER INSTALL THIS FILE:
+# the versions are old on purpose, so the scan has real vulnerabilities to find.
+
+# Agents and tools
 langflow==1.2.0
 langchain==0.1.0
+mcp==1.6.0
+
+# Searching your own documents
+llama-index==0.10.0
+
+# Running and tracking models
+transformers==4.36.0
+torch==2.1.0
+mlflow==2.9.0
+
+# Web interface
+gradio==4.10.0
