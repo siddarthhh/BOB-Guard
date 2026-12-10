@@ -9,6 +9,7 @@ import EvidenceTimeline from './components/EvidenceTimeline';
 import Scorecard from './components/Scorecard';
 import RoleFilter, { Role, sortedThemes, dimmedIds } from './components/RoleFilter';
 import SourcesPanel from './components/SourcesPanel';
+import RefreshControl from './components/RefreshControl';
 
 const WEEK_COUNT = 12;
 
@@ -30,12 +31,13 @@ export default function App() {
   const [role, setRole] = useState<Role>('developer');
   const intervalRef = useRef<ReturnType<typeof setInterval> | null>(null);
 
-  useEffect(() => {
-    fetch(`${import.meta.env.BASE_URL}data.json`)
+  const loadData = useCallback(() => {
+    fetch(`${import.meta.env.BASE_URL}data.json`, { cache: 'no-store' })
       .then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
       .then((d: AppData) => setData(d))
       .catch(err => setError(String(err)));
   }, []);
+  useEffect(loadData, [loadData]);
 
   useEffect(() => {
     if (playing) {
@@ -59,7 +61,7 @@ export default function App() {
     [data],
   );
 
-  if (error) {
+  if (error && !data) {
     return <div style={S.loading}>Could not load data.json ({error}). Run: python analysis/analyse.py</div>;
   }
   if (!data) {
@@ -100,6 +102,7 @@ export default function App() {
             </div>
           </div>
           <div style={S.headerRight}>
+            <RefreshControl generatedAt={data.generated_at} onNewData={loadData} />
             {selectedTheme && (
               <div style={S.selectionBar}>
                 <span style={S.selLabel}>Filter: <strong>{selectedTheme.label}</strong></span>

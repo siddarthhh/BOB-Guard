@@ -177,8 +177,13 @@ Yes. Put your packages with exact versions in `requirements-demo.txt` and refres
 `config/themes.yaml`, with no code changes.
 
 **Does it run by itself?**
-A GitHub Actions workflow is set up to refresh the data every day at 02:00 UTC. It can also open GitHub issues for
-serious findings, at most three per run. By default it only prints what it would open.
+Yes, in two ways. While the dashboard is open on your computer, it refreshes itself once a day, and **Refresh now**
+starts a refresh at any time. A GitHub Actions workflow is also set up to do it every day at 02:00 UTC. That workflow
+can open GitHub issues for serious findings, at most three per run. By default it only prints what it would open.
+
+**Why does a refresh take up to 25 minutes?**
+arXiv asks programs to wait 3 seconds between requests, and we respect that. The old data stays on screen until the new
+data is complete and checked.
 
 ## Words to know
 

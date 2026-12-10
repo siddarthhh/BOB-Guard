@@ -33,3 +33,7 @@ __pycache__/
 
 # Raw HTTP responses (about 80 MB, rebuilt by pipeline/collect.py)
 data/cache/
+
+# Written while a refresh runs
+data/next.json
+data/refresh.lock
