@@ -1,0 +1,175 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/BOB-Guard/schema",
+  "title": "AI Storm Watch data.json",
+  "type": "object",
+  "required": ["sample", "generated_at", "sources", "themes", "blast_radius", "scorecard"],
+  "additionalProperties": false,
+  "properties": {
+    "sample": { "type": "boolean" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "ok", "items", "last_success", "permission"],
+        "additionalProperties": false,
+        "properties": {
+          "name": { "type": "string" },
+          "ok": { "type": "boolean" },
+          "items": { "type": "integer", "minimum": 0 },
+          "last_success": { "type": "string", "format": "date-time" },
+          "permission": { "type": "string" }
+        }
+      }
+    },
+    "themes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id", "label",
+          "attack_momentum", "defence_momentum", "gap", "breakout",
+          "storm_position", "hype_score", "harm_score",
+          "kev_count", "max_epss", "silent_threat",
+          "zones", "weeks", "evidence"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z_]+$" },
+          "label": { "type": "string" },
+          "attack_momentum": { "type": "number" },
+          "defence_momentum": { "type": "number" },
+          "gap": { "type": "number" },
+          "breakout": { "type": "boolean" },
+          "storm_position": { "type": ["number", "null"] },
+          "hype_score": { "type": "number", "minimum": 0, "maximum": 100 },
+          "harm_score": { "type": "number", "minimum": 0, "maximum": 100 },
+          "kev_count": { "type": "integer", "minimum": 0 },
+          "max_epss": { "type": ["number", "null"], "minimum": 0, "maximum": 1 },
+          "silent_threat": { "type": "boolean" },
+          "zones": {
+            "type": "object",
+            "required": ["1", "2", "3", "4"],
+            "additionalProperties": false,
+            "properties": {
+              "1": { "$ref": "#/$defs/zoneEntry" },
+              "2": { "$ref": "#/$defs/zoneEntry" },
+              "3": { "$ref": "#/$defs/zoneEntry" },
+              "4": { "$ref": "#/$defs/zoneEntry" }
+            }
+          },
+          "weeks": {
+            "type": "array",
+            "minItems": 12,
+            "maxItems": 12,
+            "items": {
+              "type": "object",
+              "required": [
+                "window_end", "items",
+                "attack_momentum", "defence_momentum", "gap",
+                "storm_position", "hype_score", "harm_score"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "window_end": { "type": "string", "format": "date" },
+                "items": { "type": "integer", "minimum": 0 },
+                "attack_momentum": { "type": "number" },
+                "defence_momentum": { "type": "number" },
+                "gap": { "type": "number" },
+                "storm_position": { "type": ["number", "null"] },
+                "hype_score": { "type": "number", "minimum": 0, "maximum": 100 },
+                "harm_score": { "type": "number", "minimum": 0, "maximum": 100 }
+              }
+            }
+          },
+          "evidence": {
+            "type": "array",
+            "maxItems": 5,
+            "items": {
+              "type": "object",
+              "required": [
+                "source", "id", "title", "url", "published",
+                "zone", "side", "trusted", "flags"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "source": { "type": "string" },
+                "id": { "type": "string" },
+                "title": { "type": "string" },
+                "url": { "type": "string", "format": "uri" },
+                "published": { "type": "string", "format": "date" },
+                "zone": { "type": "integer", "minimum": 1, "maximum": 4 },
+                "side": { "type": "string", "enum": ["attack", "defence", "unclear"] },
+                "trusted": { "type": "boolean" },
+                "flags": { "type": "array", "items": { "type": "string" } }
+              }
+            }
+          }
+        }
+      }
+    },
+    "blast_radius": {
+      "type": "object",
+      "required": ["scanned_at", "source_file", "packages", "vulnerabilities"],
+      "additionalProperties": false,
+      "properties": {
+        "scanned_at": { "type": "string", "format": "date-time" },
+        "source_file": { "type": "string" },
+        "packages": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name", "version", "parent"],
+            "additionalProperties": false,
+            "properties": {
+              "name": { "type": "string" },
+              "version": { "type": "string" },
+              "parent": { "type": ["string", "null"] }
+            }
+          }
+        },
+        "vulnerabilities": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "url", "package", "theme_ids", "epss", "in_kev", "safe_version"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "type": "string" },
+              "url": { "type": "string", "format": "uri" },
+              "package": { "type": "string" },
+              "theme_ids": { "type": "array", "items": { "type": "string" } },
+              "epss": { "type": ["number", "null"], "minimum": 0, "maximum": 1 },
+              "in_kev": { "type": ["boolean", "null"] },
+              "safe_version": { "type": ["string", "null"] }
+            }
+          }
+        }
+      }
+    },
+    "scorecard": {
+      "type": "object",
+      "required": ["forecasts", "hits", "precision", "base_rate"],
+      "additionalProperties": false,
+      "properties": {
+        "forecasts": { "type": ["integer", "null"], "minimum": 0 },
+        "hits": { "type": ["integer", "null"], "minimum": 0 },
+        "precision": { "type": ["number", "null"], "minimum": 0, "maximum": 1 },
+        "base_rate": { "type": ["number", "null"], "minimum": 0, "maximum": 1 }
+      }
+    }
+  },
+  "$defs": {
+    "zoneEntry": {
+      "type": "object",
+      "required": ["heat", "count_28d"],
+      "additionalProperties": false,
+      "properties": {
+        "heat": { "type": "number", "minimum": 0 },
+        "count_28d": { "type": "integer", "minimum": 0 }
+      }
+    }
+  }
+}
