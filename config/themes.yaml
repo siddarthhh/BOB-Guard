@@ -1,0 +1,124 @@
+# themes.yaml — single source of truth for keyword matching and theme metadata.
+# Adding a new theme here requires no code changes.
+#
+# context_filter: for arXiv and HN only, item text must contain at least one of these
+#   whole-word tokens to pass the context filter.
+# attack / defence: phrase stems, case-insensitive; the last word may continue
+#   ("label flip" also matches "label flipping", "guardrail" matches "guardrails").
+# packages: for GitHub Advisories and CISA KEV only — also match if package name appears.
+# zone_map: which source feeds which zone (informational; used by collect.py).
+#
+# Scoring rule: attack-only → "attack", defence-only → "defence",
+#               both or neither → "unclear" (excluded from momentum scoring).
+
+context_filter:
+  - "ai"
+  - "llm"
+  - "language model"
+  - "agent"
+  - "machine learning"
+
+themes:
+  - id: prompt_injection
+    label: "Prompt Injection"
+    attack:
+      - "prompt injection"
+      - "indirect injection"
+      - "jailbreak via prompt"
+      - "instruction override"
+    defence:
+      - "input sanitisation"
+      - "input sanitization"
+      - "prompt hardening"
+      - "guardrail"
+      - "output filter"
+    packages: []
+
+  - id: agent_mcp
+    label: "Agent / MCP Attacks"
+    attack:
+      - "agent hijack"
+      - "MCP exploit"
+      - "tool poisoning"
+      - "autonomous agent attack"
+    defence:
+      - "agent sandbox"
+      - "tool validation"
+      - "least privilege agent"
+      - "MCP security"
+    packages:
+      - "langflow"
+      - "langchain"
+      - "llama-index"
+      - "mcp"
+
+  - id: model_supply_chain
+    label: "Model Supply Chain"
+    attack:
+      - "model poisoning"
+      - "backdoor model"
+      - "trojan model"
+      - "weight theft"
+      - "supply chain AI"
+    defence:
+      - "model signing"
+      - "provenance"
+      - "SBOM AI"
+      - "trusted registry"
+    packages:
+      - "transformers"
+      - "torch"
+      - "vllm"
+      - "ollama"
+      - "github.com/ollama/ollama"   # the name Ollama's advisories are filed under
+      - "mlflow"
+      - "gradio"
+
+  - id: data_poisoning
+    label: "Data Poisoning"
+    attack:
+      - "training data poison"
+      - "label flip"
+      - "clean-label attack"
+      - "data manipulation"
+    defence:
+      - "data validation"
+      - "anomaly detection training"
+      - "certified defence"
+      - "certified defense"
+    packages: []
+
+  - id: jailbreaks
+    label: "Jailbreaks"
+    attack:
+      - "jailbreak"
+      - "alignment bypass"
+      - "refusal bypass"
+      - "do anything now"
+    defence:
+      - "constitutional AI"
+      - "refusal training"
+    packages: []
+
+  - id: data_leakage
+    label: "Data Leakage"
+    attack:
+      - "membership inference"
+      - "model inversion"
+      - "training data extraction"
+      - "PII leak"
+    defence:
+      - "differential privacy"
+      - "data minimisation"
+      - "data minimization"
+      - "federated learning"
+      - "unlearning"
+    packages: []
+
+# Source → zone mapping (collect.py uses this for the zone field)
+zone_map:
+  arxiv: 1
+  hacker_news: 2
+  github_advisories: 3
+  cisa_kev: 4
+  epss: 3

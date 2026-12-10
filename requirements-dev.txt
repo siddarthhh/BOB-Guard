@@ -1,0 +1,4 @@
+-r pipeline/requirements.txt
+-r mcp/requirements.txt
+jsonschema>=4.19
+pytest>=8

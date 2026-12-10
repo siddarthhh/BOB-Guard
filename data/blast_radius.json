@@ -1,0 +1,4265 @@
+{
+  "scanned_at": "2026-12-10T14:38:34Z",
+  "source_file": "requirements-demo.txt",
+  "packages": [
+    {
+      "name": "langflow",
+      "version": "1.2.0",
+      "parent": null
+    },
+    {
+      "name": "langchain",
+      "version": "0.1.0",
+      "parent": null
+    },
+    {
+      "name": "aiohttp",
+      "version": "3.14.5",
+      "parent": "langchain"
+    },
+    {
+      "name": "dataclasses-json",
+      "version": "0.6.7",
+      "parent": "langchain"
+    },
+    {
+      "name": "jsonpatch",
+      "version": "1.48.0",
+      "parent": "langchain"
+    },
+    {
+      "name": "langchain-community",
+      "version": "0.0.20",
+      "parent": "langchain"
+    },
+    {
+      "name": "langchain-core",
+      "version": "0.1.23",
+      "parent": "langchain"
+    },
+    {
+      "name": "langsmith",
+      "version": "0.0.87",
+      "parent": "langchain"
+    },
+    {
+      "name": "numpy",
+      "version": "1.26.4",
+      "parent": "langchain"
+    },
+    {
+      "name": "pydantic",
+      "version": "2.14.4",
+      "parent": "langchain"
+    },
+    {
+      "name": "pyyaml",
+      "version": "6.0.4",
+      "parent": "langchain"
+    },
+    {
+      "name": "requests",
+      "version": "2.34.2",
+      "parent": "langchain"
+    },
+    {
+      "name": "sqlalchemy",
+      "version": "2.1.10",
+      "parent": "langchain"
+    },
+    {
+      "name": "tenacity",
+      "version": "8.5.0",
+      "parent": "langchain"
+    },
+    {
+      "name": "aiohappyeyeballs",
+      "version": "2.7.1",
+      "parent": "aiohttp"
+    },
+    {
+      "name": "aiosignal",
+      "version": "1.4.0",
+      "parent": "aiohttp"
+    },
+    {
+      "name": "attrs",
+      "version": "26.1.0",
+      "parent": "aiohttp"
+    },
+    {
+      "name": "frozenlist",
+      "version": "1.8.0",
+      "parent": "aiohttp"
+    },
+    {
+      "name": "multidict",
+      "version": "7.2.1",
+      "parent": "aiohttp"
+    },
+    {
+      "name": "propcache",
+      "version": "0.5.4",
+      "parent": "aiohttp"
+    },
+    {
+      "name": "yarl",
+      "version": "1.25.1",
+      "parent": "aiohttp"
+    },
+    {
+      "name": "marshmallow",
+      "version": "3.26.2",
+      "parent": "dataclasses-json"
+    },
+    {
+      "name": "typing-inspect",
+      "version": "0.9.0",
+      "parent": "dataclasses-json"
+    },
+    {
+      "name": "jsonpointer",
+      "version": "3.12.0",
+      "parent": "jsonpatch"
+    },
+    {
+      "name": "anyio",
+      "version": "4.16.0",
+      "parent": "langchain-core"
+    },
+    {
+      "name": "packaging",
+      "version": "23.2.0",
+      "parent": "langchain-core"
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "parent": "pydantic"
+    },
+    {
+      "name": "pydantic-core",
+      "version": "2.50.5",
+      "parent": "pydantic"
+    },
+    {
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "parent": "pydantic"
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "parent": "pydantic"
+    },
+    {
+      "name": "certifi",
+      "version": "2026.11.20",
+      "parent": "requests"
+    },
+    {
+      "name": "charset-normalizer",
+      "version": "3.5.3",
+      "parent": "requests"
+    },
+    {
+      "name": "idna",
+      "version": "3.21.0",
+      "parent": "requests"
+    },
+    {
+      "name": "urllib3",
+      "version": "2.8.0",
+      "parent": "requests"
+    },
+    {
+      "name": "mypy-extensions",
+      "version": "1.2.0",
+      "parent": "typing-inspect"
+    },
+    {
+      "name": "ag2",
+      "version": "1.4.1",
+      "parent": "langflow"
+    },
+    {
+      "name": "aiofile",
+      "version": "3.12.3",
+      "parent": "langflow"
+    },
+    {
+      "name": "apify-client",
+      "version": "3.6.0",
+      "parent": "langflow"
+    },
+    {
+      "name": "arize-phoenix-otel",
+      "version": "0.17.3",
+      "parent": "langflow"
+    },
+    {
+      "name": "assemblyai",
+      "version": "0.35.1",
+      "parent": "langflow"
+    },
+    {
+      "name": "astra-assistants",
+      "version": "2.2.13",
+      "parent": "langflow"
+    },
+    {
+      "name": "atlassian-python-api",
+      "version": "3.41.16",
+      "parent": "langflow"
+    },
+    {
+      "name": "beautifulsoup4",
+      "version": "4.12.3",
+      "parent": "langflow"
+    },
+    {
+      "name": "boto3",
+      "version": "1.34.162",
+      "parent": "langflow"
+    },
+    {
+      "name": "chromadb",
+      "version": "0.5.23",
+      "parent": "langflow"
+    },
+    {
+      "name": "composio-core",
+      "version": "0.7.1",
+      "parent": "langflow"
+    },
+    {
+      "name": "composio-langchain",
+      "version": "0.7.1",
+      "parent": "langflow"
+    },
+    {
+      "name": "crewai",
+      "version": "0.102.0",
+      "parent": "langflow"
+    },
+    {
+      "name": "dspy-ai",
+      "version": "2.5.41",
+      "parent": "langflow"
+    },
+    {
+      "name": "duckduckgo-search",
+      "version": "7.2.1",
+      "parent": "langflow"
+    },
+    {
+      "name": "elasticsearch",
+      "version": "8.16.0",
+      "parent": "langflow"
+    },
+    {
+      "name": "faiss-cpu",
+      "version": "1.9.0.post1",
+      "parent": "langflow"
+    },
+    {
+      "name": "fake-useragent",
+      "version": "1.5.1",
+      "parent": "langflow"
+    },
+    {
+      "name": "fastavro",
+      "version": "1.9.7",
+      "parent": "langflow"
+    },
+    {
+      "name": "gitpython",
+      "version": "3.1.43",
+      "parent": "langflow"
+    },
+    {
+      "name": "google-api-python-client",
+      "version": "2.154.0",
+      "parent": "langflow"
+    },
+    {
+      "name": "google-search-results",
+      "version": "2.4.2",
+      "parent": "langflow"
+    },
+    {
+      "name": "huggingface-hub",
+      "version": "0.36.2",
+      "parent": "langflow"
+    },
+    {
+      "name": "jq",
+      "version": "1.8.0",
+      "parent": "langflow"
+    },
+    {
+      "name": "json-repair",
+      "version": "0.30.3",
+      "parent": "langflow"
+    },
+    {
+      "name": "kubernetes",
+      "version": "31.0.0",
+      "parent": "langflow"
+    },
+    {
+      "name": "langchain-anthropic",
+      "version": "0.3.0",
+      "parent": "langflow"
+    },
+    {
+      "name": "langchain-astradb",
+      "version": "0.5.2",
+      "parent": "langflow"
+    },
+    {
+      "name": "langchain-aws",
+      "version": "0.2.7",
+      "parent": "langflow"
+    },
+    {
+      "name": "langchain-chroma",
+      "version": "0.1.4",
+      "parent": "langflow"
+    },
+    {
+      "name": "langchain-cohere",
+      "version": "0.3.3",
+      "parent": "langflow"
+    },
+    {
+      "name": "langchain-elasticsearch",
+      "version": "0.3.0",
+      "parent": "langflow"
+    },
+    {
+      "name": "langchain-google-calendar-tools",
+      "version": "0.0.1",
+      "parent": "langflow"
+    },
+    {
+      "name": "langchain-google-community",
+      "version": "2.0.3",
+      "parent": "langflow"
+    },
+    {
+      "name": "langchain-google-genai",
+      "version": "2.0.6",
+      "parent": "langflow"
+    },
+    {
+      "name": "langchain-google-vertexai",
+      "version": "2.0.7",
+      "parent": "langflow"
+    },
+    {
+      "name": "langchain-groq",
+      "version": "0.2.1",
+      "parent": "langflow"
+    },
+    {
+      "name": "langchain-milvus",
+      "version": "0.1.7",
+      "parent": "langflow"
+    },
+    {
+      "name": "langchain-mistralai",
+      "version": "0.2.3",
+      "parent": "langflow"
+    },
+    {
+      "name": "langchain-mongodb",
+      "version": "0.2.0",
+      "parent": "langflow"
+    },
+    {
+      "name": "langchain-nvidia-ai-endpoints",
+      "version": "0.3.8",
+      "parent": "langflow"
+    },
+    {
+      "name": "langchain-ollama",
+      "version": "0.2.1",
+      "parent": "langflow"
+    },
+    {
+      "name": "langchain-openai",
+      "version": "0.2.12",
+      "parent": "langflow"
+    },
+    {
+      "name": "langchain-pinecone",
+      "version": "0.2.2",
+      "parent": "langflow"
+    },
+    {
+      "name": "langchain-sambanova",
+      "version": "0.1.0",
+      "parent": "langflow"
+    },
+    {
+      "name": "langchain-unstructured",
+      "version": "0.1.5",
+      "parent": "langflow"
+    },
+    {
+      "name": "langflow-base",
+      "version": "0.2.0",
+      "parent": "langflow"
+    },
+    {
+      "name": "langfuse",
+      "version": "2.53.9",
+      "parent": "langflow"
+    },
+    {
+      "name": "langwatch",
+      "version": "0.1.16",
+      "parent": "langflow"
+    },
+    {
+      "name": "lark",
+      "version": "1.2.2",
+      "parent": "langflow"
+    },
+    {
+      "name": "litellm",
+      "version": "1.60.2",
+      "parent": "langflow"
+    },
+    {
+      "name": "markdown",
+      "version": "3.7.0",
+      "parent": "langflow"
+    },
+    {
+      "name": "markupsafe",
+      "version": "3.0.2",
+      "parent": "langflow"
+    },
+    {
+      "name": "mcp",
+      "version": "2.3.0",
+      "parent": "langflow"
+    },
+    {
+      "name": "mem0ai",
+      "version": "0.1.34",
+      "parent": "langflow"
+    },
+    {
+      "name": "metal-sdk",
+      "version": "2.5.1",
+      "parent": "langflow"
+    },
+    {
+      "name": "metaphor-python",
+      "version": "0.1.23",
+      "parent": "langflow"
+    },
+    {
+      "name": "needle-python",
+      "version": "0.6.0",
+      "parent": "langflow"
+    },
+    {
+      "name": "networkx",
+      "version": "3.4.2",
+      "parent": "langflow"
+    },
+    {
+      "name": "nltk",
+      "version": "3.9.1",
+      "parent": "langflow"
+    },
+    {
+      "name": "numexpr",
+      "version": "2.10.2",
+      "parent": "langflow"
+    },
+    {
+      "name": "openinference-instrumentation-langchain",
+      "version": "0.1.92",
+      "parent": "langflow"
+    },
+    {
+      "name": "opensearch-py",
+      "version": "2.8.0",
+      "parent": "langflow"
+    },
+    {
+      "name": "pgvector",
+      "version": "0.3.6",
+      "parent": "langflow"
+    },
+    {
+      "name": "pyarrow",
+      "version": "19.0.0",
+      "parent": "langflow"
+    },
+    {
+      "name": "pydantic-ai",
+      "version": "2.80.0",
+      "parent": "langflow"
+    },
+    {
+      "name": "pydantic-settings",
+      "version": "2.4.0",
+      "parent": "langflow"
+    },
+    {
+      "name": "pymongo",
+      "version": "4.10.1",
+      "parent": "langflow"
+    },
+    {
+      "name": "pytube",
+      "version": "15.0.0",
+      "parent": "langflow"
+    },
+    {
+      "name": "pywin32",
+      "version": "307.0.0",
+      "parent": "langflow"
+    },
+    {
+      "name": "qdrant-client",
+      "version": "1.9.2",
+      "parent": "langflow"
+    },
+    {
+      "name": "qianfan",
+      "version": "0.3.5",
+      "parent": "langflow"
+    },
+    {
+      "name": "ragstack-ai-knowledge-store",
+      "version": "0.2.1",
+      "parent": "langflow"
+    },
+    {
+      "name": "redis",
+      "version": "5.2.1",
+      "parent": "langflow"
+    },
+    {
+      "name": "scrapegraph-py",
+      "version": "2.3.1",
+      "parent": "langflow"
+    },
+    {
+      "name": "smolagents",
+      "version": "1.26.0",
+      "parent": "langflow"
+    },
+    {
+      "name": "spider-client",
+      "version": "0.1.24",
+      "parent": "langflow"
+    },
+    {
+      "name": "sseclient-py",
+      "version": "1.8.0",
+      "parent": "langflow"
+    },
+    {
+      "name": "supabase",
+      "version": "2.6.0",
+      "parent": "langflow"
+    },
+    {
+      "name": "types-cachetools",
+      "version": "5.5.0.20240820",
+      "parent": "langflow"
+    },
+    {
+      "name": "upstash-vector",
+      "version": "0.6.0",
+      "parent": "langflow"
+    },
+    {
+      "name": "uv",
+      "version": "0.13.13",
+      "parent": "langflow"
+    },
+    {
+      "name": "weaviate-client",
+      "version": "4.10.2",
+      "parent": "langflow"
+    },
+    {
+      "name": "wikipedia",
+      "version": "1.4.0",
+      "parent": "langflow"
+    },
+    {
+      "name": "wolframalpha",
+      "version": "5.1.3",
+      "parent": "langflow"
+    },
+    {
+      "name": "yfinance",
+      "version": "0.2.50",
+      "parent": "langflow"
+    },
+    {
+      "name": "youtube-transcript-api",
+      "version": "0.6.3",
+      "parent": "langflow"
+    },
+    {
+      "name": "zep-python",
+      "version": "2.0.2",
+      "parent": "langflow"
+    },
+    {
+      "name": "bcrypt",
+      "version": "5.1.0",
+      "parent": "chromadb"
+    },
+    {
+      "name": "build",
+      "version": "1.6.1",
+      "parent": "chromadb"
+    },
+    {
+      "name": "chroma-hnswlib",
+      "version": "0.7.6",
+      "parent": "chromadb"
+    },
+    {
+      "name": "fastapi",
+      "version": "0.166.0",
+      "parent": "chromadb"
+    },
+    {
+      "name": "grpcio",
+      "version": "1.86.0",
+      "parent": "chromadb"
+    },
+    {
+      "name": "httpx",
+      "version": "0.29.0",
+      "parent": "chromadb"
+    },
+    {
+      "name": "importlib-resources",
+      "version": "7.1.0",
+      "parent": "chromadb"
+    },
+    {
+      "name": "mmh3",
+      "version": "5.3.2",
+      "parent": "chromadb"
+    },
+    {
+      "name": "onnxruntime",
+      "version": "1.32.0",
+      "parent": "chromadb"
+    },
+    {
+      "name": "opentelemetry-api",
+      "version": "1.46.1",
+      "parent": "chromadb"
+    },
+    {
+      "name": "opentelemetry-exporter-otlp-proto-grpc",
+      "version": "1.46.1",
+      "parent": "chromadb"
+    },
+    {
+      "name": "opentelemetry-instrumentation-fastapi",
+      "version": "0.67.0b1",
+      "parent": "chromadb"
+    },
+    {
+      "name": "opentelemetry-sdk",
+      "version": "1.46.1",
+      "parent": "chromadb"
+    },
+    {
+      "name": "orjson",
+      "version": "3.13.0",
+      "parent": "chromadb"
+    },
+    {
+      "name": "overrides",
+      "version": "7.7.0",
+      "parent": "chromadb"
+    },
+    {
+      "name": "posthog",
+      "version": "8.15.6",
+      "parent": "chromadb"
+    },
+    {
+      "name": "pypika",
+      "version": "0.51.1",
+      "parent": "chromadb"
+    },
+    {
+      "name": "rich",
+      "version": "15.0.0",
+      "parent": "chromadb"
+    },
+    {
+      "name": "tokenizers",
+      "version": "0.20.3",
+      "parent": "chromadb"
+    },
+    {
+      "name": "tqdm",
+      "version": "4.70.1",
+      "parent": "chromadb"
+    },
+    {
+      "name": "typer",
+      "version": "0.29.3",
+      "parent": "chromadb"
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.56.0",
+      "parent": "chromadb"
+    },
+    {
+      "name": "pyproject-hooks",
+      "version": "1.3.3",
+      "parent": "build"
+    },
+    {
+      "name": "annotated-doc",
+      "version": "0.0.7",
+      "parent": "fastapi"
+    },
+    {
+      "name": "starlette",
+      "version": "1.10.0",
+      "parent": "fastapi"
+    },
+    {
+      "name": "httpcore",
+      "version": "1.0.9",
+      "parent": "httpx"
+    },
+    {
+      "name": "aiohttp-retry",
+      "version": "2.9.1",
+      "parent": "kubernetes"
+    },
+    {
+      "name": "durationpy",
+      "version": "0.12.0",
+      "parent": "kubernetes"
+    },
+    {
+      "name": "oauthlib",
+      "version": "4.0.1",
+      "parent": "kubernetes"
+    },
+    {
+      "name": "python-dateutil",
+      "version": "4.0.0",
+      "parent": "kubernetes"
+    },
+    {
+      "name": "requests-oauthlib",
+      "version": "2.0.0",
+      "parent": "kubernetes"
+    },
+    {
+      "name": "websocket-client",
+      "version": "1.9.2",
+      "parent": "kubernetes"
+    },
+    {
+      "name": "flatbuffers",
+      "version": "25.12.19",
+      "parent": "onnxruntime"
+    },
+    {
+      "name": "protobuf",
+      "version": "7.37.0",
+      "parent": "onnxruntime"
+    },
+    {
+      "name": "googleapis-common-protos",
+      "version": "1.76.0",
+      "parent": "opentelemetry-exporter-otlp-proto-grpc"
+    },
+    {
+      "name": "opentelemetry-exporter-otlp-common",
+      "version": "0.67.0b1",
+      "parent": "opentelemetry-exporter-otlp-proto-grpc"
+    },
+    {
+      "name": "opentelemetry-exporter-otlp-proto-common",
+      "version": "1.46.1",
+      "parent": "opentelemetry-exporter-otlp-proto-grpc"
+    },
+    {
+      "name": "opentelemetry-proto",
+      "version": "1.46.1",
+      "parent": "opentelemetry-exporter-otlp-proto-grpc"
+    },
+    {
+      "name": "opentelemetry-instrumentation",
+      "version": "0.67.0b1",
+      "parent": "opentelemetry-instrumentation-fastapi"
+    },
+    {
+      "name": "opentelemetry-instrumentation-asgi",
+      "version": "0.67.0b1",
+      "parent": "opentelemetry-instrumentation-fastapi"
+    },
+    {
+      "name": "opentelemetry-semantic-conventions",
+      "version": "0.67.0b1",
+      "parent": "opentelemetry-instrumentation-fastapi"
+    },
+    {
+      "name": "opentelemetry-util-http",
+      "version": "0.67.0b1",
+      "parent": "opentelemetry-instrumentation-fastapi"
+    },
+    {
+      "name": "distro",
+      "version": "1.9.0",
+      "parent": "posthog"
+    },
+    {
+      "name": "markdown-it-py",
+      "version": "4.3.0",
+      "parent": "rich"
+    },
+    {
+      "name": "pygments",
+      "version": "2.21.0",
+      "parent": "rich"
+    },
+    {
+      "name": "shellingham",
+      "version": "1.5.4",
+      "parent": "typer"
+    },
+    {
+      "name": "click",
+      "version": "8.5.1",
+      "parent": "uvicorn"
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0",
+      "parent": "uvicorn"
+    },
+    {
+      "name": "httptools",
+      "version": "0.9.0",
+      "parent": "uvicorn"
+    },
+    {
+      "name": "python-dotenv",
+      "version": "1.2.4",
+      "parent": "uvicorn"
+    },
+    {
+      "name": "uvloop",
+      "version": "0.24.0",
+      "parent": "uvicorn"
+    },
+    {
+      "name": "watchfiles",
+      "version": "1.3.0",
+      "parent": "uvicorn"
+    },
+    {
+      "name": "websockets",
+      "version": "17.4.0",
+      "parent": "uvicorn"
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.6.0",
+      "parent": "python-dateutil"
+    },
+    {
+      "name": "wrapt",
+      "version": "2.5.2",
+      "parent": "opentelemetry-instrumentation"
+    },
+    {
+      "name": "asgiref",
+      "version": "3.13.0",
+      "parent": "opentelemetry-instrumentation-asgi"
+    },
+    {
+      "name": "mdurl",
+      "version": "0.1.2",
+      "parent": "markdown-it-py"
+    },
+    {
+      "name": "filelock",
+      "version": "4.4.2",
+      "parent": "huggingface-hub"
+    },
+    {
+      "name": "fsspec",
+      "version": "2026.9.0",
+      "parent": "huggingface-hub"
+    },
+    {
+      "name": "hf-xet",
+      "version": "1.8.2",
+      "parent": "huggingface-hub"
+    },
+    {
+      "name": "anthropic",
+      "version": "0.125.0",
+      "parent": "langchain-anthropic"
+    },
+    {
+      "name": "defusedxml",
+      "version": "0.7.1",
+      "parent": "langchain-anthropic"
+    },
+    {
+      "name": "docstring-parser",
+      "version": "0.18.0",
+      "parent": "anthropic"
+    },
+    {
+      "name": "jiter",
+      "version": "0.19.0",
+      "parent": "anthropic"
+    },
+    {
+      "name": "sniffio",
+      "version": "1.3.1",
+      "parent": "anthropic"
+    },
+    {
+      "name": "uuid-utils",
+      "version": "0.19.0",
+      "parent": "langchain-core"
+    },
+    {
+      "name": "httpx2",
+      "version": "2.16.0",
+      "parent": "langsmith"
+    },
+    {
+      "name": "requests-toolbelt",
+      "version": "1.0.0",
+      "parent": "langsmith"
+    },
+    {
+      "name": "xxhash",
+      "version": "4.1.0",
+      "parent": "langsmith"
+    },
+    {
+      "name": "zstandard",
+      "version": "0.25.0",
+      "parent": "langsmith"
+    },
+    {
+      "name": "httpcore2",
+      "version": "2.16.0",
+      "parent": "httpx2"
+    },
+    {
+      "name": "truststore",
+      "version": "0.10.5",
+      "parent": "httpx2"
+    },
+    {
+      "name": "astrapy",
+      "version": "1.5.2",
+      "parent": "langchain-astradb"
+    },
+    {
+      "name": "deprecation",
+      "version": "2.1.0",
+      "parent": "astrapy"
+    },
+    {
+      "name": "toml",
+      "version": "0.10.2",
+      "parent": "astrapy"
+    },
+    {
+      "name": "uuid6",
+      "version": "2025.0.1",
+      "parent": "astrapy"
+    },
+    {
+      "name": "httpx-sse",
+      "version": "0.4.3",
+      "parent": "langchain-community"
+    },
+    {
+      "name": "h2",
+      "version": "4.4.1",
+      "parent": "httpx"
+    },
+    {
+      "name": "dnspython",
+      "version": "2.9.2",
+      "parent": "pymongo"
+    },
+    {
+      "name": "langchain-text-splitters",
+      "version": "0.3.11",
+      "parent": "langchain"
+    },
+    {
+      "name": "hpack",
+      "version": "4.2.0",
+      "parent": "h2"
+    },
+    {
+      "name": "hyperframe",
+      "version": "6.1.0",
+      "parent": "h2"
+    },
+    {
+      "name": "botocore",
+      "version": "1.44.21",
+      "parent": "boto3"
+    },
+    {
+      "name": "jmespath",
+      "version": "1.1.0",
+      "parent": "boto3"
+    },
+    {
+      "name": "s3transfer",
+      "version": "0.19.3",
+      "parent": "boto3"
+    },
+    {
+      "name": "six",
+      "version": "1.17.0",
+      "parent": "python-dateutil"
+    },
+    {
+      "name": "backoff",
+      "version": "2.2.1",
+      "parent": "posthog"
+    },
+    {
+      "name": "cohere",
+      "version": "5.21.1",
+      "parent": "langchain-cohere"
+    },
+    {
+      "name": "langchain-experimental",
+      "version": "0.3.4",
+      "parent": "langchain-cohere"
+    },
+    {
+      "name": "pandas",
+      "version": "3.1.2",
+      "parent": "langchain-cohere"
+    },
+    {
+      "name": "tabulate",
+      "version": "0.9.0",
+      "parent": "langchain-cohere"
+    },
+    {
+      "name": "types-requests",
+      "version": "2.33.0.20261030",
+      "parent": "cohere"
+    },
+    {
+      "name": "elastic-transport",
+      "version": "8.19.1",
+      "parent": "elasticsearch"
+    },
+    {
+      "name": "simsimd",
+      "version": "6.5.16",
+      "parent": "elasticsearch"
+    },
+    {
+      "name": "google-auth-oauthlib",
+      "version": "1.5.0",
+      "parent": "langchain-google-calendar-tools"
+    },
+    {
+      "name": "pytz",
+      "version": "2026.6.0",
+      "parent": "langchain-google-calendar-tools"
+    },
+    {
+      "name": "google-api-core",
+      "version": "2.46.0",
+      "parent": "google-api-python-client"
+    },
+    {
+      "name": "google-auth",
+      "version": "2.63.4",
+      "parent": "google-api-python-client"
+    },
+    {
+      "name": "google-auth-httplib2",
+      "version": "0.4.4",
+      "parent": "google-api-python-client"
+    },
+    {
+      "name": "httplib2",
+      "version": "0.32.1",
+      "parent": "google-api-python-client"
+    },
+    {
+      "name": "uritemplate",
+      "version": "4.2.0",
+      "parent": "google-api-python-client"
+    },
+    {
+      "name": "langgraph",
+      "version": "1.3.1",
+      "parent": "langchain"
+    },
+    {
+      "name": "proto-plus",
+      "version": "1.29.0",
+      "parent": "google-api-core"
+    },
+    {
+      "name": "cryptography",
+      "version": "51.0.1",
+      "parent": "google-auth"
+    },
+    {
+      "name": "pyasn1-modules",
+      "version": "0.4.2",
+      "parent": "google-auth"
+    },
+    {
+      "name": "pyparsing",
+      "version": "3.3.3",
+      "parent": "httplib2"
+    },
+    {
+      "name": "langchain-protocol",
+      "version": "0.0.22",
+      "parent": "langchain-core"
+    },
+    {
+      "name": "langgraph-checkpoint",
+      "version": "4.3.2",
+      "parent": "langgraph"
+    },
+    {
+      "name": "langgraph-prebuilt",
+      "version": "1.1.3",
+      "parent": "langgraph"
+    },
+    {
+      "name": "langgraph-sdk",
+      "version": "0.4.15",
+      "parent": "langgraph"
+    },
+    {
+      "name": "cffi",
+      "version": "2.1.1",
+      "parent": "cryptography"
+    },
+    {
+      "name": "pyasn1",
+      "version": "0.6.5",
+      "parent": "pyasn1-modules"
+    },
+    {
+      "name": "ormsgpack",
+      "version": "1.13.1",
+      "parent": "langgraph-checkpoint"
+    },
+    {
+      "name": "pycparser",
+      "version": "3.12.0",
+      "parent": "cffi"
+    },
+    {
+      "name": "google-cloud-core",
+      "version": "2.9.0",
+      "parent": "langchain-google-community"
+    },
+    {
+      "name": "filetype",
+      "version": "1.2.0",
+      "parent": "langchain-google-genai"
+    },
+    {
+      "name": "google-generativeai",
+      "version": "0.8.6",
+      "parent": "langchain-google-genai"
+    },
+    {
+      "name": "google-ai-generativelanguage",
+      "version": "0.6.15",
+      "parent": "google-generativeai"
+    },
+    {
+      "name": "grpcio-status",
+      "version": "1.71.2",
+      "parent": "google-api-core"
+    },
+    {
+      "name": "groq",
+      "version": "0.37.1",
+      "parent": "langchain-groq"
+    },
+    {
+      "name": "pymilvus",
+      "version": "2.6.18",
+      "parent": "langchain-milvus"
+    },
+    {
+      "name": "cachetools",
+      "version": "8.0.0",
+      "parent": "pymilvus"
+    },
+    {
+      "name": "ollama",
+      "version": "0.6.3",
+      "parent": "langchain-ollama"
+    },
+    {
+      "name": "openai",
+      "version": "1.109.1",
+      "parent": "langchain-openai"
+    },
+    {
+      "name": "tiktoken",
+      "version": "0.14.0",
+      "parent": "langchain-openai"
+    },
+    {
+      "name": "regex",
+      "version": "2026.12.8",
+      "parent": "tiktoken"
+    },
+    {
+      "name": "langchain-tests",
+      "version": "0.3.17",
+      "parent": "langchain-pinecone"
+    },
+    {
+      "name": "pinecone",
+      "version": "5.4.2",
+      "parent": "langchain-pinecone"
+    },
+    {
+      "name": "pytest",
+      "version": "8.4.2",
+      "parent": "langchain-tests"
+    },
+    {
+      "name": "pytest-asyncio",
+      "version": "0.26.0",
+      "parent": "langchain-tests"
+    },
+    {
+      "name": "pytest-socket",
+      "version": "0.8.1",
+      "parent": "langchain-tests"
+    },
+    {
+      "name": "syrupy",
+      "version": "4.9.1",
+      "parent": "langchain-tests"
+    },
+    {
+      "name": "pinecone-plugin-inference",
+      "version": "3.1.0",
+      "parent": "pinecone"
+    },
+    {
+      "name": "pinecone-plugin-interface",
+      "version": "0.0.7",
+      "parent": "pinecone"
+    },
+    {
+      "name": "iniconfig",
+      "version": "2.3.1",
+      "parent": "pytest"
+    },
+    {
+      "name": "pluggy",
+      "version": "1.7.0",
+      "parent": "pytest"
+    },
+    {
+      "name": "unstructured-client",
+      "version": "0.25.9",
+      "parent": "langchain-unstructured"
+    },
+    {
+      "name": "deepdiff",
+      "version": "9.1.0",
+      "parent": "unstructured-client"
+    },
+    {
+      "name": "jsonpath-python",
+      "version": "1.1.6",
+      "parent": "unstructured-client"
+    },
+    {
+      "name": "nest-asyncio",
+      "version": "1.6.0",
+      "parent": "unstructured-client"
+    },
+    {
+      "name": "pypdf",
+      "version": "7.0.1",
+      "parent": "unstructured-client"
+    },
+    {
+      "name": "cachebox",
+      "version": "5.2.3",
+      "parent": "deepdiff"
+    },
+    {
+      "name": "orderly-set",
+      "version": "5.5.0",
+      "parent": "deepdiff"
+    },
+    {
+      "name": "aiofiles",
+      "version": "24.1.0",
+      "parent": "langflow-base"
+    },
+    {
+      "name": "aiosqlite",
+      "version": "0.22.1",
+      "parent": "langflow-base"
+    },
+    {
+      "name": "alembic",
+      "version": "1.20.1",
+      "parent": "langflow-base"
+    },
+    {
+      "name": "asyncer",
+      "version": "0.0.18",
+      "parent": "langflow-base"
+    },
+    {
+      "name": "chardet",
+      "version": "5.2.0",
+      "parent": "langflow-base"
+    },
+    {
+      "name": "clickhouse-connect",
+      "version": "0.7.19",
+      "parent": "langflow-base"
+    },
+    {
+      "name": "diskcache",
+      "version": "5.6.3",
+      "parent": "langflow-base"
+    },
+    {
+      "name": "duckdb",
+      "version": "1.5.6",
+      "parent": "langflow-base"
+    },
+    {
+      "name": "emoji",
+      "version": "2.16.0",
+      "parent": "langflow-base"
+    },
+    {
+      "name": "fastapi-pagination",
+      "version": "0.15.16",
+      "parent": "langflow-base"
+    },
+    {
+      "name": "firecrawl-py",
+      "version": "1.17.0",
+      "parent": "langflow-base"
+    },
+    {
+      "name": "grandalf",
+      "version": "0.8.0",
+      "parent": "langflow-base"
+    },
+    {
+      "name": "greenlet",
+      "version": "3.5.6",
+      "parent": "langflow-base"
+    },
+    {
+      "name": "gunicorn",
+      "version": "23.0.0",
+      "parent": "langflow-base"
+    },
+    {
+      "name": "langchainhub",
+      "version": "0.1.21",
+      "parent": "langflow-base"
+    },
+    {
+      "name": "loguru",
+      "version": "0.7.3",
+      "parent": "langflow-base"
+    },
+    {
+      "name": "multiprocess",
+      "version": "0.70.19",
+      "parent": "langflow-base"
+    },
+    {
+      "name": "nanoid",
+      "version": "2.0.0",
+      "parent": "langflow-base"
+    },
+    {
+      "name": "opentelemetry-exporter-prometheus",
+      "version": "0.66.0b2",
+      "parent": "langflow-base"
+    },
+    {
+      "name": "passlib",
+      "version": "1.7.4",
+      "parent": "langflow-base"
+    },
+    {
+      "name": "pillow",
+      "version": "11.3.0",
+      "parent": "langflow-base"
+    },
+    {
+      "name": "platformdirs",
+      "version": "4.14.5",
+      "parent": "langflow-base"
+    },
+    {
+      "name": "prometheus-client",
+      "version": "0.26.0",
+      "parent": "langflow-base"
+    },
+    {
+      "name": "pyperclip",
+      "version": "1.11.0",
+      "parent": "langflow-base"
+    },
+    {
+      "name": "python-docx",
+      "version": "1.2.0",
+      "parent": "langflow-base"
+    },
+    {
+      "name": "python-jose",
+      "version": "3.5.0",
+      "parent": "langflow-base"
+    },
+    {
+      "name": "python-multipart",
+      "version": "0.0.33",
+      "parent": "langflow-base"
+    },
+    {
+      "name": "sentry-sdk",
+      "version": "2.74.0",
+      "parent": "langflow-base"
+    },
+    {
+      "name": "setuptools",
+      "version": "75.9.1",
+      "parent": "langflow-base"
+    },
+    {
+      "name": "sqlmodel",
+      "version": "0.0.22",
+      "parent": "langflow-base"
+    },
+    {
+      "name": "uncurl",
+      "version": "0.0.11",
+      "parent": "langflow-base"
+    },
+    {
+      "name": "validators",
+      "version": "0.36.0",
+      "parent": "langflow-base"
+    },
+    {
+      "name": "caio",
+      "version": "0.12.10",
+      "parent": "aiofile"
+    },
+    {
+      "name": "mako",
+      "version": "1.4.3",
+      "parent": "alembic"
+    },
+    {
+      "name": "lz4",
+      "version": "4.4.5",
+      "parent": "clickhouse-connect"
+    },
+    {
+      "name": "jsonschema",
+      "version": "4.26.0",
+      "parent": "mcp"
+    },
+    {
+      "name": "sse-starlette",
+      "version": "3.7.0",
+      "parent": "mcp"
+    },
+    {
+      "name": "dill",
+      "version": "0.4.1",
+      "parent": "multiprocess"
+    },
+    {
+      "name": "lxml",
+      "version": "6.1.3",
+      "parent": "python-docx"
+    },
+    {
+      "name": "ecdsa",
+      "version": "0.19.2",
+      "parent": "python-jose"
+    },
+    {
+      "name": "rsa",
+      "version": "4.9.1",
+      "parent": "python-jose"
+    },
+    {
+      "name": "ijson",
+      "version": "3.6.0",
+      "parent": "spider-client"
+    },
+    {
+      "name": "spider-browser",
+      "version": "0.4.0",
+      "parent": "spider-client"
+    },
+    {
+      "name": "jsonschema-specifications",
+      "version": "2025.9.1",
+      "parent": "jsonschema"
+    },
+    {
+      "name": "referencing",
+      "version": "0.37.0",
+      "parent": "jsonschema"
+    },
+    {
+      "name": "rpds-py",
+      "version": "2026.9.1",
+      "parent": "jsonschema"
+    },
+    {
+      "name": "importlib-metadata",
+      "version": "10.2.0",
+      "parent": "litellm"
+    },
+    {
+      "name": "jinja2",
+      "version": "3.1.6",
+      "parent": "litellm"
+    },
+    {
+      "name": "lazy-importer",
+      "version": "0.1.0",
+      "parent": "importlib-metadata"
+    },
+    {
+      "name": "zipp",
+      "version": "4.1.2",
+      "parent": "importlib-metadata"
+    },
+    {
+      "name": "mcp-types",
+      "version": "2.3.0",
+      "parent": "mcp"
+    },
+    {
+      "name": "pyjwt",
+      "version": "2.15.1",
+      "parent": "mcp"
+    },
+    {
+      "name": "google-cloud-aiplatform",
+      "version": "1.165.1",
+      "parent": "langchain-google-vertexai"
+    },
+    {
+      "name": "google-cloud-storage",
+      "version": "2.19.0",
+      "parent": "langchain-google-vertexai"
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "id": "CVE-2025-3248",
+      "url": "https://osv.dev/vulnerability/CVE-2025-3248",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.99992,
+      "in_kev": true,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2025-3248",
+      "url": "https://osv.dev/vulnerability/CVE-2025-3248",
+      "package": "langflow-base",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.99992,
+      "in_kev": true,
+      "safe_version": "0.10.3"
+    },
+    {
+      "id": "CVE-2026-33017",
+      "url": "https://osv.dev/vulnerability/CVE-2026-33017",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.96814,
+      "in_kev": true,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2025-34291",
+      "url": "https://osv.dev/vulnerability/CVE-2025-34291",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.93656,
+      "in_kev": true,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2026-55255",
+      "url": "https://osv.dev/vulnerability/CVE-2026-55255",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.69162,
+      "in_kev": true,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2026-0770",
+      "url": "https://osv.dev/vulnerability/CVE-2026-0770",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.62562,
+      "in_kev": true,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2026-59822",
+      "url": "https://osv.dev/vulnerability/CVE-2026-59822",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.13541,
+      "in_kev": true,
+      "safe_version": "1.100.4"
+    },
+    {
+      "id": "CVE-2025-68664",
+      "url": "https://osv.dev/vulnerability/CVE-2025-68664",
+      "package": "langchain-core",
+      "theme_ids": [
+        "agent_mcp",
+        "prompt_injection"
+      ],
+      "epss": 0.44131,
+      "in_kev": false,
+      "safe_version": "1.3.3"
+    },
+    {
+      "id": "CVE-2026-35029",
+      "url": "https://osv.dev/vulnerability/CVE-2026-35029",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.39743,
+      "in_kev": false,
+      "safe_version": "1.100.4"
+    },
+    {
+      "id": "CVE-2026-27966",
+      "url": "https://osv.dev/vulnerability/CVE-2026-27966",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp",
+        "prompt_injection"
+      ],
+      "epss": 0.35279,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2026-21445",
+      "url": "https://osv.dev/vulnerability/CVE-2026-21445",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.35044,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2026-21445",
+      "url": "https://osv.dev/vulnerability/CVE-2026-21445",
+      "package": "langflow-base",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.35044,
+      "in_kev": false,
+      "safe_version": "0.10.3"
+    },
+    {
+      "id": "CVE-2026-33309",
+      "url": "https://osv.dev/vulnerability/CVE-2026-33309",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.314,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2025-2828",
+      "url": "https://osv.dev/vulnerability/CVE-2025-2828",
+      "package": "langchain-community",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.22038,
+      "in_kev": false,
+      "safe_version": "0.3.27"
+    },
+    {
+      "id": "CVE-2026-33497",
+      "url": "https://osv.dev/vulnerability/CVE-2026-33497",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.21268,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2026-55450",
+      "url": "https://osv.dev/vulnerability/CVE-2026-55450",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.16503,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2024-8309",
+      "url": "https://osv.dev/vulnerability/CVE-2024-8309",
+      "package": "langchain",
+      "theme_ids": [
+        "agent_mcp",
+        "data_poisoning",
+        "prompt_injection"
+      ],
+      "epss": 0.13629,
+      "in_kev": false,
+      "safe_version": "1.3.9"
+    },
+    {
+      "id": "CVE-2026-7873",
+      "url": "https://osv.dev/vulnerability/CVE-2026-7873",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.06917,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2025-68477",
+      "url": "https://osv.dev/vulnerability/CVE-2025-68477",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.06748,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2026-33484",
+      "url": "https://osv.dev/vulnerability/CVE-2026-33484",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.06483,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2025-68478",
+      "url": "https://osv.dev/vulnerability/CVE-2025-68478",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.06196,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2026-59823",
+      "url": "https://osv.dev/vulnerability/CVE-2026-59823",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.05467,
+      "in_kev": false,
+      "safe_version": "1.100.4"
+    },
+    {
+      "id": "CVE-2026-42048",
+      "url": "https://osv.dev/vulnerability/CVE-2026-42048",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.04357,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2026-49468",
+      "url": "https://osv.dev/vulnerability/CVE-2026-49468",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.0365,
+      "in_kev": false,
+      "safe_version": "1.100.4"
+    },
+    {
+      "id": "CVE-2026-67325",
+      "url": "https://osv.dev/vulnerability/CVE-2026-67325",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.02209,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-37004",
+      "url": "https://osv.dev/vulnerability/CVE-2026-37004",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.02203,
+      "in_kev": false,
+      "safe_version": "1.100.4"
+    },
+    {
+      "id": "CVE-2025-6984",
+      "url": "https://osv.dev/vulnerability/CVE-2025-6984",
+      "package": "langchain-community",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.01783,
+      "in_kev": false,
+      "safe_version": "0.3.27"
+    },
+    {
+      "id": "CVE-2024-28088",
+      "url": "https://osv.dev/vulnerability/CVE-2024-28088",
+      "package": "langchain",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.01726,
+      "in_kev": false,
+      "safe_version": "1.3.9"
+    },
+    {
+      "id": "CVE-2024-28088",
+      "url": "https://osv.dev/vulnerability/CVE-2024-28088",
+      "package": "langchain-core",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.01726,
+      "in_kev": false,
+      "safe_version": "1.3.3"
+    },
+    {
+      "id": "CVE-2026-112403",
+      "url": "https://osv.dev/vulnerability/CVE-2026-112403",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.01711,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2025-47273",
+      "url": "https://osv.dev/vulnerability/CVE-2025-47273",
+      "package": "setuptools",
+      "theme_ids": [],
+      "epss": 0.0162,
+      "in_kev": false,
+      "safe_version": "84.1.0"
+    },
+    {
+      "id": "CVE-2026-33873",
+      "url": "https://osv.dev/vulnerability/CVE-2026-33873",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.01588,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2026-79657",
+      "url": "https://osv.dev/vulnerability/CVE-2026-79657",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.01546,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-105697",
+      "url": "https://osv.dev/vulnerability/CVE-2026-105697",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.01494,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2026-105697",
+      "url": "https://osv.dev/vulnerability/CVE-2026-105697",
+      "package": "langflow-base",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.01494,
+      "in_kev": false,
+      "safe_version": "0.10.3"
+    },
+    {
+      "id": "CVE-2026-34070",
+      "url": "https://osv.dev/vulnerability/CVE-2026-34070",
+      "package": "langchain-core",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.01488,
+      "in_kev": false,
+      "safe_version": "1.3.3"
+    },
+    {
+      "id": "CVE-2026-47101",
+      "url": "https://osv.dev/vulnerability/CVE-2026-47101",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.01396,
+      "in_kev": false,
+      "safe_version": "1.100.4"
+    },
+    {
+      "id": "CVE-2026-33231",
+      "url": "https://osv.dev/vulnerability/CVE-2026-33231",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.01351,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-112900",
+      "url": "https://osv.dev/vulnerability/CVE-2026-112900",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.01303,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-67323",
+      "url": "https://osv.dev/vulnerability/CVE-2026-67323",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.01251,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-47102",
+      "url": "https://osv.dev/vulnerability/CVE-2026-47102",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.01048,
+      "in_kev": false,
+      "safe_version": "1.100.4"
+    },
+    {
+      "id": "CVE-2025-14009",
+      "url": "https://osv.dev/vulnerability/CVE-2025-14009",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.01021,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-112393",
+      "url": "https://osv.dev/vulnerability/CVE-2026-112393",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.01019,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2024-23342",
+      "url": "https://osv.dev/vulnerability/CVE-2024-23342",
+      "package": "ecdsa",
+      "theme_ids": [],
+      "epss": 0.00985,
+      "in_kev": false,
+      "safe_version": "none"
+    },
+    {
+      "id": "CVE-2026-0847",
+      "url": "https://osv.dev/vulnerability/CVE-2026-0847",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00985,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-48519",
+      "url": "https://osv.dev/vulnerability/CVE-2026-48519",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00927,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2026-25087",
+      "url": "https://osv.dev/vulnerability/CVE-2026-25087",
+      "package": "pyarrow",
+      "theme_ids": [],
+      "epss": 0.00848,
+      "in_kev": false,
+      "safe_version": "23.0.1"
+    },
+    {
+      "id": "CVE-2026-0848",
+      "url": "https://osv.dev/vulnerability/CVE-2026-0848",
+      "package": "nltk",
+      "theme_ids": [
+        "model_supply_chain"
+      ],
+      "epss": 0.00829,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-10561",
+      "url": "https://osv.dev/vulnerability/CVE-2026-10561",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.0082,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2026-73623",
+      "url": "https://osv.dev/vulnerability/CVE-2026-73623",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.00801,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2025-69534",
+      "url": "https://osv.dev/vulnerability/CVE-2025-69534",
+      "package": "markdown",
+      "theme_ids": [],
+      "epss": 0.00785,
+      "in_kev": false,
+      "safe_version": "3.8.1"
+    },
+    {
+      "id": "CVE-2024-1455",
+      "url": "https://osv.dev/vulnerability/CVE-2024-1455",
+      "package": "langchain-core",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00764,
+      "in_kev": false,
+      "safe_version": "1.3.3"
+    },
+    {
+      "id": "CVE-2026-42215",
+      "url": "https://osv.dev/vulnerability/CVE-2026-42215",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.00762,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-59821",
+      "url": "https://osv.dev/vulnerability/CVE-2026-59821",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.00729,
+      "in_kev": false,
+      "safe_version": "1.100.4"
+    },
+    {
+      "id": "CVE-2026-40192",
+      "url": "https://osv.dev/vulnerability/CVE-2026-40192",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00712,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-96639",
+      "url": "https://osv.dev/vulnerability/CVE-2026-96639",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00697,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-112398",
+      "url": "https://osv.dev/vulnerability/CVE-2026-112398",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00696,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-35030",
+      "url": "https://osv.dev/vulnerability/CVE-2026-35030",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.00696,
+      "in_kev": false,
+      "safe_version": "1.100.4"
+    },
+    {
+      "id": "CVE-2026-112396",
+      "url": "https://osv.dev/vulnerability/CVE-2026-112396",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00694,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2024-3095",
+      "url": "https://osv.dev/vulnerability/CVE-2024-3095",
+      "package": "langchain-community",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00691,
+      "in_kev": false,
+      "safe_version": "0.3.27"
+    },
+    {
+      "id": "CVE-2024-2057",
+      "url": "https://osv.dev/vulnerability/CVE-2024-2057",
+      "package": "langchain-community",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.0068,
+      "in_kev": false,
+      "safe_version": "0.3.27"
+    },
+    {
+      "id": "CVE-2026-73625",
+      "url": "https://osv.dev/vulnerability/CVE-2026-73625",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.00676,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-33236",
+      "url": "https://osv.dev/vulnerability/CVE-2026-33236",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00672,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-80205",
+      "url": "https://osv.dev/vulnerability/CVE-2026-80205",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00651,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-112401",
+      "url": "https://osv.dev/vulnerability/CVE-2026-112401",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00649,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-63312",
+      "url": "https://osv.dev/vulnerability/CVE-2026-63312",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00647,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-112902",
+      "url": "https://osv.dev/vulnerability/CVE-2026-112902",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00638,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-145673",
+      "url": "https://osv.dev/vulnerability/CVE-2026-145673",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.00631,
+      "in_kev": false,
+      "safe_version": "1.100.4"
+    },
+    {
+      "id": "CVE-2026-110858",
+      "url": "https://osv.dev/vulnerability/CVE-2026-110858",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.00614,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-12773",
+      "url": "https://osv.dev/vulnerability/CVE-2026-12773",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.00604,
+      "in_kev": false,
+      "safe_version": "1.100.4"
+    },
+    {
+      "id": "CVE-2026-96640",
+      "url": "https://osv.dev/vulnerability/CVE-2026-96640",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00604,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-112404",
+      "url": "https://osv.dev/vulnerability/CVE-2026-112404",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00603,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-112394",
+      "url": "https://osv.dev/vulnerability/CVE-2026-112394",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.006,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2025-69872",
+      "url": "https://osv.dev/vulnerability/CVE-2025-69872",
+      "package": "diskcache",
+      "theme_ids": [],
+      "epss": 0.00599,
+      "in_kev": false,
+      "safe_version": "none"
+    },
+    {
+      "id": "CVE-2025-57760",
+      "url": "https://osv.dev/vulnerability/CVE-2025-57760",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00594,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2025-57760",
+      "url": "https://osv.dev/vulnerability/CVE-2025-57760",
+      "package": "langflow-base",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00594,
+      "in_kev": false,
+      "safe_version": "0.10.3"
+    },
+    {
+      "id": "CVE-2026-112400",
+      "url": "https://osv.dev/vulnerability/CVE-2026-112400",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00594,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-112402",
+      "url": "https://osv.dev/vulnerability/CVE-2026-112402",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00594,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-112894",
+      "url": "https://osv.dev/vulnerability/CVE-2026-112894",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00594,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-112895",
+      "url": "https://osv.dev/vulnerability/CVE-2026-112895",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00594,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-112390",
+      "url": "https://osv.dev/vulnerability/CVE-2026-112390",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00593,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-42284",
+      "url": "https://osv.dev/vulnerability/CVE-2026-42284",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.00593,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-112893",
+      "url": "https://osv.dev/vulnerability/CVE-2026-112893",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00592,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-76220",
+      "url": "https://osv.dev/vulnerability/CVE-2026-76220",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.0059,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-145676",
+      "url": "https://osv.dev/vulnerability/CVE-2026-145676",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.00588,
+      "in_kev": false,
+      "safe_version": "1.100.4"
+    },
+    {
+      "id": "CVE-2026-0846",
+      "url": "https://osv.dev/vulnerability/CVE-2026-0846",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00581,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-112391",
+      "url": "https://osv.dev/vulnerability/CVE-2026-112391",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00581,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-54293",
+      "url": "https://osv.dev/vulnerability/CVE-2026-54293",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00581,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-126297",
+      "url": "https://osv.dev/vulnerability/CVE-2026-126297",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00577,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-126298",
+      "url": "https://osv.dev/vulnerability/CVE-2026-126298",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00577,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-126299",
+      "url": "https://osv.dev/vulnerability/CVE-2026-126299",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00577,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-126301",
+      "url": "https://osv.dev/vulnerability/CVE-2026-126301",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00575,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-112399",
+      "url": "https://osv.dev/vulnerability/CVE-2026-112399",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00573,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-112406",
+      "url": "https://osv.dev/vulnerability/CVE-2026-112406",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00573,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-129222",
+      "url": "https://osv.dev/vulnerability/CVE-2026-129222",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00561,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-76218",
+      "url": "https://osv.dev/vulnerability/CVE-2026-76218",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.0056,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-126303",
+      "url": "https://osv.dev/vulnerability/CVE-2026-126303",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00559,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-78676",
+      "url": "https://osv.dev/vulnerability/CVE-2026-78676",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.00556,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-112891",
+      "url": "https://osv.dev/vulnerability/CVE-2026-112891",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00549,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-129223",
+      "url": "https://osv.dev/vulnerability/CVE-2026-129223",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00543,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-129224",
+      "url": "https://osv.dev/vulnerability/CVE-2026-129224",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00536,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-129228",
+      "url": "https://osv.dev/vulnerability/CVE-2026-129228",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00536,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-129232",
+      "url": "https://osv.dev/vulnerability/CVE-2026-129232",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00536,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-112397",
+      "url": "https://osv.dev/vulnerability/CVE-2026-112397",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00532,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-112901",
+      "url": "https://osv.dev/vulnerability/CVE-2026-112901",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00532,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-128139",
+      "url": "https://osv.dev/vulnerability/CVE-2026-128139",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00532,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-112392",
+      "url": "https://osv.dev/vulnerability/CVE-2026-112392",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.0053,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-59890",
+      "url": "https://osv.dev/vulnerability/CVE-2026-59890",
+      "package": "setuptools",
+      "theme_ids": [],
+      "epss": 0.0053,
+      "in_kev": false,
+      "safe_version": "84.1.0"
+    },
+    {
+      "id": "CVE-2025-65106",
+      "url": "https://osv.dev/vulnerability/CVE-2025-65106",
+      "package": "langchain-core",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00528,
+      "in_kev": false,
+      "safe_version": "1.3.3"
+    },
+    {
+      "id": "CVE-2026-126300",
+      "url": "https://osv.dev/vulnerability/CVE-2026-126300",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00522,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-55379",
+      "url": "https://osv.dev/vulnerability/CVE-2026-55379",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00522,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-34046",
+      "url": "https://osv.dev/vulnerability/CVE-2026-34046",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00521,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2026-34046",
+      "url": "https://osv.dev/vulnerability/CVE-2026-34046",
+      "package": "langflow-base",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00521,
+      "in_kev": false,
+      "safe_version": "0.10.3"
+    },
+    {
+      "id": "CVE-2026-84377",
+      "url": "https://osv.dev/vulnerability/CVE-2026-84377",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.00521,
+      "in_kev": false,
+      "safe_version": "1.100.4"
+    },
+    {
+      "id": "CVE-2026-112395",
+      "url": "https://osv.dev/vulnerability/CVE-2026-112395",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00518,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-55380",
+      "url": "https://osv.dev/vulnerability/CVE-2026-55380",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00518,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-12795",
+      "url": "https://osv.dev/vulnerability/CVE-2026-12795",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.00509,
+      "in_kev": false,
+      "safe_version": "1.100.4"
+    },
+    {
+      "id": "CVE-2026-78677",
+      "url": "https://osv.dev/vulnerability/CVE-2026-78677",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.00506,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-72818",
+      "url": "https://osv.dev/vulnerability/CVE-2026-72818",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00505,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-112892",
+      "url": "https://osv.dev/vulnerability/CVE-2026-112892",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00503,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-112899",
+      "url": "https://osv.dev/vulnerability/CVE-2026-112899",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00502,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-96778",
+      "url": "https://osv.dev/vulnerability/CVE-2026-96778",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00492,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-128066",
+      "url": "https://osv.dev/vulnerability/CVE-2026-128066",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00488,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-76221",
+      "url": "https://osv.dev/vulnerability/CVE-2026-76221",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.00485,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-129225",
+      "url": "https://osv.dev/vulnerability/CVE-2026-129225",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.0048,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-129226",
+      "url": "https://osv.dev/vulnerability/CVE-2026-129226",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.0048,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-129227",
+      "url": "https://osv.dev/vulnerability/CVE-2026-129227",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.0048,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-129231",
+      "url": "https://osv.dev/vulnerability/CVE-2026-129231",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.0048,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-112897",
+      "url": "https://osv.dev/vulnerability/CVE-2026-112897",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00479,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-128067",
+      "url": "https://osv.dev/vulnerability/CVE-2026-128067",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00477,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-54058",
+      "url": "https://osv.dev/vulnerability/CVE-2026-54058",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00476,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-112896",
+      "url": "https://osv.dev/vulnerability/CVE-2026-112896",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00475,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-112898",
+      "url": "https://osv.dev/vulnerability/CVE-2026-112898",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.0046,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-62388",
+      "url": "https://osv.dev/vulnerability/CVE-2026-62388",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00457,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-59197",
+      "url": "https://osv.dev/vulnerability/CVE-2026-59197",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00445,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-129221",
+      "url": "https://osv.dev/vulnerability/CVE-2026-129221",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.0044,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-33053",
+      "url": "https://osv.dev/vulnerability/CVE-2026-33053",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00439,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2026-79675",
+      "url": "https://osv.dev/vulnerability/CVE-2026-79675",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00436,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-44243",
+      "url": "https://osv.dev/vulnerability/CVE-2026-44243",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.00435,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-45833",
+      "url": "https://osv.dev/vulnerability/CVE-2026-45833",
+      "package": "chromadb",
+      "theme_ids": [],
+      "epss": 0.00435,
+      "in_kev": false,
+      "safe_version": "none"
+    },
+    {
+      "id": "CVE-2026-96644",
+      "url": "https://osv.dev/vulnerability/CVE-2026-96644",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00433,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-78681",
+      "url": "https://osv.dev/vulnerability/CVE-2026-78681",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00432,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-55447",
+      "url": "https://osv.dev/vulnerability/CVE-2026-55447",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00431,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2026-67326",
+      "url": "https://osv.dev/vulnerability/CVE-2026-67326",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.00426,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-26013",
+      "url": "https://osv.dev/vulnerability/CVE-2026-26013",
+      "package": "langchain-core",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00424,
+      "in_kev": false,
+      "safe_version": "1.3.3"
+    },
+    {
+      "id": "CVE-2026-114145",
+      "url": "https://osv.dev/vulnerability/CVE-2026-114145",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.00423,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-87819",
+      "url": "https://osv.dev/vulnerability/CVE-2026-87819",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.00423,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-81722",
+      "url": "https://osv.dev/vulnerability/CVE-2026-81722",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00421,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-87817",
+      "url": "https://osv.dev/vulnerability/CVE-2026-87817",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.00419,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-54060",
+      "url": "https://osv.dev/vulnerability/CVE-2026-54060",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00418,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-110857",
+      "url": "https://osv.dev/vulnerability/CVE-2026-110857",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.00417,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-54059",
+      "url": "https://osv.dev/vulnerability/CVE-2026-54059",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.0041,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-59820",
+      "url": "https://osv.dev/vulnerability/CVE-2026-59820",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.0041,
+      "in_kev": false,
+      "safe_version": "1.100.4"
+    },
+    {
+      "id": "CVE-2026-44843",
+      "url": "https://osv.dev/vulnerability/CVE-2026-44843",
+      "package": "langchain-core",
+      "theme_ids": [
+        "agent_mcp",
+        "prompt_injection"
+      ],
+      "epss": 0.00406,
+      "in_kev": false,
+      "safe_version": "1.3.3"
+    },
+    {
+      "id": "CVE-2026-25990",
+      "url": "https://osv.dev/vulnerability/CVE-2026-25990",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00403,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-100689",
+      "url": "https://osv.dev/vulnerability/CVE-2026-100689",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.00401,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-128140",
+      "url": "https://osv.dev/vulnerability/CVE-2026-128140",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00401,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-31241",
+      "url": "https://osv.dev/vulnerability/CVE-2026-31241",
+      "package": "mem0ai",
+      "theme_ids": [],
+      "epss": 0.00401,
+      "in_kev": false,
+      "safe_version": "2.0.18"
+    },
+    {
+      "id": "CVE-2026-114501",
+      "url": "https://osv.dev/vulnerability/CVE-2026-114501",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.004,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2024-10940",
+      "url": "https://osv.dev/vulnerability/CVE-2024-10940",
+      "package": "langchain-core",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00396,
+      "in_kev": false,
+      "safe_version": "1.3.3"
+    },
+    {
+      "id": "CVE-2026-6597",
+      "url": "https://osv.dev/vulnerability/CVE-2026-6597",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00396,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2026-96642",
+      "url": "https://osv.dev/vulnerability/CVE-2026-96642",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00395,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-110859",
+      "url": "https://osv.dev/vulnerability/CVE-2026-110859",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.00387,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-31240",
+      "url": "https://osv.dev/vulnerability/CVE-2026-31240",
+      "package": "mem0ai",
+      "theme_ids": [
+        "data_poisoning"
+      ],
+      "epss": 0.00387,
+      "in_kev": false,
+      "safe_version": "2.0.18"
+    },
+    {
+      "id": "CVE-2026-59199",
+      "url": "https://osv.dev/vulnerability/CVE-2026-59199",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00385,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-59200",
+      "url": "https://osv.dev/vulnerability/CVE-2026-59200",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00385,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-59204",
+      "url": "https://osv.dev/vulnerability/CVE-2026-59204",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00385,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-59205",
+      "url": "https://osv.dev/vulnerability/CVE-2026-59205",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00385,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-109956",
+      "url": "https://osv.dev/vulnerability/CVE-2026-109956",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00378,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-33230",
+      "url": "https://osv.dev/vulnerability/CVE-2026-33230",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00377,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-126296",
+      "url": "https://osv.dev/vulnerability/CVE-2026-126296",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00376,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-48520",
+      "url": "https://osv.dev/vulnerability/CVE-2026-48520",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00376,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2026-96637",
+      "url": "https://osv.dev/vulnerability/CVE-2026-96637",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00373,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-96643",
+      "url": "https://osv.dev/vulnerability/CVE-2026-96643",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00373,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-62385",
+      "url": "https://osv.dev/vulnerability/CVE-2026-62385",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00367,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-73622",
+      "url": "https://osv.dev/vulnerability/CVE-2026-73622",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.00366,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-96636",
+      "url": "https://osv.dev/vulnerability/CVE-2026-96636",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00364,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-96638",
+      "url": "https://osv.dev/vulnerability/CVE-2026-96638",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00364,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-96641",
+      "url": "https://osv.dev/vulnerability/CVE-2026-96641",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00364,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-66393",
+      "url": "https://osv.dev/vulnerability/CVE-2026-66393",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00363,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-96748",
+      "url": "https://osv.dev/vulnerability/CVE-2026-96748",
+      "package": "pymongo",
+      "theme_ids": [],
+      "epss": 0.00361,
+      "in_kev": false,
+      "safe_version": "4.18.3"
+    },
+    {
+      "id": "CVE-2026-76217",
+      "url": "https://osv.dev/vulnerability/CVE-2026-76217",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.0036,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-65915",
+      "url": "https://osv.dev/vulnerability/CVE-2026-65915",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00359,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-73620",
+      "url": "https://osv.dev/vulnerability/CVE-2026-73620",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.00359,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2024-5998",
+      "url": "https://osv.dev/vulnerability/CVE-2024-5998",
+      "package": "langchain",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00358,
+      "in_kev": false,
+      "safe_version": "1.3.9"
+    },
+    {
+      "id": "CVE-2024-5998",
+      "url": "https://osv.dev/vulnerability/CVE-2024-5998",
+      "package": "langchain-community",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00358,
+      "in_kev": false,
+      "safe_version": "0.3.27"
+    },
+    {
+      "id": "CVE-2026-12796",
+      "url": "https://osv.dev/vulnerability/CVE-2026-12796",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.00358,
+      "in_kev": false,
+      "safe_version": "1.100.4"
+    },
+    {
+      "id": "CVE-2026-81726",
+      "url": "https://osv.dev/vulnerability/CVE-2026-81726",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00358,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-33760",
+      "url": "https://osv.dev/vulnerability/CVE-2026-33760",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00357,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2026-31245",
+      "url": "https://osv.dev/vulnerability/CVE-2026-31245",
+      "package": "mem0ai",
+      "theme_ids": [],
+      "epss": 0.00348,
+      "in_kev": false,
+      "safe_version": "2.0.18"
+    },
+    {
+      "id": "CVE-2026-42867",
+      "url": "https://osv.dev/vulnerability/CVE-2026-42867",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00348,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2026-73624",
+      "url": "https://osv.dev/vulnerability/CVE-2026-73624",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.00348,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-81723",
+      "url": "https://osv.dev/vulnerability/CVE-2026-81723",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00348,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-45830",
+      "url": "https://osv.dev/vulnerability/CVE-2026-45830",
+      "package": "chromadb",
+      "theme_ids": [],
+      "epss": 0.00345,
+      "in_kev": false,
+      "safe_version": "none"
+    },
+    {
+      "id": "CVE-2025-0628",
+      "url": "https://osv.dev/vulnerability/CVE-2025-0628",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.00344,
+      "in_kev": false,
+      "safe_version": "1.100.4"
+    },
+    {
+      "id": "CVE-2026-59819",
+      "url": "https://osv.dev/vulnerability/CVE-2026-59819",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.00342,
+      "in_kev": false,
+      "safe_version": "1.100.4"
+    },
+    {
+      "id": "CVE-2026-12770",
+      "url": "https://osv.dev/vulnerability/CVE-2026-12770",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.00337,
+      "in_kev": false,
+      "safe_version": "1.100.4"
+    },
+    {
+      "id": "CVE-2026-78679",
+      "url": "https://osv.dev/vulnerability/CVE-2026-78679",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.00336,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-76222",
+      "url": "https://osv.dev/vulnerability/CVE-2026-76222",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.00333,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-81725",
+      "url": "https://osv.dev/vulnerability/CVE-2026-81725",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00333,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-81724",
+      "url": "https://osv.dev/vulnerability/CVE-2026-81724",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00332,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-67322",
+      "url": "https://osv.dev/vulnerability/CVE-2026-67322",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.00328,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-7597",
+      "url": "https://osv.dev/vulnerability/CVE-2026-7597",
+      "package": "mem0ai",
+      "theme_ids": [],
+      "epss": 0.0032,
+      "in_kev": false,
+      "safe_version": "2.0.18"
+    },
+    {
+      "id": "CVE-2026-80206",
+      "url": "https://osv.dev/vulnerability/CVE-2026-80206",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00316,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-78682",
+      "url": "https://osv.dev/vulnerability/CVE-2026-78682",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00314,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-79676",
+      "url": "https://osv.dev/vulnerability/CVE-2026-79676",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00314,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-59198",
+      "url": "https://osv.dev/vulnerability/CVE-2026-59198",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00313,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2024-33663",
+      "url": "https://osv.dev/vulnerability/CVE-2024-33663",
+      "package": "python-jose",
+      "theme_ids": [],
+      "epss": 0.00307,
+      "in_kev": false,
+      "safe_version": "none"
+    },
+    {
+      "id": "CVE-2026-40087",
+      "url": "https://osv.dev/vulnerability/CVE-2026-40087",
+      "package": "langchain-core",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00306,
+      "in_kev": false,
+      "safe_version": "1.3.3"
+    },
+    {
+      "id": "CVE-2026-78678",
+      "url": "https://osv.dev/vulnerability/CVE-2026-78678",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.00302,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-9205",
+      "url": "https://osv.dev/vulnerability/CVE-2026-9205",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00302,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2024-2965",
+      "url": "https://osv.dev/vulnerability/CVE-2024-2965",
+      "package": "langchain",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00301,
+      "in_kev": false,
+      "safe_version": "1.3.9"
+    },
+    {
+      "id": "CVE-2024-2965",
+      "url": "https://osv.dev/vulnerability/CVE-2024-2965",
+      "package": "langchain-community",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00301,
+      "in_kev": false,
+      "safe_version": "0.3.27"
+    },
+    {
+      "id": "CVE-2026-76219",
+      "url": "https://osv.dev/vulnerability/CVE-2026-76219",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.00299,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-78683",
+      "url": "https://osv.dev/vulnerability/CVE-2026-78683",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00298,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-6596",
+      "url": "https://osv.dev/vulnerability/CVE-2026-6596",
+      "package": "langflow-base",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00296,
+      "in_kev": false,
+      "safe_version": "0.10.3"
+    },
+    {
+      "id": "CVE-2026-73619",
+      "url": "https://osv.dev/vulnerability/CVE-2026-73619",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.00291,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-12771",
+      "url": "https://osv.dev/vulnerability/CVE-2026-12771",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.00288,
+      "in_kev": false,
+      "safe_version": "1.100.4"
+    },
+    {
+      "id": "CVE-2026-12799",
+      "url": "https://osv.dev/vulnerability/CVE-2026-12799",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.00288,
+      "in_kev": false,
+      "safe_version": "1.100.4"
+    },
+    {
+      "id": "CVE-2026-79674",
+      "url": "https://osv.dev/vulnerability/CVE-2026-79674",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00283,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-63311",
+      "url": "https://osv.dev/vulnerability/CVE-2026-63311",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.0028,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-110856",
+      "url": "https://osv.dev/vulnerability/CVE-2026-110856",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.00279,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-41481",
+      "url": "https://osv.dev/vulnerability/CVE-2026-41481",
+      "package": "langchain-text-splitters",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.0027,
+      "in_kev": false,
+      "safe_version": "1.1.2"
+    },
+    {
+      "id": "CVE-2026-88029",
+      "url": "https://osv.dev/vulnerability/CVE-2026-88029",
+      "package": "pymongo",
+      "theme_ids": [],
+      "epss": 0.00265,
+      "in_kev": false,
+      "safe_version": "4.18.3"
+    },
+    {
+      "id": "CVE-2026-12772",
+      "url": "https://osv.dev/vulnerability/CVE-2026-12772",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.00262,
+      "in_kev": false,
+      "safe_version": "1.100.4"
+    },
+    {
+      "id": "CVE-2026-12798",
+      "url": "https://osv.dev/vulnerability/CVE-2026-12798",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.00262,
+      "in_kev": false,
+      "safe_version": "1.100.4"
+    },
+    {
+      "id": "CVE-2026-12372",
+      "url": "https://osv.dev/vulnerability/CVE-2026-12372",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.0026,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-69097",
+      "url": "https://osv.dev/vulnerability/CVE-2026-69097",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.00256,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-44244",
+      "url": "https://osv.dev/vulnerability/CVE-2026-44244",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.00246,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-110855",
+      "url": "https://osv.dev/vulnerability/CVE-2026-110855",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.00242,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-6599",
+      "url": "https://osv.dev/vulnerability/CVE-2026-6599",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00242,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2026-45831",
+      "url": "https://osv.dev/vulnerability/CVE-2026-45831",
+      "package": "chromadb",
+      "theme_ids": [],
+      "epss": 0.00237,
+      "in_kev": false,
+      "safe_version": "none"
+    },
+    {
+      "id": "CVE-2026-105698",
+      "url": "https://osv.dev/vulnerability/CVE-2026-105698",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00234,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2026-105698",
+      "url": "https://osv.dev/vulnerability/CVE-2026-105698",
+      "package": "langflow-base",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00234,
+      "in_kev": false,
+      "safe_version": "0.10.3"
+    },
+    {
+      "id": "CVE-2026-129230",
+      "url": "https://osv.dev/vulnerability/CVE-2026-129230",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00234,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-41182",
+      "url": "https://osv.dev/vulnerability/CVE-2026-41182",
+      "package": "langsmith",
+      "theme_ids": [],
+      "epss": 0.00227,
+      "in_kev": false,
+      "safe_version": "0.8.18"
+    },
+    {
+      "id": "CVE-2026-12797",
+      "url": "https://osv.dev/vulnerability/CVE-2026-12797",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.00226,
+      "in_kev": false,
+      "safe_version": "1.100.4"
+    },
+    {
+      "id": "CVE-2026-128134",
+      "url": "https://osv.dev/vulnerability/CVE-2026-128134",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00225,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-129234",
+      "url": "https://osv.dev/vulnerability/CVE-2026-129234",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00225,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-55423",
+      "url": "https://osv.dev/vulnerability/CVE-2026-55423",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.0022,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2026-12261",
+      "url": "https://osv.dev/vulnerability/CVE-2026-12261",
+      "package": "nltk",
+      "theme_ids": [
+        "model_supply_chain"
+      ],
+      "epss": 0.00211,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-73621",
+      "url": "https://osv.dev/vulnerability/CVE-2026-73621",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.00211,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-96749",
+      "url": "https://osv.dev/vulnerability/CVE-2026-96749",
+      "package": "pymongo",
+      "theme_ids": [],
+      "epss": 0.00207,
+      "in_kev": false,
+      "safe_version": "4.18.3"
+    },
+    {
+      "id": "CVE-2026-70626",
+      "url": "https://osv.dev/vulnerability/CVE-2026-70626",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00205,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-45134",
+      "url": "https://osv.dev/vulnerability/CVE-2026-45134",
+      "package": "langchain",
+      "theme_ids": [
+        "agent_mcp",
+        "prompt_injection"
+      ],
+      "epss": 0.00199,
+      "in_kev": false,
+      "safe_version": "1.3.9"
+    },
+    {
+      "id": "CVE-2026-45134",
+      "url": "https://osv.dev/vulnerability/CVE-2026-45134",
+      "package": "langsmith",
+      "theme_ids": [
+        "prompt_injection"
+      ],
+      "epss": 0.00199,
+      "in_kev": false,
+      "safe_version": "0.8.18"
+    },
+    {
+      "id": "CVE-2025-71408",
+      "url": "https://osv.dev/vulnerability/CVE-2025-71408",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00198,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-55798",
+      "url": "https://osv.dev/vulnerability/CVE-2026-55798",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00197,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-12252",
+      "url": "https://osv.dev/vulnerability/CVE-2026-12252",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00195,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-96747",
+      "url": "https://osv.dev/vulnerability/CVE-2026-96747",
+      "package": "pymongo",
+      "theme_ids": [],
+      "epss": 0.0019,
+      "in_kev": false,
+      "safe_version": "4.18.3"
+    },
+    {
+      "id": "CVE-2026-110860",
+      "url": "https://osv.dev/vulnerability/CVE-2026-110860",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.00188,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-81727",
+      "url": "https://osv.dev/vulnerability/CVE-2026-81727",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00178,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-42310",
+      "url": "https://osv.dev/vulnerability/CVE-2026-42310",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00174,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-59152",
+      "url": "https://osv.dev/vulnerability/CVE-2026-59152",
+      "package": "langsmith",
+      "theme_ids": [],
+      "epss": 0.00174,
+      "in_kev": false,
+      "safe_version": "0.8.18"
+    },
+    {
+      "id": "CVE-2026-78675",
+      "url": "https://osv.dev/vulnerability/CVE-2026-78675",
+      "package": "gitpython",
+      "theme_ids": [],
+      "epss": 0.00166,
+      "in_kev": false,
+      "safe_version": "3.2.1"
+    },
+    {
+      "id": "CVE-2026-41488",
+      "url": "https://osv.dev/vulnerability/CVE-2026-41488",
+      "package": "langchain-openai",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00164,
+      "in_kev": false,
+      "safe_version": "1.1.14"
+    },
+    {
+      "id": "CVE-2026-55443",
+      "url": "https://osv.dev/vulnerability/CVE-2026-55443",
+      "package": "langchain",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00158,
+      "in_kev": false,
+      "safe_version": "1.3.9"
+    },
+    {
+      "id": "CVE-2026-55443",
+      "url": "https://osv.dev/vulnerability/CVE-2026-55443",
+      "package": "langchain-anthropic",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00158,
+      "in_kev": false,
+      "safe_version": "1.4.6"
+    },
+    {
+      "id": "CVE-2026-6598",
+      "url": "https://osv.dev/vulnerability/CVE-2026-6598",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00158,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2026-78680",
+      "url": "https://osv.dev/vulnerability/CVE-2026-78680",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00155,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2025-71176",
+      "url": "https://osv.dev/vulnerability/CVE-2025-71176",
+      "package": "pytest",
+      "theme_ids": [],
+      "epss": 0.00154,
+      "in_kev": false,
+      "safe_version": "9.0.3"
+    },
+    {
+      "id": "CVE-2026-42311",
+      "url": "https://osv.dev/vulnerability/CVE-2026-42311",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00152,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-116575",
+      "url": "https://osv.dev/vulnerability/CVE-2026-116575",
+      "package": "mem0ai",
+      "theme_ids": [],
+      "epss": 0.00137,
+      "in_kev": false,
+      "safe_version": "2.0.18"
+    },
+    {
+      "id": "CVE-2026-42309",
+      "url": "https://osv.dev/vulnerability/CVE-2026-42309",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00135,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-42308",
+      "url": "https://osv.dev/vulnerability/CVE-2026-42308",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": 0.00116,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "CVE-2026-12259",
+      "url": "https://osv.dev/vulnerability/CVE-2026-12259",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": 0.00101,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-106435",
+      "url": "https://osv.dev/vulnerability/CVE-2026-106435",
+      "package": "pymongo",
+      "theme_ids": [],
+      "epss": 0.00094,
+      "in_kev": false,
+      "safe_version": "4.18.3"
+    },
+    {
+      "id": "CVE-2026-12061",
+      "url": "https://osv.dev/vulnerability/CVE-2026-12061",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": null,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-12072",
+      "url": "https://osv.dev/vulnerability/CVE-2026-12072",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": null,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-12074",
+      "url": "https://osv.dev/vulnerability/CVE-2026-12074",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": null,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-12075",
+      "url": "https://osv.dev/vulnerability/CVE-2026-12075",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": null,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-12243",
+      "url": "https://osv.dev/vulnerability/CVE-2026-12243",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": null,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "CVE-2026-12876",
+      "url": "https://osv.dev/vulnerability/CVE-2026-12876",
+      "package": "nltk",
+      "theme_ids": [],
+      "epss": null,
+      "in_kev": false,
+      "safe_version": "3.10.4"
+    },
+    {
+      "id": "GHSA-78g4-xqwv-q3g8",
+      "url": "https://osv.dev/vulnerability/GHSA-78g4-xqwv-q3g8",
+      "package": "pillow",
+      "theme_ids": [],
+      "epss": null,
+      "in_kev": false,
+      "safe_version": "13.0.0"
+    },
+    {
+      "id": "GHSA-g28h-2cmm-rj9x",
+      "url": "https://osv.dev/vulnerability/GHSA-g28h-2cmm-rj9x",
+      "package": "langchain-nvidia-ai-endpoints",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": null,
+      "in_kev": false,
+      "safe_version": "1.4.2"
+    },
+    {
+      "id": "GHSA-j8f7-x8jm-wmm4",
+      "url": "https://osv.dev/vulnerability/GHSA-j8f7-x8jm-wmm4",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": null,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "GHSA-j8f7-x8jm-wmm4",
+      "url": "https://osv.dev/vulnerability/GHSA-j8f7-x8jm-wmm4",
+      "package": "langflow-base",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": null,
+      "in_kev": false,
+      "safe_version": "0.10.3"
+    },
+    {
+      "id": "GHSA-xf7x-x43h-rpqh",
+      "url": "https://osv.dev/vulnerability/GHSA-xf7x-x43h-rpqh",
+      "package": "json-repair",
+      "theme_ids": [],
+      "epss": null,
+      "in_kev": false,
+      "safe_version": "0.60.1"
+    },
+    {
+      "id": "GHSA-xmj3-9gf7-h52w",
+      "url": "https://osv.dev/vulnerability/GHSA-xmj3-9gf7-h52w",
+      "package": "setuptools",
+      "theme_ids": [],
+      "epss": null,
+      "in_kev": false,
+      "safe_version": "84.1.0"
+    }
+  ]
+}

@@ -18,7 +18,7 @@
           "name": { "type": "string" },
           "ok": { "type": "boolean" },
           "items": { "type": "integer", "minimum": 0 },
-          "last_success": { "type": "string", "format": "date-time" },
+          "last_success": { "type": ["string", "null"], "format": "date-time" },
           "permission": { "type": "string" }
         }
       }
@@ -37,7 +37,7 @@
         ],
         "additionalProperties": false,
         "properties": {
-          "id": { "type": "string", "pattern": "^[a-z_]+$" },
+          "id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
           "label": { "type": "string" },
           "attack_momentum": { "type": "number" },
           "defence_momentum": { "type": "number" },
@@ -157,7 +157,8 @@
         "forecasts": { "type": ["integer", "null"], "minimum": 0 },
         "hits": { "type": ["integer", "null"], "minimum": 0 },
         "precision": { "type": ["number", "null"], "minimum": 0, "maximum": 1 },
-        "base_rate": { "type": ["number", "null"], "minimum": 0, "maximum": 1 }
+        "base_rate": { "type": ["number", "null"], "minimum": 0, "maximum": 1 },
+        "note": { "type": "string" }
       }
     }
   },
