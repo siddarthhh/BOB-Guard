@@ -1,0 +1,113 @@
+# config/themes.yaml
+# AI Storm Watch — theme definitions
+# A edits this file. B and C read only.
+#
+# context_filter: items from arXiv and HN must also contain at least one whole-word
+#   match of the context_keywords to be considered for any theme.
+# unclear rule: items matching BOTH attack + defence keywords, or NEITHER, are
+#   classified "unclear" and excluded from scoring.
+# zone assignment:
+#   1 = academic / arXiv
+#   2 = community / Hacker News
+#   3 = advisory / GitHub Advisories, EPSS, OSV
+#   4 = actively exploited / CISA KEV
+
+context_keywords:
+  - ai
+  - llm
+  - language model
+  - agent
+  - machine learning
+
+themes:
+  - id: prompt_injection
+    label: "Prompt Injection"
+    attack_keywords:
+      - prompt injection
+      - indirect injection
+      - jailbreak via prompt
+      - instruction override
+    defence_keywords:
+      - input sanitisation
+      - prompt hardening
+      - guardrail
+      - output filter
+    packages: []
+
+  - id: agent_mcp
+    label: "Agent / MCP Attacks"
+    attack_keywords:
+      - agent hijack
+      - MCP exploit
+      - tool poisoning
+      - autonomous agent attack
+    defence_keywords:
+      - agent sandbox
+      - tool validation
+      - least privilege agent
+      - MCP security
+    packages:
+      - langflow
+      - langchain
+      - llama-index
+      - mcp
+
+  - id: model_supply_chain
+    label: "Model Supply Chain"
+    attack_keywords:
+      - model poisoning
+      - backdoor model
+      - trojan model
+      - weight theft
+      - supply chain AI
+    defence_keywords:
+      - model signing
+      - provenance
+      - SBOM AI
+      - trusted registry
+    packages:
+      - transformers
+      - torch
+      - vllm
+      - ollama
+      - mlflow
+      - gradio
+
+  - id: data_poisoning
+    label: "Data Poisoning"
+    attack_keywords:
+      - training data poison
+      - label flip
+      - clean-label attack
+      - data manipulation
+    defence_keywords:
+      - data validation
+      - anomaly detection training
+      - certified defence
+    packages: []
+
+  - id: jailbreaks
+    label: "Jailbreaks"
+    attack_keywords:
+      - jailbreak
+      - alignment bypass
+      - refusal bypass
+      - do anything now
+    defence_keywords:
+      - constitutional AI
+      - refusal training
+    packages: []
+
+  - id: data_leakage
+    label: "Data Leakage"
+    attack_keywords:
+      - membership inference
+      - model inversion
+      - training data extraction
+      - PII leak
+    defence_keywords:
+      - differential privacy
+      - data minimisation
+      - federated learning
+      - unlearning
+    packages: []

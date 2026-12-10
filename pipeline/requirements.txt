@@ -1,0 +1,20 @@
+# pipeline/requirements.txt
+# Pipeline-only dependencies — do NOT install demo packages (langflow, langchain, etc.)
+
+# HTTP
+requests==2.32.3
+urllib3==2.2.3
+
+# Rate limiting / retry
+tenacity==9.0.0
+
+# YAML config parsing
+PyYAML==6.0.2
+
+# Date arithmetic
+python-dateutil==2.9.0.post0
+
+# Testing (dev only)
+pytest==8.3.4
+pytest-mock==3.14.0
+responses==0.25.3

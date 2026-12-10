@@ -1,0 +1,204 @@
+name: AI Storm Watch — Daily Pipeline
+
+on:
+  schedule:
+    # Run at 02:00 UTC every day
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Dry run (no issues filed, no commit)'
+        required: false
+        default: 'true'
+        type: choice
+        options: ['true', 'false']
+
+env:
+  # Default to dry_run=true; override via workflow_dispatch input
+  DRY_RUN: ${{ github.event.inputs.dry_run || 'true' }}
+  PYTHON_VERSION: '3.12'
+
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write      # commit data.json
+      issues: write        # file GitHub Issues
+
+    steps:
+      # -----------------------------------------------------------------------
+      # 1. Checkout
+      # -----------------------------------------------------------------------
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # full history needed by scorecard.py
+
+      # -----------------------------------------------------------------------
+      # 2. Set up Python
+      # -----------------------------------------------------------------------
+      - name: Set up Python ${{ env.PYTHON_VERSION }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: 'pip'
+          cache-dependency-path: pipeline/requirements.txt
+
+      - name: Install pipeline dependencies
+        run: |
+          pip install -r pipeline/requirements.txt
+          pip install jsonschema mcp PyYAML
+
+      # -----------------------------------------------------------------------
+      # 3. Run collect.py
+      # -----------------------------------------------------------------------
+      - name: Collect data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python pipeline/collect.py
+
+      # -----------------------------------------------------------------------
+      # 4. Run blast_radius.py
+      # -----------------------------------------------------------------------
+      - name: Blast-radius scan
+        run: python pipeline/blast_radius.py
+
+      # -----------------------------------------------------------------------
+      # 5. Run analyse.py
+      # -----------------------------------------------------------------------
+      - name: Analyse and write public/data.json
+        run: python analysis/analyse.py
+
+      # -----------------------------------------------------------------------
+      # 6. Run scorecard.py (needs git history — only after first real commit)
+      # -----------------------------------------------------------------------
+      - name: Update scorecard
+        run: python analysis/scorecard.py || echo "Scorecard skipped (not enough history)"
+
+      # -----------------------------------------------------------------------
+      # 7. Validate schema
+      # -----------------------------------------------------------------------
+      - name: Validate public/data.json against schema
+        run: |
+          python -m jsonschema -i public/data.json config/schema.json
+          echo "✓ Schema validation passed"
+
+      # -----------------------------------------------------------------------
+      # 8. Commit updated data.json
+      # -----------------------------------------------------------------------
+      - name: Commit public/data.json
+        if: env.DRY_RUN == 'false'
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add public/data.json
+          git diff --cached --quiet || git commit -m "chore: daily pipeline update [$(date -u +%Y-%m-%dT%H:%M:%SZ)]"
+          git push
+
+      # -----------------------------------------------------------------------
+      # 9. File GitHub Issues for alerts (max 3 per run, no duplicates)
+      # -----------------------------------------------------------------------
+      - name: File exposure / alert issues
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DRY_RUN: ${{ env.DRY_RUN }}
+        run: |
+          python - <<'PYEOF'
+          import json, os, subprocess, sys
+
+          DRY_RUN = os.environ.get("DRY_RUN", "true").lower() == "true"
+          REPO    = os.environ.get("GITHUB_REPOSITORY", "")
+          MAX_ISSUES = 3
+
+          with open("public/data.json") as f:
+              data = json.load(f)
+
+          issues_to_file = []
+
+          # --- Blast-radius CVE alerts ---
+          for vuln in data.get("blast_radius", {}).get("vulnerabilities", []):
+              epss   = vuln.get("epss") or 0
+              in_kev = vuln.get("in_kev") or False
+              if epss >= 0.5 or in_kev:
+                  title = f"[AI Storm Watch] Exposure: {vuln['id']}"
+                  body  = (
+                      f"**CVE / Advisory:** {vuln['id']}\n"
+                      f"**Package:** `{vuln['package']}`\n"
+                      f"**EPSS:** {epss}\n"
+                      f"**In CISA KEV:** {in_kev}\n"
+                      f"**URL:** {vuln.get('url', '')}\n"
+                      f"**Safe version:** {vuln.get('safe_version') or 'unknown'}\n\n"
+                      f"**Bob prompt to fix:**\n"
+                      f"```\nUpgrade {vuln['package']} to {vuln.get('safe_version') or 'latest'} "
+                      f"and re-run blast_radius.py to confirm CVE {vuln['id']} is resolved.\n```\n"
+                  )
+                  issues_to_file.append(("vulnerability", title, body))
+
+          # --- Silent-threat alerts ---
+          for theme in data.get("themes", []):
+              if theme.get("silent_threat"):
+                  title = f"[AI Storm Watch] Silent threat: {theme['label']}"
+                  body  = (
+                      f"**Theme:** {theme['label']} (`{theme['id']}`)\n"
+                      f"**hype_score:** {theme['hype_score']} (< 50)\n"
+                      f"**harm_score:** {theme['harm_score']} (≥ 50)\n"
+                      f"**max_epss:** {theme.get('max_epss') or 'n/a'}\n"
+                      f"**kev_count:** {theme['kev_count']}\n\n"
+                      f"High harm, low public attention — this risk may be underestimated.\n"
+                  )
+                  issues_to_file.append(("silent_threat", title, body))
+
+          # --- Research-gap alerts ---
+          for theme in data.get("themes", []):
+              if theme.get("attack_momentum", 0) > 1 and theme.get("defence_momentum", 1) <= 0:
+                  title = f"[AI Storm Watch] Research gap: {theme['label']}"
+                  body  = (
+                      f"**Theme:** {theme['label']} (`{theme['id']}`)\n"
+                      f"**attack_momentum:** {theme['attack_momentum']:.2f} (> 1)\n"
+                      f"**defence_momentum:** {theme['defence_momentum']:.2f} (≤ 0)\n"
+                      f"**gap:** {theme['gap']:.2f}\n\n"
+                      f"Attack momentum is rising with no corresponding defence research.\n"
+                  )
+                  issues_to_file.append(("research_gap", title, body))
+
+          # Deduplicate: fetch existing open issues with matching title prefix
+          def existing_issue_titles():
+              try:
+                  result = subprocess.run(
+                      ["gh", "issue", "list", "--state", "open", "--json", "title", "--limit", "100"],
+                      capture_output=True, text=True, check=True
+                  )
+                  return {i["title"] for i in json.loads(result.stdout)}
+              except Exception:
+                  return set()
+
+          if not DRY_RUN:
+              open_titles = existing_issue_titles()
+          else:
+              open_titles = set()
+
+          filed = 0
+          for (_kind, title, body) in issues_to_file:
+              if filed >= MAX_ISSUES:
+                  print(f"[issues] Reached max {MAX_ISSUES} issues per run — stopping")
+                  break
+              if title in open_titles:
+                  print(f"[issues] Skipping duplicate: {title}")
+                  continue
+              if DRY_RUN:
+                  print(f"[DRY RUN] Would file issue: {title}")
+              else:
+                  try:
+                      subprocess.run(
+                          ["gh", "issue", "create", "--title", title, "--body", body],
+                          check=True
+                      )
+                      print(f"[issues] Filed: {title}")
+                      open_titles.add(title)
+                      filed += 1
+                  except subprocess.CalledProcessError as e:
+                      print(f"[issues] Failed to file '{title}': {e}", file=sys.stderr)
+
+          print(f"[issues] Done. {'DRY RUN — no issues filed.' if DRY_RUN else f'{filed} issue(s) filed.'}")
+          PYEOF

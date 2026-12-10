@@ -1,0 +1,47 @@
+/* Global reset + design tokens */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #ffffff;
+  --surface: #f7f8fa;
+  --border: #e5e7eb;
+  --text: #1f2328;
+  --muted: #57606a;
+  --accent: #3b82d4;
+  --danger: #c0392b;
+  --warn: #e67e22;
+  --breakout: #e74c3c;
+  --no-breakout: #3b82d4;
+  --silent: #9b59b6;
+  --font: -apple-system, "Segoe UI", system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--font);
+  font-size: 14px;
+  line-height: 1.6;
+  background: var(--bg);
+  color: var(--text);
+}
+
+h2 { font-size: 15px; font-weight: 600; margin-bottom: 8px; }
+h3 { font-size: 13px; font-weight: 600; margin-bottom: 6px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 1px 6px;
+  border-radius: 4px;
+  letter-spacing: 0.03em;
+}
+.badge-untrusted { background: #fff3cd; color: #856404; border: 1px solid #ffc107; }
+.badge-flagged   { background: #fde8e8; color: var(--danger); border: 1px solid var(--danger); }
+.badge-planted   { background: #fde8e8; color: var(--danger); border: 1px solid var(--danger); }
