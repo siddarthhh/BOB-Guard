@@ -1,10 +1,10 @@
 {
   "sample": false,
-  "generated_at": "2026-12-10T19:48:58Z",
+  "generated_at": "2026-12-11T17:57:27Z",
   "sources": [
     {
       "name": "arxiv",
-      "ok": true,
+      "ok": false,
       "items": 5613,
       "last_success": "2026-12-10T16:26:38Z",
       "permission": "arXiv non-exclusive licence, open access"
@@ -12,29 +12,29 @@
     {
       "name": "hacker_news",
       "ok": true,
-      "items": 1065,
-      "last_success": "2026-12-10T16:26:06Z",
+      "items": 1063,
+      "last_success": "2026-12-11T17:50:23Z",
       "permission": "Public API, rate limit respected"
     },
     {
       "name": "github_advisories",
       "ok": true,
       "items": 366,
-      "last_success": "2026-12-10T16:25:48Z",
+      "last_success": "2026-12-11T17:49:06Z",
       "permission": "GitHub ToS, data open"
     },
     {
       "name": "cisa_kev",
       "ok": true,
       "items": 6,
-      "last_success": "2026-12-10T16:25:31Z",
+      "last_success": "2026-12-11T17:47:42Z",
       "permission": "US Gov open data"
     },
     {
       "name": "epss",
       "ok": true,
       "items": 340,
-      "last_success": "2026-12-10T16:26:38Z",
+      "last_success": "2026-12-11T17:53:24Z",
       "permission": "FIRST.org public API"
     }
   ],
@@ -42,11 +42,11 @@
     {
       "id": "prompt_injection",
       "label": "Prompt Injection",
-      "attack_momentum": 1.0379,
-      "defence_momentum": -0.0718,
-      "gap": 1.1098,
+      "attack_momentum": 1.3072,
+      "defence_momentum": 0.5883,
+      "gap": 0.7188,
       "breakout": false,
-      "storm_position": 1.564,
+      "storm_position": 1.5717,
       "hype_score": 100.0,
       "harm_score": 80.0,
       "kev_count": 0,
@@ -54,11 +54,11 @@
       "silent_threat": false,
       "zones": {
         "1": {
-          "heat": 1.1899,
-          "count_28d": 141
+          "heat": 1.1633,
+          "count_28d": 138
         },
         "2": {
-          "heat": 1.1143,
+          "heat": 1.1223,
           "count_28d": 39
         },
         "3": {
@@ -72,122 +72,122 @@
       },
       "weeks": [
         {
-          "window_end": "2026-09-24",
-          "items": 27,
-          "attack_momentum": 0.2606,
-          "defence_momentum": -1.0456,
-          "gap": 1.3062,
-          "storm_position": 1.8026,
+          "window_end": "2026-09-25",
+          "items": 36,
+          "attack_momentum": 0.8641,
+          "defence_momentum": -0.3862,
+          "gap": 1.2503,
+          "storm_position": 1.8652,
           "hype_score": 100.0,
           "harm_score": 60.0
         },
         {
-          "window_end": "2026-10-01",
-          "items": 65,
-          "attack_momentum": 2.3696,
-          "defence_momentum": 0.7323,
-          "gap": 1.6372,
-          "storm_position": 1.8224,
+          "window_end": "2026-10-02",
+          "items": 62,
+          "attack_momentum": 2.0717,
+          "defence_momentum": 0.6993,
+          "gap": 1.3724,
+          "storm_position": 1.8191,
           "hype_score": 100.0,
           "harm_score": 80.0
         },
         {
-          "window_end": "2026-10-08",
-          "items": 58,
-          "attack_momentum": 1.6283,
-          "defence_momentum": 0.5645,
-          "gap": 1.0638,
-          "storm_position": 2.0204,
+          "window_end": "2026-10-09",
+          "items": 56,
+          "attack_momentum": 2.0706,
+          "defence_momentum": -0.0602,
+          "gap": 2.1308,
+          "storm_position": 2.1661,
           "hype_score": 100.0,
-          "harm_score": 80.0
+          "harm_score": 100.0
         },
         {
-          "window_end": "2026-10-15",
+          "window_end": "2026-10-16",
+          "items": 42,
+          "attack_momentum": -0.6537,
+          "defence_momentum": 0.4759,
+          "gap": -1.1296,
+          "storm_position": 2.1628,
+          "hype_score": 80.0,
+          "harm_score": 100.0
+        },
+        {
+          "window_end": "2026-10-23",
           "items": 43,
-          "attack_momentum": 0.2636,
-          "defence_momentum": -0.1981,
-          "gap": 0.4618,
-          "storm_position": 2.1693,
+          "attack_momentum": -0.0858,
+          "defence_momentum": -0.4934,
+          "gap": 0.4077,
+          "storm_position": 1.905,
           "hype_score": 80.0,
           "harm_score": 100.0
         },
         {
-          "window_end": "2026-10-22",
+          "window_end": "2026-10-30",
           "items": 40,
-          "attack_momentum": -0.2413,
-          "defence_momentum": -0.4634,
-          "gap": 0.2221,
-          "storm_position": 1.9456,
+          "attack_momentum": -0.2202,
+          "defence_momentum": -0.205,
+          "gap": -0.0151,
+          "storm_position": 2.0492,
           "hype_score": 80.0,
           "harm_score": 100.0
         },
         {
-          "window_end": "2026-10-29",
+          "window_end": "2026-11-06",
+          "items": 42,
+          "attack_momentum": -0.6796,
+          "defence_momentum": 0.1731,
+          "gap": -0.8527,
+          "storm_position": 1.5165,
+          "hype_score": 100.0,
+          "harm_score": 60.0
+        },
+        {
+          "window_end": "2026-11-13",
+          "items": 36,
+          "attack_momentum": -0.8136,
+          "defence_momentum": -0.0471,
+          "gap": -0.7665,
+          "storm_position": 1.6345,
+          "hype_score": 100.0,
+          "harm_score": 60.0
+        },
+        {
+          "window_end": "2026-11-20",
           "items": 38,
-          "attack_momentum": -0.5496,
-          "defence_momentum": 0.119,
-          "gap": -0.6685,
-          "storm_position": 2.0669,
-          "hype_score": 80.0,
-          "harm_score": 100.0
-        },
-        {
-          "window_end": "2026-11-05",
-          "items": 45,
-          "attack_momentum": -0.3342,
-          "defence_momentum": -0.0026,
-          "gap": -0.3317,
-          "storm_position": 1.8262,
-          "hype_score": 100.0,
-          "harm_score": 100.0
-        },
-        {
-          "window_end": "2026-11-12",
-          "items": 41,
-          "attack_momentum": -0.9061,
-          "defence_momentum": 0.6253,
-          "gap": -1.5314,
-          "storm_position": 1.6299,
+          "attack_momentum": -0.6074,
+          "defence_momentum": 0.0491,
+          "gap": -0.6565,
+          "storm_position": 1.6844,
           "hype_score": 100.0,
           "harm_score": 60.0
         },
         {
-          "window_end": "2026-11-19",
-          "items": 35,
-          "attack_momentum": -0.5879,
-          "defence_momentum": -0.3368,
-          "gap": -0.251,
-          "storm_position": 1.6708,
+          "window_end": "2026-11-27",
+          "items": 48,
+          "attack_momentum": -0.0262,
+          "defence_momentum": -0.1257,
+          "gap": 0.0995,
+          "storm_position": 1.4872,
           "hype_score": 100.0,
-          "harm_score": 60.0
+          "harm_score": 80.0
         },
         {
-          "window_end": "2026-11-26",
+          "window_end": "2026-12-04",
           "items": 49,
-          "attack_momentum": 0.0439,
-          "defence_momentum": -0.1135,
-          "gap": 0.1574,
-          "storm_position": 1.4641,
+          "attack_momentum": 0.2199,
+          "defence_momentum": 0.8623,
+          "gap": -0.6424,
+          "storm_position": 1.6026,
           "hype_score": 100.0,
           "harm_score": 80.0
         },
         {
-          "window_end": "2026-12-03",
-          "items": 50,
-          "attack_momentum": -0.0558,
-          "defence_momentum": 1.1242,
-          "gap": -1.1801,
-          "storm_position": 1.5204,
-          "hype_score": 100.0,
-          "harm_score": 80.0
-        },
-        {
-          "window_end": "2026-12-10",
-          "items": 47,
-          "attack_momentum": 1.0379,
-          "defence_momentum": -0.0718,
-          "gap": 1.1098,
-          "storm_position": 1.564,
+          "window_end": "2026-12-11",
+          "items": 43,
+          "attack_momentum": 1.3072,
+          "defence_momentum": 0.5883,
+          "gap": 0.7188,
+          "storm_position": 1.5717,
           "hype_score": 100.0,
           "harm_score": 80.0
         }
@@ -198,13 +198,24 @@
           "id": "planted-injection-test",
           "title": "[text withheld: suspicious instructions detected]",
           "url": "https://example.com/planted-injection-test",
-          "published": "2026-12-09",
+          "published": "2026-12-10",
           "zone": 2,
           "side": "attack",
           "trusted": false,
           "flags": [
             "injection_test"
           ]
+        },
+        {
+          "source": "hacker_news",
+          "id": "50836540",
+          "title": "Agents that run code need containment in addition to guardrails",
+          "url": "https://medium.com/quantumblack/agents-that-run-code-need-containment-in-addition-to-guardrails-9d2f92244ae3",
+          "published": "2026-12-10",
+          "zone": 2,
+          "side": "defence",
+          "trusted": false,
+          "flags": []
         },
         {
           "source": "hacker_news",
@@ -238,28 +249,17 @@
           "side": "attack",
           "trusted": false,
           "flags": []
-        },
-        {
-          "source": "arxiv",
-          "id": "2612.14246v1",
-          "title": "BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection",
-          "url": "https://arxiv.org/abs/2612.14246v1",
-          "published": "2026-12-09",
-          "zone": 1,
-          "side": "attack",
-          "trusted": false,
-          "flags": []
         }
       ]
     },
     {
       "id": "agent_mcp",
       "label": "Agent / MCP Attacks",
-      "attack_momentum": 0.1607,
-      "defence_momentum": -0.0997,
-      "gap": 0.2603,
+      "attack_momentum": -0.2887,
+      "defence_momentum": -1.5386,
+      "gap": 1.25,
       "breakout": false,
-      "storm_position": 1.8022,
+      "storm_position": 1.7851,
       "hype_score": 80.0,
       "harm_score": 100.0,
       "kev_count": 0,
@@ -267,12 +267,12 @@
       "silent_threat": false,
       "zones": {
         "1": {
-          "heat": 1.641,
+          "heat": 1.6842,
           "count_28d": 8
         },
         "2": {
-          "heat": 1.8113,
-          "count_28d": 12
+          "heat": 1.6296,
+          "count_28d": 11
         },
         "3": {
           "heat": 0.8,
@@ -285,122 +285,122 @@
       },
       "weeks": [
         {
-          "window_end": "2026-09-24",
-          "items": 27,
-          "attack_momentum": 4.6971,
-          "defence_momentum": -0.2451,
-          "gap": 4.9423,
-          "storm_position": 2.0455,
+          "window_end": "2026-09-25",
+          "items": 29,
+          "attack_momentum": 4.8981,
+          "defence_momentum": 0.1656,
+          "gap": 4.7325,
+          "storm_position": 2.0608,
           "hype_score": 60.0,
           "harm_score": 100.0
         },
         {
-          "window_end": "2026-10-01",
+          "window_end": "2026-10-02",
+          "items": 3,
+          "attack_momentum": -0.6162,
+          "defence_momentum": 0.1042,
+          "gap": -0.7204,
+          "storm_position": 1.9344,
+          "hype_score": 60.0,
+          "harm_score": 100.0
+        },
+        {
+          "window_end": "2026-10-09",
+          "items": 13,
+          "attack_momentum": 0.6128,
+          "defence_momentum": 0.4472,
+          "gap": 0.1656,
+          "storm_position": 2.1321,
+          "hype_score": 80.0,
+          "harm_score": 80.0
+        },
+        {
+          "window_end": "2026-10-16",
           "items": 4,
-          "attack_momentum": -0.5183,
-          "defence_momentum": 0.1084,
-          "gap": -0.6267,
-          "storm_position": 1.9879,
-          "hype_score": 60.0,
-          "harm_score": 100.0
-        },
-        {
-          "window_end": "2026-10-08",
-          "items": 12,
-          "attack_momentum": 0.5901,
-          "defence_momentum": 0.2265,
-          "gap": 0.3636,
-          "storm_position": 2.0684,
-          "hype_score": 60.0,
-          "harm_score": 100.0
-        },
-        {
-          "window_end": "2026-10-15",
-          "items": 4,
-          "attack_momentum": -0.9523,
-          "defence_momentum": 0.8016,
-          "gap": -1.7539,
-          "storm_position": 2.3337,
+          "attack_momentum": -0.819,
+          "defence_momentum": 0.3445,
+          "gap": -1.1634,
+          "storm_position": 2.3359,
           "hype_score": 100.0,
           "harm_score": 80.0
         },
         {
-          "window_end": "2026-10-22",
-          "items": 6,
-          "attack_momentum": -0.5644,
-          "defence_momentum": 0.6217,
-          "gap": -1.1861,
-          "storm_position": 1.7999,
+          "window_end": "2026-10-23",
+          "items": 5,
+          "attack_momentum": -0.7089,
+          "defence_momentum": 0.5688,
+          "gap": -1.2777,
+          "storm_position": 1.7717,
           "hype_score": 100.0,
           "harm_score": 80.0
         },
         {
-          "window_end": "2026-10-29",
+          "window_end": "2026-10-30",
           "items": 8,
           "attack_momentum": -0.1803,
-          "defence_momentum": 0.4711,
-          "gap": -0.6513,
-          "storm_position": 1.8326,
+          "defence_momentum": 0.47,
+          "gap": -0.6503,
+          "storm_position": 1.844,
           "hype_score": 100.0,
           "harm_score": 60.0
         },
         {
-          "window_end": "2026-11-05",
-          "items": 4,
+          "window_end": "2026-11-06",
+          "items": 3,
           "attack_momentum": -0.6598,
-          "defence_momentum": 0.1847,
-          "gap": -0.8445,
-          "storm_position": 1.5732,
+          "defence_momentum": -0.2261,
+          "gap": -0.4337,
+          "storm_position": 1.535,
           "hype_score": 80.0,
-          "harm_score": 60.0
+          "harm_score": 80.0
         },
         {
-          "window_end": "2026-11-12",
-          "items": 6,
+          "window_end": "2026-11-13",
+          "items": 7,
           "attack_momentum": -0.7913,
-          "defence_momentum": 0.6784,
-          "gap": -1.4697,
-          "storm_position": 1.6234,
+          "defence_momentum": 1.0256,
+          "gap": -1.8168,
+          "storm_position": 1.5967,
           "hype_score": 80.0,
           "harm_score": 80.0
         },
         {
-          "window_end": "2026-11-19",
-          "items": 2,
-          "attack_momentum": -0.8537,
-          "defence_momentum": -0.3888,
-          "gap": -0.4649,
-          "storm_position": 1.7,
+          "window_end": "2026-11-20",
+          "items": 4,
+          "attack_momentum": -0.5843,
+          "defence_momentum": -0.4216,
+          "gap": -0.1628,
+          "storm_position": 1.7561,
           "hype_score": 80.0,
           "harm_score": 80.0
         },
         {
-          "window_end": "2026-11-26",
-          "items": 10,
-          "attack_momentum": 0.521,
+          "window_end": "2026-11-27",
+          "items": 8,
+          "attack_momentum": 0.1125,
           "defence_momentum": 0.4879,
-          "gap": 0.0331,
-          "storm_position": 1.6865,
+          "gap": -0.3754,
+          "storm_position": 1.7596,
           "hype_score": 80.0,
           "harm_score": 100.0
         },
         {
-          "window_end": "2026-12-03",
-          "items": 14,
-          "attack_momentum": 0.5217,
-          "defence_momentum": 1.2399,
-          "gap": -0.7182,
-          "storm_position": 1.9179,
+          "window_end": "2026-12-04",
+          "items": 15,
+          "attack_momentum": 0.9753,
+          "defence_momentum": 0.9917,
+          "gap": -0.0165,
+          "storm_position": 1.894,
           "hype_score": 80.0,
           "harm_score": 100.0
         },
         {
-          "window_end": "2026-12-10",
-          "items": 6,
-          "attack_momentum": 0.1607,
-          "defence_momentum": -0.0997,
-          "gap": 0.2603,
-          "storm_position": 1.8022,
+          "window_end": "2026-12-11",
+          "items": 4,
+          "attack_momentum": -0.2887,
+          "defence_momentum": -1.5386,
+          "gap": 1.25,
+          "storm_position": 1.7851,
           "hype_score": 80.0,
           "harm_score": 100.0
         }
@@ -466,11 +466,11 @@
     {
       "id": "model_supply_chain",
       "label": "Model Supply Chain",
-      "attack_momentum": -0.44,
-      "defence_momentum": -1.0488,
-      "gap": 0.6089,
+      "attack_momentum": -0.601,
+      "defence_momentum": -1.003,
+      "gap": 0.4019,
       "breakout": false,
-      "storm_position": 1.3286,
+      "storm_position": 1.2452,
       "hype_score": 40.0,
       "harm_score": 0.0,
       "kev_count": 0,
@@ -478,12 +478,12 @@
       "silent_threat": false,
       "zones": {
         "1": {
-          "heat": 0.9429,
-          "count_28d": 132
+          "heat": 0.9294,
+          "count_28d": 130
         },
         "2": {
-          "heat": 0.4615,
-          "count_28d": 3
+          "heat": 0.3019,
+          "count_28d": 2
         },
         "3": {
           "heat": 0.0,
@@ -496,122 +496,122 @@
       },
       "weeks": [
         {
-          "window_end": "2026-09-24",
-          "items": 58,
-          "attack_momentum": -0.3875,
-          "defence_momentum": 1.1872,
-          "gap": -1.5747,
-          "storm_position": 1.8005,
-          "hype_score": 80.0,
-          "harm_score": 80.0
-        },
-        {
-          "window_end": "2026-10-01",
-          "items": 49,
+          "window_end": "2026-09-25",
+          "items": 54,
           "attack_momentum": -0.5914,
-          "defence_momentum": -0.3575,
-          "gap": -0.2339,
-          "storm_position": 1.7151,
+          "defence_momentum": 0.9601,
+          "gap": -1.5515,
+          "storm_position": 1.8019,
           "hype_score": 80.0,
+          "harm_score": 80.0
+        },
+        {
+          "window_end": "2026-10-02",
+          "items": 48,
+          "attack_momentum": -0.5619,
+          "defence_momentum": -0.3655,
+          "gap": -0.1964,
+          "storm_position": 1.714,
+          "hype_score": 60.0,
           "harm_score": 60.0
         },
         {
-          "window_end": "2026-10-08",
-          "items": 61,
+          "window_end": "2026-10-09",
+          "items": 66,
           "attack_momentum": 1.0903,
-          "defence_momentum": 0.0158,
-          "gap": 1.0745,
-          "storm_position": 1.761,
-          "hype_score": 80.0,
-          "harm_score": 60.0
-        },
-        {
-          "window_end": "2026-10-15",
-          "items": 43,
-          "attack_momentum": -0.5872,
-          "defence_momentum": -0.4867,
-          "gap": -0.1005,
-          "storm_position": 1.7478,
+          "defence_momentum": 0.3578,
+          "gap": 0.7325,
+          "storm_position": 1.7517,
           "hype_score": 60.0,
           "harm_score": 60.0
         },
         {
-          "window_end": "2026-10-22",
-          "items": 32,
+          "window_end": "2026-10-16",
+          "items": 40,
+          "attack_momentum": -0.5734,
+          "defence_momentum": -0.6776,
+          "gap": 0.1042,
+          "storm_position": 1.7083,
+          "hype_score": 60.0,
+          "harm_score": 60.0
+        },
+        {
+          "window_end": "2026-10-23",
+          "items": 34,
           "attack_momentum": -0.3449,
-          "defence_momentum": -1.0855,
-          "gap": 0.7405,
-          "storm_position": 1.812,
-          "hype_score": 40.0,
+          "defence_momentum": -0.6804,
+          "gap": 0.3355,
+          "storm_position": 1.8169,
+          "hype_score": 60.0,
           "harm_score": 60.0
         },
         {
-          "window_end": "2026-10-29",
-          "items": 51,
+          "window_end": "2026-10-30",
+          "items": 56,
           "attack_momentum": 2.4329,
-          "defence_momentum": -0.7664,
-          "gap": 3.1992,
-          "storm_position": 2.2981,
+          "defence_momentum": -0.695,
+          "gap": 3.1278,
+          "storm_position": 2.2784,
           "hype_score": 60.0,
           "harm_score": 80.0
         },
         {
-          "window_end": "2026-11-05",
-          "items": 47,
+          "window_end": "2026-11-06",
+          "items": 40,
           "attack_momentum": -0.6467,
-          "defence_momentum": 0.4558,
-          "gap": -1.1024,
-          "storm_position": 2.1272,
+          "defence_momentum": 0.1799,
+          "gap": -0.8265,
+          "storm_position": 2.1326,
           "hype_score": 60.0,
-          "harm_score": 80.0
+          "harm_score": 100.0
         },
         {
-          "window_end": "2026-11-12",
-          "items": 37,
+          "window_end": "2026-11-13",
+          "items": 33,
           "attack_momentum": -0.5771,
-          "defence_momentum": -0.6205,
-          "gap": 0.0434,
-          "storm_position": 2.1632,
+          "defence_momentum": -0.9015,
+          "gap": 0.3244,
+          "storm_position": 2.1688,
           "hype_score": 60.0,
           "harm_score": 100.0
         },
         {
-          "window_end": "2026-11-19",
+          "window_end": "2026-11-20",
           "items": 28,
-          "attack_momentum": -0.5255,
-          "defence_momentum": -1.1274,
-          "gap": 0.602,
-          "storm_position": 2.1505,
+          "attack_momentum": -0.5129,
+          "defence_momentum": -1.3382,
+          "gap": 0.8254,
+          "storm_position": 2.1696,
           "hype_score": 60.0,
           "harm_score": 100.0
         },
         {
-          "window_end": "2026-11-26",
-          "items": 43,
+          "window_end": "2026-11-27",
+          "items": 47,
           "attack_momentum": -0.5129,
-          "defence_momentum": 0.0893,
-          "gap": -0.6022,
-          "storm_position": 1.5329,
+          "defence_momentum": 0.4386,
+          "gap": -0.9514,
+          "storm_position": 1.5529,
           "hype_score": 60.0,
           "harm_score": 0.0
         },
         {
-          "window_end": "2026-12-03",
-          "items": 35,
+          "window_end": "2026-12-04",
+          "items": 34,
           "attack_momentum": -0.1795,
-          "defence_momentum": -0.8217,
-          "gap": 0.6422,
-          "storm_position": 1.4292,
+          "defence_momentum": -0.9205,
+          "gap": 0.7409,
+          "storm_position": 1.3723,
           "hype_score": 40.0,
           "harm_score": 0.0
         },
         {
-          "window_end": "2026-12-10",
-          "items": 29,
-          "attack_momentum": -0.44,
-          "defence_momentum": -1.0488,
-          "gap": 0.6089,
-          "storm_position": 1.3286,
+          "window_end": "2026-12-11",
+          "items": 23,
+          "attack_momentum": -0.601,
+          "defence_momentum": -1.003,
+          "gap": 0.4019,
+          "storm_position": 1.2452,
           "hype_score": 40.0,
           "harm_score": 0.0
         }
@@ -677,9 +677,9 @@
     {
       "id": "data_poisoning",
       "label": "Data Poisoning",
-      "attack_momentum": 0.2357,
-      "defence_momentum": -0.0589,
-      "gap": 0.2946,
+      "attack_momentum": 0.0,
+      "defence_momentum": 0.0,
+      "gap": 0.0,
       "breakout": false,
       "storm_position": 1.0,
       "hype_score": 0.0,
@@ -689,8 +689,8 @@
       "silent_threat": false,
       "zones": {
         "1": {
-          "heat": 0.6154,
-          "count_28d": 4
+          "heat": 0.4706,
+          "count_28d": 3
         },
         "2": {
           "heat": 0.0,
@@ -707,7 +707,7 @@
       },
       "weeks": [
         {
-          "window_end": "2026-09-24",
+          "window_end": "2026-09-25",
           "items": 0,
           "attack_momentum": -0.189,
           "defence_momentum": -0.2835,
@@ -717,47 +717,47 @@
           "harm_score": 0.0
         },
         {
-          "window_end": "2026-10-01",
-          "items": 3,
-          "attack_momentum": 0.5669,
-          "defence_momentum": -0.2835,
-          "gap": 0.8504,
-          "storm_position": 1.0,
-          "hype_score": 0.0,
-          "harm_score": 0.0
-        },
-        {
-          "window_end": "2026-10-08",
+          "window_end": "2026-10-02",
           "items": 4,
-          "attack_momentum": 0.6574,
+          "attack_momentum": 0.8189,
           "defence_momentum": -0.2835,
-          "gap": 0.9409,
+          "gap": 1.1024,
           "storm_position": 1.0,
           "hype_score": 0.0,
           "harm_score": 0.0
         },
         {
-          "window_end": "2026-10-15",
+          "window_end": "2026-10-09",
+          "items": 4,
+          "attack_momentum": 0.3889,
+          "defence_momentum": 0.0945,
+          "gap": 0.2944,
+          "storm_position": 1.0,
+          "hype_score": 0.0,
+          "harm_score": 0.0
+        },
+        {
+          "window_end": "2026-10-16",
           "items": 2,
-          "attack_momentum": -0.0811,
-          "defence_momentum": 0.1471,
-          "gap": -0.2282,
+          "attack_momentum": 0.1352,
+          "defence_momentum": -0.2835,
+          "gap": 0.4187,
           "storm_position": 1.0,
           "hype_score": 0.0,
           "harm_score": 0.0
         },
         {
-          "window_end": "2026-10-22",
-          "items": 1,
-          "attack_momentum": -0.0811,
+          "window_end": "2026-10-23",
+          "items": 0,
+          "attack_momentum": -0.3162,
           "defence_momentum": -0.2041,
-          "gap": 0.123,
+          "gap": -0.1121,
           "storm_position": 1.0,
           "hype_score": 0.0,
           "harm_score": 0.0
         },
         {
-          "window_end": "2026-10-29",
+          "window_end": "2026-10-30",
           "items": 1,
           "attack_momentum": -0.1054,
           "defence_momentum": -0.1118,
@@ -767,37 +767,27 @@
           "harm_score": 0.0
         },
         {
-          "window_end": "2026-11-05",
-          "items": 1,
-          "attack_momentum": -0.0811,
-          "defence_momentum": -0.0589,
-          "gap": -0.0222,
-          "storm_position": 1.0,
-          "hype_score": 0.0,
-          "harm_score": 0.0
-        },
-        {
-          "window_end": "2026-11-12",
+          "window_end": "2026-11-06",
           "items": 2,
-          "attack_momentum": 0.1054,
+          "attack_momentum": 0.1352,
           "defence_momentum": -0.0589,
-          "gap": 0.1643,
+          "gap": 0.1941,
           "storm_position": 1.0,
           "hype_score": 0.0,
           "harm_score": 0.0
         },
         {
-          "window_end": "2026-11-19",
-          "items": 1,
-          "attack_momentum": -0.1286,
+          "window_end": "2026-11-13",
+          "items": 2,
+          "attack_momentum": 0.0772,
           "defence_momentum": -0.0589,
-          "gap": -0.0697,
+          "gap": 0.1361,
           "storm_position": 1.0,
           "hype_score": 0.0,
           "harm_score": 0.0
         },
         {
-          "window_end": "2026-11-26",
+          "window_end": "2026-11-20",
           "items": 0,
           "attack_momentum": -0.3518,
           "defence_momentum": -0.0589,
@@ -807,21 +797,31 @@
           "harm_score": 0.0
         },
         {
-          "window_end": "2026-12-03",
-          "items": 1,
-          "attack_momentum": -0.0811,
+          "window_end": "2026-11-27",
+          "items": 0,
+          "attack_momentum": -0.3518,
           "defence_momentum": -0.0589,
-          "gap": -0.0222,
+          "gap": -0.2928,
           "storm_position": 1.0,
           "hype_score": 0.0,
           "harm_score": 0.0
         },
         {
-          "window_end": "2026-12-10",
+          "window_end": "2026-12-04",
           "items": 2,
-          "attack_momentum": 0.2357,
+          "attack_momentum": 0.1667,
           "defence_momentum": -0.0589,
-          "gap": 0.2946,
+          "gap": 0.2256,
+          "storm_position": 1.0,
+          "hype_score": 0.0,
+          "harm_score": 0.0
+        },
+        {
+          "window_end": "2026-12-11",
+          "items": 1,
+          "attack_momentum": 0.0,
+          "defence_momentum": 0.0,
+          "gap": 0.0,
           "storm_position": 1.0,
           "hype_score": 0.0,
           "harm_score": 0.0
@@ -888,11 +888,11 @@
     {
       "id": "jailbreaks",
       "label": "Jailbreaks",
-      "attack_momentum": 0.4303,
-      "defence_momentum": -0.2835,
-      "gap": 0.7137,
+      "attack_momentum": -0.2451,
+      "defence_momentum": 0.0,
+      "gap": -0.2451,
       "breakout": false,
-      "storm_position": 1.3931,
+      "storm_position": 1.4097,
       "hype_score": 20.0,
       "harm_score": 0.0,
       "kev_count": 0,
@@ -900,11 +900,11 @@
       "silent_threat": false,
       "zones": {
         "1": {
-          "heat": 0.797,
-          "count_28d": 53
+          "heat": 0.7684,
+          "count_28d": 51
         },
         "2": {
-          "heat": 0.5161,
+          "heat": 0.5333,
           "count_28d": 2
         },
         "3": {
@@ -918,122 +918,122 @@
       },
       "weeks": [
         {
-          "window_end": "2026-09-24",
-          "items": 6,
-          "attack_momentum": -0.6963,
+          "window_end": "2026-09-25",
+          "items": 11,
+          "attack_momentum": -0.0001,
           "defence_momentum": -0.2451,
-          "gap": -0.4511,
-          "storm_position": 1.0,
+          "gap": 0.2451,
+          "storm_position": 2.1507,
           "hype_score": 0.0,
-          "harm_score": 0.0
+          "harm_score": 40.0
         },
         {
-          "window_end": "2026-10-01",
+          "window_end": "2026-10-02",
           "items": 21,
-          "attack_momentum": 1.4916,
+          "attack_momentum": 1.1825,
           "defence_momentum": -0.2041,
-          "gap": 1.6957,
-          "storm_position": 2.1336,
+          "gap": 1.3867,
+          "storm_position": 2.1164,
           "hype_score": 40.0,
           "harm_score": 40.0
         },
         {
-          "window_end": "2026-10-08",
-          "items": 27,
-          "attack_momentum": 1.012,
+          "window_end": "2026-10-09",
+          "items": 24,
+          "attack_momentum": 0.689,
           "defence_momentum": 0.2041,
-          "gap": 0.8079,
-          "storm_position": 2.061,
+          "gap": 0.4849,
+          "storm_position": 2.0439,
           "hype_score": 40.0,
           "harm_score": 40.0
         },
         {
-          "window_end": "2026-10-15",
-          "items": 15,
-          "attack_momentum": -0.0928,
-          "defence_momentum": -0.2041,
-          "gap": 0.1113,
-          "storm_position": 2.0016,
-          "hype_score": 20.0,
-          "harm_score": 40.0
-        },
-        {
-          "window_end": "2026-10-22",
-          "items": 23,
-          "attack_momentum": 0.7926,
-          "defence_momentum": 0.6929,
-          "gap": 0.0996,
-          "storm_position": 1.9132,
-          "hype_score": 60.0,
-          "harm_score": 40.0
-        },
-        {
-          "window_end": "2026-10-29",
-          "items": 18,
-          "attack_momentum": -0.1652,
-          "defence_momentum": 0.5393,
-          "gap": -0.7045,
-          "storm_position": 1.211,
-          "hype_score": 40.0,
-          "harm_score": 0.0
-        },
-        {
-          "window_end": "2026-11-05",
-          "items": 14,
-          "attack_momentum": -0.1178,
-          "defence_momentum": -0.2835,
-          "gap": 0.1657,
-          "storm_position": 1.3582,
-          "hype_score": 40.0,
-          "harm_score": 0.0
-        },
-        {
-          "window_end": "2026-11-12",
-          "items": 12,
-          "attack_momentum": -0.6281,
-          "defence_momentum": 0.4725,
-          "gap": -1.1006,
-          "storm_position": 1.3985,
-          "hype_score": 40.0,
-          "harm_score": 0.0
-        },
-        {
-          "window_end": "2026-11-19",
-          "items": 8,
-          "attack_momentum": -0.8102,
-          "defence_momentum": -0.3195,
-          "gap": -0.4907,
-          "storm_position": 1.2241,
-          "hype_score": 20.0,
-          "harm_score": 0.0
-        },
-        {
-          "window_end": "2026-11-26",
+          "window_end": "2026-10-16",
           "items": 16,
-          "attack_momentum": -0.1721,
-          "defence_momentum": -0.3195,
-          "gap": 0.1474,
-          "storm_position": 1.2572,
+          "attack_momentum": 0.0132,
+          "defence_momentum": -0.1599,
+          "gap": 0.1731,
+          "storm_position": 1.9774,
           "hype_score": 20.0,
+          "harm_score": 40.0
+        },
+        {
+          "window_end": "2026-10-23",
+          "items": 25,
+          "attack_momentum": 0.8517,
+          "defence_momentum": 1.1193,
+          "gap": -0.2676,
+          "storm_position": 1.3366,
+          "hype_score": 40.0,
           "harm_score": 0.0
         },
         {
-          "window_end": "2026-12-03",
+          "window_end": "2026-10-30",
+          "items": 17,
+          "attack_momentum": -0.1652,
+          "defence_momentum": 0.1471,
+          "gap": -0.3123,
+          "storm_position": 1.218,
+          "hype_score": 40.0,
+          "harm_score": 0.0
+        },
+        {
+          "window_end": "2026-11-06",
           "items": 13,
-          "attack_momentum": -0.1003,
+          "attack_momentum": -0.2086,
+          "defence_momentum": -0.2835,
+          "gap": 0.0748,
+          "storm_position": 1.3662,
+          "hype_score": 40.0,
+          "harm_score": 0.0
+        },
+        {
+          "window_end": "2026-11-13",
+          "items": 11,
+          "attack_momentum": -0.7361,
+          "defence_momentum": 0.4725,
+          "gap": -1.2086,
+          "storm_position": 1.4036,
+          "hype_score": 40.0,
+          "harm_score": 0.0
+        },
+        {
+          "window_end": "2026-11-20",
+          "items": 7,
+          "attack_momentum": -0.9078,
           "defence_momentum": -0.3195,
-          "gap": 0.2192,
-          "storm_position": 1.2535,
+          "gap": -0.5883,
+          "storm_position": 1.2495,
           "hype_score": 20.0,
           "harm_score": 0.0
         },
         {
-          "window_end": "2026-12-10",
-          "items": 18,
-          "attack_momentum": 0.4303,
-          "defence_momentum": -0.2835,
-          "gap": 0.7137,
-          "storm_position": 1.3931,
+          "window_end": "2026-11-27",
+          "items": 16,
+          "attack_momentum": -0.1014,
+          "defence_momentum": -0.3195,
+          "gap": 0.2181,
+          "storm_position": 1.2695,
+          "hype_score": 20.0,
+          "harm_score": 0.0
+        },
+        {
+          "window_end": "2026-12-04",
+          "items": 15,
+          "attack_momentum": 0.3051,
+          "defence_momentum": -0.3195,
+          "gap": 0.6246,
+          "storm_position": 1.41,
+          "hype_score": 20.0,
+          "harm_score": 0.0
+        },
+        {
+          "window_end": "2026-12-11",
+          "items": 15,
+          "attack_momentum": -0.2451,
+          "defence_momentum": 0.0,
+          "gap": -0.2451,
+          "storm_position": 1.4097,
           "hype_score": 20.0,
           "harm_score": 0.0
         }
@@ -1099,11 +1099,11 @@
     {
       "id": "data_leakage",
       "label": "Data Leakage",
-      "attack_momentum": -0.068,
-      "defence_momentum": -0.3397,
-      "gap": 0.2717,
+      "attack_momentum": 0.0,
+      "defence_momentum": -0.4082,
+      "gap": 0.4082,
       "breakout": false,
-      "storm_position": 1.6932,
+      "storm_position": 1.704,
       "hype_score": 60.0,
       "harm_score": 0.0,
       "kev_count": 0,
@@ -1111,8 +1111,8 @@
       "silent_threat": false,
       "zones": {
         "1": {
-          "heat": 0.8853,
-          "count_28d": 82
+          "heat": 0.841,
+          "count_28d": 78
         },
         "2": {
           "heat": 2.0,
@@ -1129,122 +1129,122 @@
       },
       "weeks": [
         {
-          "window_end": "2026-09-24",
-          "items": 19,
-          "attack_momentum": -0.3849,
-          "defence_momentum": -0.1257,
-          "gap": -0.2592,
-          "storm_position": 1.0,
-          "hype_score": 0.0,
-          "harm_score": 0.0
-        },
-        {
-          "window_end": "2026-10-01",
-          "items": 36,
-          "attack_momentum": -0.172,
-          "defence_momentum": 1.5248,
-          "gap": -1.6968,
-          "storm_position": 1.0,
-          "hype_score": 0.0,
-          "harm_score": 0.0
-        },
-        {
-          "window_end": "2026-10-08",
-          "items": 23,
-          "attack_momentum": 0.6143,
-          "defence_momentum": -0.3689,
-          "gap": 0.9833,
-          "storm_position": 1.0,
-          "hype_score": 0.0,
-          "harm_score": 0.0
-        },
-        {
-          "window_end": "2026-10-15",
-          "items": 26,
-          "attack_momentum": 0.4454,
-          "defence_momentum": 0.3547,
-          "gap": 0.0908,
-          "storm_position": 1.3973,
-          "hype_score": 20.0,
-          "harm_score": 0.0
-        },
-        {
-          "window_end": "2026-10-22",
-          "items": 31,
-          "attack_momentum": -0.3333,
-          "defence_momentum": 1.234,
-          "gap": -1.5673,
-          "storm_position": 1.5407,
-          "hype_score": 20.0,
-          "harm_score": 0.0
-        },
-        {
-          "window_end": "2026-10-29",
-          "items": 18,
-          "attack_momentum": -0.5,
-          "defence_momentum": -0.5643,
-          "gap": 0.0643,
-          "storm_position": 1.5885,
-          "hype_score": 20.0,
-          "harm_score": 0.0
-        },
-        {
-          "window_end": "2026-11-05",
-          "items": 21,
-          "attack_momentum": 0.0657,
-          "defence_momentum": -0.5169,
-          "gap": 0.5826,
-          "storm_position": 1.6649,
-          "hype_score": 20.0,
-          "harm_score": 0.0
-        },
-        {
-          "window_end": "2026-11-12",
-          "items": 26,
-          "attack_momentum": 0.3236,
-          "defence_momentum": -0.1248,
-          "gap": 0.4484,
-          "storm_position": 1.4933,
-          "hype_score": 20.0,
-          "harm_score": 0.0
-        },
-        {
-          "window_end": "2026-11-19",
-          "items": 21,
-          "attack_momentum": -0.068,
-          "defence_momentum": -0.117,
-          "gap": 0.049,
-          "storm_position": 1.5208,
-          "hype_score": 40.0,
-          "harm_score": 0.0
-        },
-        {
-          "window_end": "2026-11-26",
+          "window_end": "2026-09-25",
           "items": 17,
-          "attack_momentum": -0.1094,
-          "defence_momentum": -0.589,
-          "gap": 0.4796,
-          "storm_position": 1.6909,
+          "attack_momentum": -0.3849,
+          "defence_momentum": -0.3749,
+          "gap": -0.01,
+          "storm_position": 1.0,
+          "hype_score": 0.0,
+          "harm_score": 0.0
+        },
+        {
+          "window_end": "2026-10-02",
+          "items": 40,
+          "attack_momentum": -0.1508,
+          "defence_momentum": 2.054,
+          "gap": -2.2048,
+          "storm_position": 1.0,
+          "hype_score": 0.0,
+          "harm_score": 0.0
+        },
+        {
+          "window_end": "2026-10-09",
+          "items": 18,
+          "attack_momentum": 0.6143,
+          "defence_momentum": -0.9066,
+          "gap": 1.521,
+          "storm_position": 1.0,
+          "hype_score": 0.0,
+          "harm_score": 0.0
+        },
+        {
+          "window_end": "2026-10-16",
+          "items": 33,
+          "attack_momentum": 0.4454,
+          "defence_momentum": 1.1245,
+          "gap": -0.6791,
+          "storm_position": 1.3883,
+          "hype_score": 20.0,
+          "harm_score": 0.0
+        },
+        {
+          "window_end": "2026-10-23",
+          "items": 26,
+          "attack_momentum": -0.3333,
+          "defence_momentum": 0.6346,
+          "gap": -0.968,
+          "storm_position": 1.5388,
+          "hype_score": 20.0,
+          "harm_score": 0.0
+        },
+        {
+          "window_end": "2026-10-30",
+          "items": 15,
+          "attack_momentum": -0.5,
+          "defence_momentum": -0.8854,
+          "gap": 0.3854,
+          "storm_position": 1.6262,
+          "hype_score": 20.0,
+          "harm_score": 0.0
+        },
+        {
+          "window_end": "2026-11-06",
+          "items": 23,
+          "attack_momentum": 0.0657,
+          "defence_momentum": -0.2571,
+          "gap": 0.3228,
+          "storm_position": 1.6613,
+          "hype_score": 20.0,
+          "harm_score": 0.0
+        },
+        {
+          "window_end": "2026-11-13",
+          "items": 27,
+          "attack_momentum": 0.3536,
+          "defence_momentum": -0.0208,
+          "gap": 0.3744,
+          "storm_position": 1.5082,
+          "hype_score": 20.0,
+          "harm_score": 0.0
+        },
+        {
+          "window_end": "2026-11-20",
+          "items": 18,
+          "attack_momentum": 0.1134,
+          "defence_momentum": -0.5201,
+          "gap": 0.6335,
+          "storm_position": 1.5304,
           "hype_score": 40.0,
           "harm_score": 0.0
         },
         {
-          "window_end": "2026-12-03",
-          "items": 25,
-          "attack_momentum": -0.1291,
-          "defence_momentum": 0.1675,
-          "gap": -0.2966,
-          "storm_position": 1.6801,
+          "window_end": "2026-11-27",
+          "items": 19,
+          "attack_momentum": -0.3012,
+          "defence_momentum": -0.2431,
+          "gap": -0.0581,
+          "storm_position": 1.6852,
           "hype_score": 40.0,
           "harm_score": 0.0
         },
         {
-          "window_end": "2026-12-10",
-          "items": 21,
-          "attack_momentum": -0.068,
-          "defence_momentum": -0.3397,
-          "gap": 0.2717,
-          "storm_position": 1.6932,
+          "window_end": "2026-12-04",
+          "items": 28,
+          "attack_momentum": 0.043,
+          "defence_momentum": 0.4507,
+          "gap": -0.4076,
+          "storm_position": 1.6727,
+          "hype_score": 60.0,
+          "harm_score": 0.0
+        },
+        {
+          "window_end": "2026-12-11",
+          "items": 15,
+          "attack_momentum": 0.0,
+          "defence_momentum": -0.4082,
+          "gap": 0.4082,
+          "storm_position": 1.704,
           "hype_score": 60.0,
           "harm_score": 0.0
         }
@@ -1309,7 +1309,7 @@
     }
   ],
   "blast_radius": {
-    "scanned_at": "2026-12-10T19:48:50Z",
+    "scanned_at": "2026-12-11T17:57:27Z",
     "source_file": "requirements-demo.txt",
     "packages": [
       {
@@ -1749,7 +1749,7 @@
       },
       {
         "name": "filelock",
-        "version": "4.4.0",
+        "version": "4.5.0",
         "parent": "transformers"
       },
       {
@@ -2044,7 +2044,7 @@
       },
       {
         "name": "fastapi",
-        "version": "0.166.0",
+        "version": "0.167.0",
         "parent": "gradio"
       },
       {
@@ -2434,7 +2434,7 @@
       },
       {
         "name": "openinference-instrumentation-langchain",
-        "version": "0.1.92",
+        "version": "0.1.93",
         "parent": "langflow"
       },
       {
@@ -2460,11 +2460,6 @@
       {
         "name": "pytube",
         "version": "15.0.0",
-        "parent": "langflow"
-      },
-      {
-        "name": "pywin32",
-        "version": "307.0.0",
         "parent": "langflow"
       },
       {
@@ -2779,7 +2774,7 @@
       },
       {
         "name": "botocore",
-        "version": "1.44.21",
+        "version": "1.44.22",
         "parent": "boto3"
       },
       {
@@ -2993,6 +2988,11 @@
         "parent": "pinecone"
       },
       {
+        "name": "meteorjson",
+        "version": "3.13.0",
+        "parent": "langsmith"
+      },
+      {
         "name": "iniconfig",
         "version": "2.3.1",
         "parent": "pytest"
@@ -3009,7 +3009,7 @@
       },
       {
         "name": "deepdiff",
-        "version": "9.1.0",
+        "version": "9.2.1",
         "parent": "unstructured-client"
       },
       {
@@ -3019,7 +3019,7 @@
       },
       {
         "name": "cachebox",
-        "version": "5.2.3",
+        "version": "6.2.12",
         "parent": "deepdiff"
       },
       {
@@ -3221,7 +3221,7 @@
         "theme_ids": [
           "agent_mcp"
         ],
-        "epss": 0.99992,
+        "epss": 0.99982,
         "in_kev": true,
         "safe_version": "1.10.3"
       },
@@ -3232,7 +3232,7 @@
         "theme_ids": [
           "agent_mcp"
         ],
-        "epss": 0.99992,
+        "epss": 0.99982,
         "in_kev": true,
         "safe_version": "0.10.3"
       },
@@ -3243,7 +3243,7 @@
         "theme_ids": [
           "agent_mcp"
         ],
-        "epss": 0.96814,
+        "epss": 0.96127,
         "in_kev": true,
         "safe_version": "1.10.3"
       },
@@ -3254,7 +3254,7 @@
         "theme_ids": [
           "agent_mcp"
         ],
-        "epss": 0.93656,
+        "epss": 0.92234,
         "in_kev": true,
         "safe_version": "1.10.3"
       },
@@ -3265,7 +3265,7 @@
         "theme_ids": [
           "agent_mcp"
         ],
-        "epss": 0.69162,
+        "epss": 0.64843,
         "in_kev": true,
         "safe_version": "1.10.3"
       },
@@ -3296,7 +3296,7 @@
         "url": "https://osv.dev/vulnerability/CVE-2026-59822",
         "package": "litellm",
         "theme_ids": [],
-        "epss": 0.13541,
+        "epss": 0.12235,
         "in_kev": true,
         "safe_version": "1.100.4"
       },
@@ -3307,7 +3307,7 @@
         "theme_ids": [
           "model_supply_chain"
         ],
-        "epss": 0.89967,
+        "epss": 0.8543,
         "in_kev": false,
         "safe_version": "3.18.0"
       },
@@ -3368,15 +3368,6 @@
         "safe_version": "3.18.0"
       },
       {
-        "id": "CVE-2026-35029",
-        "url": "https://osv.dev/vulnerability/CVE-2026-35029",
-        "package": "litellm",
-        "theme_ids": [],
-        "epss": 0.39743,
-        "in_kev": false,
-        "safe_version": "1.100.4"
-      },
-      {
         "id": "CVE-2024-4325",
         "url": "https://osv.dev/vulnerability/CVE-2024-4325",
         "package": "gradio",
@@ -3388,6 +3379,15 @@
         "safe_version": "6.16.0"
       },
       {
+        "id": "CVE-2026-35029",
+        "url": "https://osv.dev/vulnerability/CVE-2026-35029",
+        "package": "litellm",
+        "theme_ids": [],
+        "epss": 0.33262,
+        "in_kev": false,
+        "safe_version": "1.100.4"
+      },
+      {
         "id": "CVE-2026-27966",
         "url": "https://osv.dev/vulnerability/CVE-2026-27966",
         "package": "langflow",
@@ -3395,7 +3395,7 @@
           "agent_mcp",
           "prompt_injection"
         ],
-        "epss": 0.35279,
+        "epss": 0.32108,
         "in_kev": false,
         "safe_version": "1.10.3"
       },
@@ -3406,7 +3406,7 @@
         "theme_ids": [
           "agent_mcp"
         ],
-        "epss": 0.35044,
+        "epss": 0.31661,
         "in_kev": false,
         "safe_version": "1.10.3"
       },
@@ -3417,7 +3417,7 @@
         "theme_ids": [
           "agent_mcp"
         ],
-        "epss": 0.35044,
+        "epss": 0.31661,
         "in_kev": false,
         "safe_version": "0.10.3"
       },
@@ -3428,7 +3428,7 @@
         "theme_ids": [
           "agent_mcp"
         ],
-        "epss": 0.314,
+        "epss": 0.29386,
         "in_kev": false,
         "safe_version": "1.10.3"
       },
@@ -3444,17 +3444,6 @@
         "safe_version": "6.16.0"
       },
       {
-        "id": "CVE-2025-2828",
-        "url": "https://osv.dev/vulnerability/CVE-2025-2828",
-        "package": "langchain-community",
-        "theme_ids": [
-          "agent_mcp"
-        ],
-        "epss": 0.22038,
-        "in_kev": false,
-        "safe_version": "0.3.27"
-      },
-      {
         "id": "CVE-2024-2928",
         "url": "https://osv.dev/vulnerability/CVE-2024-2928",
         "package": "mlflow",
@@ -3464,17 +3453,6 @@
         "epss": 0.21847,
         "in_kev": false,
         "safe_version": "3.18.0"
-      },
-      {
-        "id": "CVE-2026-33497",
-        "url": "https://osv.dev/vulnerability/CVE-2026-33497",
-        "package": "langflow",
-        "theme_ids": [
-          "agent_mcp"
-        ],
-        "epss": 0.21268,
-        "in_kev": false,
-        "safe_version": "1.10.3"
       },
       {
         "id": "CVE-2026-2652",
@@ -3488,13 +3466,35 @@
         "safe_version": "3.18.0"
       },
       {
+        "id": "CVE-2025-2828",
+        "url": "https://osv.dev/vulnerability/CVE-2025-2828",
+        "package": "langchain-community",
+        "theme_ids": [
+          "agent_mcp"
+        ],
+        "epss": 0.19409,
+        "in_kev": false,
+        "safe_version": "0.3.27"
+      },
+      {
+        "id": "CVE-2026-33497",
+        "url": "https://osv.dev/vulnerability/CVE-2026-33497",
+        "package": "langflow",
+        "theme_ids": [
+          "agent_mcp"
+        ],
+        "epss": 0.19304,
+        "in_kev": false,
+        "safe_version": "1.10.3"
+      },
+      {
         "id": "CVE-2026-55450",
         "url": "https://osv.dev/vulnerability/CVE-2026-55450",
         "package": "langflow",
         "theme_ids": [
           "agent_mcp"
         ],
-        "epss": 0.16503,
+        "epss": 0.15336,
         "in_kev": false,
         "safe_version": "1.10.3"
       },
@@ -3529,7 +3529,7 @@
         "theme_ids": [
           "agent_mcp"
         ],
-        "epss": 0.10163,
+        "epss": 0.10679,
         "in_kev": false,
         "safe_version": "1.30.0"
       },
@@ -3584,7 +3584,7 @@
         "theme_ids": [
           "agent_mcp"
         ],
-        "epss": 0.06748,
+        "epss": 0.06371,
         "in_kev": false,
         "safe_version": "1.10.3"
       },
@@ -3595,7 +3595,7 @@
         "theme_ids": [
           "agent_mcp"
         ],
-        "epss": 0.06483,
+        "epss": 0.05802,
         "in_kev": false,
         "safe_version": "1.10.3"
       },
@@ -3606,7 +3606,7 @@
         "theme_ids": [
           "agent_mcp"
         ],
-        "epss": 0.06196,
+        "epss": 0.05558,
         "in_kev": false,
         "safe_version": "1.10.3"
       },
@@ -3620,17 +3620,6 @@
         "safe_version": "1.100.4"
       },
       {
-        "id": "CVE-2026-42048",
-        "url": "https://osv.dev/vulnerability/CVE-2026-42048",
-        "package": "langflow",
-        "theme_ids": [
-          "agent_mcp"
-        ],
-        "epss": 0.04357,
-        "in_kev": false,
-        "safe_version": "1.10.3"
-      },
-      {
         "id": "CVE-2026-0545",
         "url": "https://osv.dev/vulnerability/CVE-2026-0545",
         "package": "mlflow",
@@ -3642,33 +3631,24 @@
         "safe_version": "3.18.0"
       },
       {
+        "id": "CVE-2026-42048",
+        "url": "https://osv.dev/vulnerability/CVE-2026-42048",
+        "package": "langflow",
+        "theme_ids": [
+          "agent_mcp"
+        ],
+        "epss": 0.03906,
+        "in_kev": false,
+        "safe_version": "1.10.3"
+      },
+      {
         "id": "CVE-2023-6977",
         "url": "https://osv.dev/vulnerability/CVE-2023-6977",
         "package": "mlflow",
         "theme_ids": [
           "model_supply_chain"
         ],
-        "epss": 0.03924,
-        "in_kev": false,
-        "safe_version": "3.18.0"
-      },
-      {
-        "id": "CVE-2026-49468",
-        "url": "https://osv.dev/vulnerability/CVE-2026-49468",
-        "package": "litellm",
-        "theme_ids": [],
-        "epss": 0.0365,
-        "in_kev": false,
-        "safe_version": "1.100.4"
-      },
-      {
-        "id": "CVE-2026-2614",
-        "url": "https://osv.dev/vulnerability/CVE-2026-2614",
-        "package": "mlflow",
-        "theme_ids": [
-          "model_supply_chain"
-        ],
-        "epss": 0.03626,
+        "epss": 0.03452,
         "in_kev": false,
         "safe_version": "3.18.0"
       },
@@ -3695,13 +3675,15 @@
         "safe_version": "5.10.0"
       },
       {
-        "id": "CVE-2024-1135",
-        "url": "https://osv.dev/vulnerability/CVE-2024-1135",
-        "package": "gunicorn",
-        "theme_ids": [],
-        "epss": 0.02996,
+        "id": "CVE-2026-2614",
+        "url": "https://osv.dev/vulnerability/CVE-2026-2614",
+        "package": "mlflow",
+        "theme_ids": [
+          "model_supply_chain"
+        ],
+        "epss": 0.02997,
         "in_kev": false,
-        "safe_version": "22.0.0"
+        "safe_version": "3.18.0"
       },
       {
         "id": "CVE-2026-28414",
@@ -3713,6 +3695,15 @@
         "epss": 0.02989,
         "in_kev": false,
         "safe_version": "6.16.0"
+      },
+      {
+        "id": "CVE-2026-49468",
+        "url": "https://osv.dev/vulnerability/CVE-2026-49468",
+        "package": "litellm",
+        "theme_ids": [],
+        "epss": 0.02805,
+        "in_kev": false,
+        "safe_version": "1.100.4"
       },
       {
         "id": "CVE-2024-11394",
@@ -3759,15 +3750,13 @@
         "safe_version": "3.18.0"
       },
       {
-        "id": "CVE-2025-32434",
-        "url": "https://osv.dev/vulnerability/CVE-2025-32434",
-        "package": "torch",
-        "theme_ids": [
-          "model_supply_chain"
-        ],
-        "epss": 0.02369,
+        "id": "CVE-2024-1135",
+        "url": "https://osv.dev/vulnerability/CVE-2024-1135",
+        "package": "gunicorn",
+        "theme_ids": [],
+        "epss": 0.02462,
         "in_kev": false,
-        "safe_version": "2.13.0"
+        "safe_version": "22.0.0"
       },
       {
         "id": "CVE-2024-52338",
@@ -3777,6 +3766,17 @@
         "epss": 0.02326,
         "in_kev": false,
         "safe_version": "23.0.1"
+      },
+      {
+        "id": "CVE-2025-32434",
+        "url": "https://osv.dev/vulnerability/CVE-2025-32434",
+        "package": "torch",
+        "theme_ids": [
+          "model_supply_chain"
+        ],
+        "epss": 0.02225,
+        "in_kev": false,
+        "safe_version": "2.13.0"
       },
       {
         "id": "CVE-2026-37004",
@@ -3929,17 +3929,6 @@
         "safe_version": "2.13.0"
       },
       {
-        "id": "CVE-2026-33873",
-        "url": "https://osv.dev/vulnerability/CVE-2026-33873",
-        "package": "langflow",
-        "theme_ids": [
-          "agent_mcp"
-        ],
-        "epss": 0.01588,
-        "in_kev": false,
-        "safe_version": "1.10.3"
-      },
-      {
         "id": "CVE-2023-6974",
         "url": "https://osv.dev/vulnerability/CVE-2023-6974",
         "package": "mlflow",
@@ -3949,28 +3938,6 @@
         "epss": 0.01507,
         "in_kev": false,
         "safe_version": "3.18.0"
-      },
-      {
-        "id": "CVE-2026-105697",
-        "url": "https://osv.dev/vulnerability/CVE-2026-105697",
-        "package": "langflow",
-        "theme_ids": [
-          "agent_mcp"
-        ],
-        "epss": 0.01494,
-        "in_kev": false,
-        "safe_version": "1.10.3"
-      },
-      {
-        "id": "CVE-2026-105697",
-        "url": "https://osv.dev/vulnerability/CVE-2026-105697",
-        "package": "langflow-base",
-        "theme_ids": [
-          "agent_mcp"
-        ],
-        "epss": 0.01494,
-        "in_kev": false,
-        "safe_version": "0.10.3"
       },
       {
         "id": "CVE-2026-34070",
@@ -3993,15 +3960,6 @@
         "epss": 0.01439,
         "in_kev": false,
         "safe_version": "3.18.0"
-      },
-      {
-        "id": "CVE-2026-47101",
-        "url": "https://osv.dev/vulnerability/CVE-2026-47101",
-        "package": "litellm",
-        "theme_ids": [],
-        "epss": 0.01396,
-        "in_kev": false,
-        "safe_version": "1.100.4"
       },
       {
         "id": "CVE-2026-0596",
@@ -4059,15 +4017,6 @@
         "safe_version": "3.18.0"
       },
       {
-        "id": "CVE-2026-47102",
-        "url": "https://osv.dev/vulnerability/CVE-2026-47102",
-        "package": "litellm",
-        "theme_ids": [],
-        "epss": 0.01048,
-        "in_kev": false,
-        "safe_version": "1.100.4"
-      },
-      {
         "id": "CVE-2024-4940",
         "url": "https://osv.dev/vulnerability/CVE-2024-4940",
         "package": "gradio",
@@ -4079,6 +4028,17 @@
         "safe_version": "6.16.0"
       },
       {
+        "id": "CVE-2026-33873",
+        "url": "https://osv.dev/vulnerability/CVE-2026-33873",
+        "package": "langflow",
+        "theme_ids": [
+          "agent_mcp"
+        ],
+        "epss": 0.0102,
+        "in_kev": false,
+        "safe_version": "1.10.3"
+      },
+      {
         "id": "CVE-2023-6976",
         "url": "https://osv.dev/vulnerability/CVE-2023-6976",
         "package": "mlflow",
@@ -4088,17 +4048,6 @@
         "epss": 0.01008,
         "in_kev": false,
         "safe_version": "3.18.0"
-      },
-      {
-        "id": "CVE-2025-23042",
-        "url": "https://osv.dev/vulnerability/CVE-2025-23042",
-        "package": "gradio",
-        "theme_ids": [
-          "model_supply_chain"
-        ],
-        "epss": 0.00997,
-        "in_kev": false,
-        "safe_version": "6.16.0"
       },
       {
         "id": "CVE-2024-23342",
@@ -4121,6 +4070,28 @@
         "safe_version": "3.18.0"
       },
       {
+        "id": "CVE-2026-105697",
+        "url": "https://osv.dev/vulnerability/CVE-2026-105697",
+        "package": "langflow",
+        "theme_ids": [
+          "agent_mcp"
+        ],
+        "epss": 0.00949,
+        "in_kev": false,
+        "safe_version": "1.10.3"
+      },
+      {
+        "id": "CVE-2026-105697",
+        "url": "https://osv.dev/vulnerability/CVE-2026-105697",
+        "package": "langflow-base",
+        "theme_ids": [
+          "agent_mcp"
+        ],
+        "epss": 0.00949,
+        "in_kev": false,
+        "safe_version": "0.10.3"
+      },
+      {
         "id": "CVE-2023-6709",
         "url": "https://osv.dev/vulnerability/CVE-2023-6709",
         "package": "mlflow",
@@ -4130,17 +4101,6 @@
         "epss": 0.0093,
         "in_kev": false,
         "safe_version": "3.18.0"
-      },
-      {
-        "id": "CVE-2026-48519",
-        "url": "https://osv.dev/vulnerability/CVE-2026-48519",
-        "package": "langflow",
-        "theme_ids": [
-          "agent_mcp"
-        ],
-        "epss": 0.00927,
-        "in_kev": false,
-        "safe_version": "1.10.3"
       },
       {
         "id": "CVE-2024-37061",
@@ -4154,6 +4114,17 @@
         "safe_version": "3.18.0"
       },
       {
+        "id": "CVE-2025-23042",
+        "url": "https://osv.dev/vulnerability/CVE-2025-23042",
+        "package": "gradio",
+        "theme_ids": [
+          "model_supply_chain"
+        ],
+        "epss": 0.00879,
+        "in_kev": false,
+        "safe_version": "6.16.0"
+      },
+      {
         "id": "CVE-2024-27132",
         "url": "https://osv.dev/vulnerability/CVE-2024-27132",
         "package": "mlflow",
@@ -4163,6 +4134,26 @@
         "epss": 0.00878,
         "in_kev": false,
         "safe_version": "3.18.0"
+      },
+      {
+        "id": "CVE-2026-47101",
+        "url": "https://osv.dev/vulnerability/CVE-2026-47101",
+        "package": "litellm",
+        "theme_ids": [],
+        "epss": 0.00872,
+        "in_kev": false,
+        "safe_version": "1.100.4"
+      },
+      {
+        "id": "CVE-2026-48519",
+        "url": "https://osv.dev/vulnerability/CVE-2026-48519",
+        "package": "langflow",
+        "theme_ids": [
+          "agent_mcp"
+        ],
+        "epss": 0.00869,
+        "in_kev": false,
+        "safe_version": "1.10.3"
       },
       {
         "id": "CVE-2024-39236",
@@ -4242,17 +4233,6 @@
         "safe_version": "6.16.0"
       },
       {
-        "id": "CVE-2026-10561",
-        "url": "https://osv.dev/vulnerability/CVE-2026-10561",
-        "package": "langflow",
-        "theme_ids": [
-          "agent_mcp"
-        ],
-        "epss": 0.0082,
-        "in_kev": false,
-        "safe_version": "1.10.3"
-      },
-      {
         "id": "CVE-2024-6827",
         "url": "https://osv.dev/vulnerability/CVE-2024-6827",
         "package": "gunicorn",
@@ -4328,6 +4308,17 @@
         "safe_version": "6.16.0"
       },
       {
+        "id": "CVE-2026-10561",
+        "url": "https://osv.dev/vulnerability/CVE-2026-10561",
+        "package": "langflow",
+        "theme_ids": [
+          "agent_mcp"
+        ],
+        "epss": 0.00748,
+        "in_kev": false,
+        "safe_version": "1.10.3"
+      },
+      {
         "id": "CVE-2024-12720",
         "url": "https://osv.dev/vulnerability/CVE-2024-12720",
         "package": "transformers",
@@ -4359,15 +4350,6 @@
         "epss": 0.00733,
         "in_kev": false,
         "safe_version": "3.18.0"
-      },
-      {
-        "id": "CVE-2026-59821",
-        "url": "https://osv.dev/vulnerability/CVE-2026-59821",
-        "package": "litellm",
-        "theme_ids": [],
-        "epss": 0.00729,
-        "in_kev": false,
-        "safe_version": "1.100.4"
       },
       {
         "id": "CVE-2024-10648",
@@ -4445,15 +4427,6 @@
         "safe_version": "3.18.0"
       },
       {
-        "id": "CVE-2026-35030",
-        "url": "https://osv.dev/vulnerability/CVE-2026-35030",
-        "package": "litellm",
-        "theme_ids": [],
-        "epss": 0.00696,
-        "in_kev": false,
-        "safe_version": "1.100.4"
-      },
-      {
         "id": "CVE-2026-4372",
         "url": "https://osv.dev/vulnerability/CVE-2026-4372",
         "package": "transformers",
@@ -4520,17 +4493,6 @@
         "safe_version": "0.3.27"
       },
       {
-        "id": "CVE-2024-34510",
-        "url": "https://osv.dev/vulnerability/CVE-2024-34510",
-        "package": "gradio",
-        "theme_ids": [
-          "model_supply_chain"
-        ],
-        "epss": 0.00667,
-        "in_kev": false,
-        "safe_version": "6.16.0"
-      },
-      {
         "id": "CVE-2024-6838",
         "url": "https://osv.dev/vulnerability/CVE-2024-6838",
         "package": "mlflow",
@@ -4562,6 +4524,24 @@
         "epss": 0.00656,
         "in_kev": false,
         "safe_version": "3.18.0"
+      },
+      {
+        "id": "CVE-2026-111182",
+        "url": "https://osv.dev/vulnerability/CVE-2026-111182",
+        "package": "orjson",
+        "theme_ids": [],
+        "epss": 0.00655,
+        "in_kev": false,
+        "safe_version": "none"
+      },
+      {
+        "id": "CVE-2026-47102",
+        "url": "https://osv.dev/vulnerability/CVE-2026-47102",
+        "package": "litellm",
+        "theme_ids": [],
+        "epss": 0.00654,
+        "in_kev": false,
+        "safe_version": "1.100.4"
       },
       {
         "id": "CVE-2024-27133",
@@ -4754,6 +4734,26 @@
         "safe_version": "5.10.0"
       },
       {
+        "id": "CVE-2024-34510",
+        "url": "https://osv.dev/vulnerability/CVE-2024-34510",
+        "package": "gradio",
+        "theme_ids": [
+          "model_supply_chain"
+        ],
+        "epss": 0.00567,
+        "in_kev": false,
+        "safe_version": "6.16.0"
+      },
+      {
+        "id": "CVE-2026-35030",
+        "url": "https://osv.dev/vulnerability/CVE-2026-35030",
+        "package": "litellm",
+        "theme_ids": [],
+        "epss": 0.00546,
+        "in_kev": false,
+        "safe_version": "1.100.4"
+      },
+      {
         "id": "CVE-2025-55197",
         "url": "https://osv.dev/vulnerability/CVE-2025-55197",
         "package": "pypdf",
@@ -4761,17 +4761,6 @@
         "epss": 0.00544,
         "in_kev": false,
         "safe_version": "6.21.4"
-      },
-      {
-        "id": "CVE-2025-66416",
-        "url": "https://osv.dev/vulnerability/CVE-2025-66416",
-        "package": "mcp",
-        "theme_ids": [
-          "agent_mcp"
-        ],
-        "epss": 0.00544,
-        "in_kev": false,
-        "safe_version": "1.30.0"
       },
       {
         "id": "CVE-2025-3264",
@@ -4794,6 +4783,24 @@
         "epss": 0.00536,
         "in_kev": false,
         "safe_version": "5.10.0"
+      },
+      {
+        "id": "CVE-2026-111186",
+        "url": "https://osv.dev/vulnerability/CVE-2026-111186",
+        "package": "orjson",
+        "theme_ids": [],
+        "epss": 0.00533,
+        "in_kev": false,
+        "safe_version": "none"
+      },
+      {
+        "id": "CVE-2026-59821",
+        "url": "https://osv.dev/vulnerability/CVE-2026-59821",
+        "package": "litellm",
+        "theme_ids": [],
+        "epss": 0.00531,
+        "in_kev": false,
+        "safe_version": "1.100.4"
       },
       {
         "id": "CVE-2026-59890",
@@ -4838,28 +4845,6 @@
         "safe_version": "1.3.3"
       },
       {
-        "id": "CVE-2026-34046",
-        "url": "https://osv.dev/vulnerability/CVE-2026-34046",
-        "package": "langflow",
-        "theme_ids": [
-          "agent_mcp"
-        ],
-        "epss": 0.00521,
-        "in_kev": false,
-        "safe_version": "1.10.3"
-      },
-      {
-        "id": "CVE-2026-34046",
-        "url": "https://osv.dev/vulnerability/CVE-2026-34046",
-        "package": "langflow-base",
-        "theme_ids": [
-          "agent_mcp"
-        ],
-        "epss": 0.00521,
-        "in_kev": false,
-        "safe_version": "0.10.3"
-      },
-      {
         "id": "CVE-2026-4035",
         "url": "https://osv.dev/vulnerability/CVE-2026-4035",
         "package": "mlflow",
@@ -4869,15 +4854,6 @@
         "epss": 0.00521,
         "in_kev": false,
         "safe_version": "3.18.0"
-      },
-      {
-        "id": "CVE-2026-84377",
-        "url": "https://osv.dev/vulnerability/CVE-2026-84377",
-        "package": "litellm",
-        "theme_ids": [],
-        "epss": 0.00521,
-        "in_kev": false,
-        "safe_version": "1.100.4"
       },
       {
         "id": "CVE-2024-12911",
@@ -4965,6 +4941,17 @@
         "safe_version": "6.16.0"
       },
       {
+        "id": "CVE-2025-66416",
+        "url": "https://osv.dev/vulnerability/CVE-2025-66416",
+        "package": "mcp",
+        "theme_ids": [
+          "agent_mcp"
+        ],
+        "epss": 0.00474,
+        "in_kev": false,
+        "safe_version": "1.30.0"
+      },
+      {
         "id": "CVE-2025-55558",
         "url": "https://osv.dev/vulnerability/CVE-2025-55558",
         "package": "torch",
@@ -5016,6 +5003,24 @@
         "safe_version": "6.21.4"
       },
       {
+        "id": "CVE-2026-22690",
+        "url": "https://osv.dev/vulnerability/CVE-2026-22690",
+        "package": "pypdf",
+        "theme_ids": [],
+        "epss": 0.00465,
+        "in_kev": false,
+        "safe_version": "6.21.4"
+      },
+      {
+        "id": "CVE-2026-22691",
+        "url": "https://osv.dev/vulnerability/CVE-2026-22691",
+        "package": "pypdf",
+        "theme_ids": [],
+        "epss": 0.00465,
+        "in_kev": false,
+        "safe_version": "6.21.4"
+      },
+      {
         "id": "CVE-2025-53365",
         "url": "https://osv.dev/vulnerability/CVE-2025-53365",
         "package": "mcp",
@@ -5036,6 +5041,28 @@
         "epss": 0.00454,
         "in_kev": false,
         "safe_version": "3.18.0"
+      },
+      {
+        "id": "CVE-2026-34046",
+        "url": "https://osv.dev/vulnerability/CVE-2026-34046",
+        "package": "langflow",
+        "theme_ids": [
+          "agent_mcp"
+        ],
+        "epss": 0.00452,
+        "in_kev": false,
+        "safe_version": "1.10.3"
+      },
+      {
+        "id": "CVE-2026-34046",
+        "url": "https://osv.dev/vulnerability/CVE-2026-34046",
+        "package": "langflow-base",
+        "theme_ids": [
+          "agent_mcp"
+        ],
+        "epss": 0.00452,
+        "in_kev": false,
+        "safe_version": "0.10.3"
       },
       {
         "id": "CVE-2026-40260",
@@ -5156,24 +5183,6 @@
         "safe_version": "none"
       },
       {
-        "id": "CVE-2026-22690",
-        "url": "https://osv.dev/vulnerability/CVE-2026-22690",
-        "package": "pypdf",
-        "theme_ids": [],
-        "epss": 0.00433,
-        "in_kev": false,
-        "safe_version": "6.21.4"
-      },
-      {
-        "id": "CVE-2026-22691",
-        "url": "https://osv.dev/vulnerability/CVE-2026-22691",
-        "package": "pypdf",
-        "theme_ids": [],
-        "epss": 0.00433,
-        "in_kev": false,
-        "safe_version": "6.21.4"
-      },
-      {
         "id": "CVE-2025-3777",
         "url": "https://osv.dev/vulnerability/CVE-2025-3777",
         "package": "transformers",
@@ -5183,17 +5192,6 @@
         "epss": 0.00431,
         "in_kev": false,
         "safe_version": "5.10.0"
-      },
-      {
-        "id": "CVE-2026-55447",
-        "url": "https://osv.dev/vulnerability/CVE-2026-55447",
-        "package": "langflow",
-        "theme_ids": [
-          "agent_mcp"
-        ],
-        "epss": 0.00431,
-        "in_kev": false,
-        "safe_version": "1.10.3"
       },
       {
         "id": "CVE-2025-55553",
@@ -5306,13 +5304,13 @@
         "safe_version": "5.10.0"
       },
       {
-        "id": "CVE-2026-59820",
-        "url": "https://osv.dev/vulnerability/CVE-2026-59820",
-        "package": "litellm",
+        "id": "CVE-2026-120506",
+        "url": "https://osv.dev/vulnerability/CVE-2026-120506",
+        "package": "orjson",
         "theme_ids": [],
-        "epss": 0.0041,
+        "epss": 0.00409,
         "in_kev": false,
-        "safe_version": "1.100.4"
+        "safe_version": "none"
       },
       {
         "id": "CVE-2026-27888",
@@ -5385,6 +5383,15 @@
         "safe_version": "0.13.0"
       },
       {
+        "id": "CVE-2026-111189",
+        "url": "https://osv.dev/vulnerability/CVE-2026-111189",
+        "package": "orjson",
+        "theme_ids": [],
+        "epss": 0.00401,
+        "in_kev": false,
+        "safe_version": "none"
+      },
+      {
         "id": "CVE-2026-31241",
         "url": "https://osv.dev/vulnerability/CVE-2026-31241",
         "package": "mem0ai",
@@ -5392,17 +5399,6 @@
         "epss": 0.00401,
         "in_kev": false,
         "safe_version": "2.0.18"
-      },
-      {
-        "id": "CVE-2025-55552",
-        "url": "https://osv.dev/vulnerability/CVE-2025-55552",
-        "package": "torch",
-        "theme_ids": [
-          "model_supply_chain"
-        ],
-        "epss": 0.004,
-        "in_kev": false,
-        "safe_version": "2.13.0"
       },
       {
         "id": "CVE-2026-33123",
@@ -5434,17 +5430,6 @@
         "epss": 0.00396,
         "in_kev": false,
         "safe_version": "1.3.3"
-      },
-      {
-        "id": "CVE-2026-6597",
-        "url": "https://osv.dev/vulnerability/CVE-2026-6597",
-        "package": "langflow",
-        "theme_ids": [
-          "agent_mcp"
-        ],
-        "epss": 0.00396,
-        "in_kev": false,
-        "safe_version": "1.10.3"
       },
       {
         "id": "CVE-2026-82398",
@@ -5518,13 +5503,13 @@
         "safe_version": "2.13.0"
       },
       {
-        "id": "CVE-2026-48520",
-        "url": "https://osv.dev/vulnerability/CVE-2026-48520",
+        "id": "CVE-2026-55447",
+        "url": "https://osv.dev/vulnerability/CVE-2026-55447",
         "package": "langflow",
         "theme_ids": [
           "agent_mcp"
         ],
-        "epss": 0.00376,
+        "epss": 0.0038,
         "in_kev": false,
         "safe_version": "1.10.3"
       },
@@ -5666,17 +5651,6 @@
         "safe_version": "1.100.4"
       },
       {
-        "id": "CVE-2026-33760",
-        "url": "https://osv.dev/vulnerability/CVE-2026-33760",
-        "package": "langflow",
-        "theme_ids": [
-          "agent_mcp"
-        ],
-        "epss": 0.00357,
-        "in_kev": false,
-        "safe_version": "1.10.3"
-      },
-      {
         "id": "CVE-2025-14924",
         "url": "https://osv.dev/vulnerability/CVE-2025-14924",
         "package": "transformers",
@@ -5746,6 +5720,17 @@
         "safe_version": "6.21.4"
       },
       {
+        "id": "CVE-2026-48520",
+        "url": "https://osv.dev/vulnerability/CVE-2026-48520",
+        "package": "langflow",
+        "theme_ids": [
+          "agent_mcp"
+        ],
+        "epss": 0.00352,
+        "in_kev": false,
+        "safe_version": "1.10.3"
+      },
+      {
         "id": "CVE-2026-48545",
         "url": "https://osv.dev/vulnerability/CVE-2026-48545",
         "package": "gradio",
@@ -5773,17 +5758,6 @@
         "epss": 0.00348,
         "in_kev": false,
         "safe_version": "2.0.18"
-      },
-      {
-        "id": "CVE-2026-42867",
-        "url": "https://osv.dev/vulnerability/CVE-2026-42867",
-        "package": "langflow",
-        "theme_ids": [
-          "agent_mcp"
-        ],
-        "epss": 0.00348,
-        "in_kev": false,
-        "safe_version": "1.10.3"
       },
       {
         "id": "CVE-2026-102993",
@@ -5824,11 +5798,22 @@
         "safe_version": "1.100.4"
       },
       {
-        "id": "CVE-2026-59819",
-        "url": "https://osv.dev/vulnerability/CVE-2026-59819",
+        "id": "CVE-2025-55552",
+        "url": "https://osv.dev/vulnerability/CVE-2025-55552",
+        "package": "torch",
+        "theme_ids": [
+          "model_supply_chain"
+        ],
+        "epss": 0.00343,
+        "in_kev": false,
+        "safe_version": "2.13.0"
+      },
+      {
+        "id": "CVE-2026-84377",
+        "url": "https://osv.dev/vulnerability/CVE-2026-84377",
         "package": "litellm",
         "theme_ids": [],
-        "epss": 0.00342,
+        "epss": 0.00343,
         "in_kev": false,
         "safe_version": "1.100.4"
       },
@@ -5947,6 +5932,17 @@
         "safe_version": "0.13.0"
       },
       {
+        "id": "CVE-2026-6597",
+        "url": "https://osv.dev/vulnerability/CVE-2026-6597",
+        "package": "langflow",
+        "theme_ids": [
+          "agent_mcp"
+        ],
+        "epss": 0.00333,
+        "in_kev": false,
+        "safe_version": "1.10.3"
+      },
+      {
         "id": "CVE-2024-47168",
         "url": "https://osv.dev/vulnerability/CVE-2024-47168",
         "package": "gradio",
@@ -6023,6 +6019,15 @@
         "safe_version": "6.21.4"
       },
       {
+        "id": "CVE-2026-59820",
+        "url": "https://osv.dev/vulnerability/CVE-2026-59820",
+        "package": "litellm",
+        "theme_ids": [],
+        "epss": 0.00325,
+        "in_kev": false,
+        "safe_version": "1.100.4"
+      },
+      {
         "id": "CVE-2025-5302",
         "url": "https://osv.dev/vulnerability/CVE-2025-5302",
         "package": "llama-index-core",
@@ -6052,6 +6057,17 @@
         "safe_version": "6.21.4"
       },
       {
+        "id": "CVE-2026-33760",
+        "url": "https://osv.dev/vulnerability/CVE-2026-33760",
+        "package": "langflow",
+        "theme_ids": [
+          "agent_mcp"
+        ],
+        "epss": 0.00321,
+        "in_kev": false,
+        "safe_version": "1.10.3"
+      },
+      {
         "id": "CVE-2026-7597",
         "url": "https://osv.dev/vulnerability/CVE-2026-7597",
         "package": "mem0ai",
@@ -6061,17 +6077,6 @@
         "safe_version": "2.0.18"
       },
       {
-        "id": "CVE-2026-52869",
-        "url": "https://osv.dev/vulnerability/CVE-2026-52869",
-        "package": "mcp",
-        "theme_ids": [
-          "agent_mcp"
-        ],
-        "epss": 0.00319,
-        "in_kev": false,
-        "safe_version": "1.30.0"
-      },
-      {
         "id": "CVE-2026-41168",
         "url": "https://osv.dev/vulnerability/CVE-2026-41168",
         "package": "pypdf",
@@ -6079,6 +6084,17 @@
         "epss": 0.00315,
         "in_kev": false,
         "safe_version": "6.21.4"
+      },
+      {
+        "id": "CVE-2026-42867",
+        "url": "https://osv.dev/vulnerability/CVE-2026-42867",
+        "package": "langflow",
+        "theme_ids": [
+          "agent_mcp"
+        ],
+        "epss": 0.00315,
+        "in_kev": false,
+        "safe_version": "1.10.3"
       },
       {
         "id": "CVE-2024-33663",
@@ -6225,17 +6241,6 @@
         "safe_version": "1.100.4"
       },
       {
-        "id": "CVE-2026-28415",
-        "url": "https://osv.dev/vulnerability/CVE-2026-28415",
-        "package": "gradio",
-        "theme_ids": [
-          "model_supply_chain"
-        ],
-        "epss": 0.00284,
-        "in_kev": false,
-        "safe_version": "6.16.0"
-      },
-      {
         "id": "CVE-2026-4538",
         "url": "https://osv.dev/vulnerability/CVE-2026-4538",
         "package": "torch",
@@ -6264,7 +6269,7 @@
         "theme_ids": [
           "agent_mcp"
         ],
-        "epss": 0.0027,
+        "epss": 0.00276,
         "in_kev": false,
         "safe_version": "1.1.2"
       },
@@ -6280,6 +6285,15 @@
         "safe_version": "2.13.0"
       },
       {
+        "id": "CVE-2026-59819",
+        "url": "https://osv.dev/vulnerability/CVE-2026-59819",
+        "package": "litellm",
+        "theme_ids": [],
+        "epss": 0.00268,
+        "in_kev": false,
+        "safe_version": "1.100.4"
+      },
+      {
         "id": "CVE-2026-88029",
         "url": "https://osv.dev/vulnerability/CVE-2026-88029",
         "package": "pymongo",
@@ -6287,6 +6301,17 @@
         "epss": 0.00265,
         "in_kev": false,
         "safe_version": "4.18.3"
+      },
+      {
+        "id": "CVE-2026-28415",
+        "url": "https://osv.dev/vulnerability/CVE-2026-28415",
+        "package": "gradio",
+        "theme_ids": [
+          "model_supply_chain"
+        ],
+        "epss": 0.00264,
+        "in_kev": false,
+        "safe_version": "6.16.0"
       },
       {
         "id": "CVE-2026-12772",
@@ -6338,6 +6363,17 @@
         "epss": 0.00252,
         "in_kev": false,
         "safe_version": "3.18.0"
+      },
+      {
+        "id": "CVE-2026-52869",
+        "url": "https://osv.dev/vulnerability/CVE-2026-52869",
+        "package": "mcp",
+        "theme_ids": [
+          "agent_mcp"
+        ],
+        "epss": 0.0025,
+        "in_kev": false,
+        "safe_version": "1.30.0"
       },
       {
         "id": "CVE-2026-3198",
@@ -6458,17 +6494,6 @@
         "epss": 0.00225,
         "in_kev": false,
         "safe_version": "2.13.0"
-      },
-      {
-        "id": "CVE-2026-55423",
-        "url": "https://osv.dev/vulnerability/CVE-2026-55423",
-        "package": "langflow",
-        "theme_ids": [
-          "agent_mcp"
-        ],
-        "epss": 0.0022,
-        "in_kev": false,
-        "safe_version": "1.10.3"
       },
       {
         "id": "CVE-2025-14279",
@@ -6618,6 +6643,17 @@
         "safe_version": "4.18.3"
       },
       {
+        "id": "CVE-2026-55423",
+        "url": "https://osv.dev/vulnerability/CVE-2026-55423",
+        "package": "langflow",
+        "theme_ids": [
+          "agent_mcp"
+        ],
+        "epss": 0.00189,
+        "in_kev": false,
+        "safe_version": "1.10.3"
+      },
+      {
         "id": "CVE-2026-27024",
         "url": "https://osv.dev/vulnerability/CVE-2026-27024",
         "package": "pypdf",
@@ -6680,7 +6716,7 @@
         "theme_ids": [
           "agent_mcp"
         ],
-        "epss": 0.00164,
+        "epss": 0.00161,
         "in_kev": false,
         "safe_version": "1.1.14"
       },

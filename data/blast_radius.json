@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-10T19:48:50Z",
+  "scanned_at": "2026-12-11T17:57:27Z",
   "source_file": "requirements-demo.txt",
   "packages": [
     {
@@ -439,7 +439,7 @@
     },
     {
       "name": "filelock",
-      "version": "4.4.0",
+      "version": "4.5.0",
       "parent": "transformers"
     },
     {
@@ -734,7 +734,7 @@
     },
     {
       "name": "fastapi",
-      "version": "0.166.0",
+      "version": "0.167.0",
       "parent": "gradio"
     },
     {
@@ -1124,7 +1124,7 @@
     },
     {
       "name": "openinference-instrumentation-langchain",
-      "version": "0.1.92",
+      "version": "0.1.93",
       "parent": "langflow"
     },
     {
@@ -1150,11 +1150,6 @@
     {
       "name": "pytube",
       "version": "15.0.0",
-      "parent": "langflow"
-    },
-    {
-      "name": "pywin32",
-      "version": "307.0.0",
       "parent": "langflow"
     },
     {
@@ -1469,7 +1464,7 @@
     },
     {
       "name": "botocore",
-      "version": "1.44.21",
+      "version": "1.44.22",
       "parent": "boto3"
     },
     {
@@ -1683,6 +1678,11 @@
       "parent": "pinecone"
     },
     {
+      "name": "meteorjson",
+      "version": "3.13.0",
+      "parent": "langsmith"
+    },
+    {
       "name": "iniconfig",
       "version": "2.3.1",
       "parent": "pytest"
@@ -1699,7 +1699,7 @@
     },
     {
       "name": "deepdiff",
-      "version": "9.1.0",
+      "version": "9.2.1",
       "parent": "unstructured-client"
     },
     {
@@ -1709,7 +1709,7 @@
     },
     {
       "name": "cachebox",
-      "version": "5.2.3",
+      "version": "6.2.12",
       "parent": "deepdiff"
     },
     {
@@ -1911,7 +1911,7 @@
       "theme_ids": [
         "agent_mcp"
       ],
-      "epss": 0.99992,
+      "epss": 0.99982,
       "in_kev": true,
       "safe_version": "1.10.3"
     },
@@ -1922,7 +1922,7 @@
       "theme_ids": [
         "agent_mcp"
       ],
-      "epss": 0.99992,
+      "epss": 0.99982,
       "in_kev": true,
       "safe_version": "0.10.3"
     },
@@ -1933,7 +1933,7 @@
       "theme_ids": [
         "agent_mcp"
       ],
-      "epss": 0.96814,
+      "epss": 0.96127,
       "in_kev": true,
       "safe_version": "1.10.3"
     },
@@ -1944,7 +1944,7 @@
       "theme_ids": [
         "agent_mcp"
       ],
-      "epss": 0.93656,
+      "epss": 0.92234,
       "in_kev": true,
       "safe_version": "1.10.3"
     },
@@ -1955,7 +1955,7 @@
       "theme_ids": [
         "agent_mcp"
       ],
-      "epss": 0.69162,
+      "epss": 0.64843,
       "in_kev": true,
       "safe_version": "1.10.3"
     },
@@ -1986,7 +1986,7 @@
       "url": "https://osv.dev/vulnerability/CVE-2026-59822",
       "package": "litellm",
       "theme_ids": [],
-      "epss": 0.13541,
+      "epss": 0.12235,
       "in_kev": true,
       "safe_version": "1.100.4"
     },
@@ -1997,7 +1997,7 @@
       "theme_ids": [
         "model_supply_chain"
       ],
-      "epss": 0.89967,
+      "epss": 0.8543,
       "in_kev": false,
       "safe_version": "3.18.0"
     },
@@ -2058,15 +2058,6 @@
       "safe_version": "3.18.0"
     },
     {
-      "id": "CVE-2026-35029",
-      "url": "https://osv.dev/vulnerability/CVE-2026-35029",
-      "package": "litellm",
-      "theme_ids": [],
-      "epss": 0.39743,
-      "in_kev": false,
-      "safe_version": "1.100.4"
-    },
-    {
       "id": "CVE-2024-4325",
       "url": "https://osv.dev/vulnerability/CVE-2024-4325",
       "package": "gradio",
@@ -2078,6 +2069,15 @@
       "safe_version": "6.16.0"
     },
     {
+      "id": "CVE-2026-35029",
+      "url": "https://osv.dev/vulnerability/CVE-2026-35029",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.33262,
+      "in_kev": false,
+      "safe_version": "1.100.4"
+    },
+    {
       "id": "CVE-2026-27966",
       "url": "https://osv.dev/vulnerability/CVE-2026-27966",
       "package": "langflow",
@@ -2085,7 +2085,7 @@
         "agent_mcp",
         "prompt_injection"
       ],
-      "epss": 0.35279,
+      "epss": 0.32108,
       "in_kev": false,
       "safe_version": "1.10.3"
     },
@@ -2096,7 +2096,7 @@
       "theme_ids": [
         "agent_mcp"
       ],
-      "epss": 0.35044,
+      "epss": 0.31661,
       "in_kev": false,
       "safe_version": "1.10.3"
     },
@@ -2107,7 +2107,7 @@
       "theme_ids": [
         "agent_mcp"
       ],
-      "epss": 0.35044,
+      "epss": 0.31661,
       "in_kev": false,
       "safe_version": "0.10.3"
     },
@@ -2118,7 +2118,7 @@
       "theme_ids": [
         "agent_mcp"
       ],
-      "epss": 0.314,
+      "epss": 0.29386,
       "in_kev": false,
       "safe_version": "1.10.3"
     },
@@ -2134,17 +2134,6 @@
       "safe_version": "6.16.0"
     },
     {
-      "id": "CVE-2025-2828",
-      "url": "https://osv.dev/vulnerability/CVE-2025-2828",
-      "package": "langchain-community",
-      "theme_ids": [
-        "agent_mcp"
-      ],
-      "epss": 0.22038,
-      "in_kev": false,
-      "safe_version": "0.3.27"
-    },
-    {
       "id": "CVE-2024-2928",
       "url": "https://osv.dev/vulnerability/CVE-2024-2928",
       "package": "mlflow",
@@ -2154,17 +2143,6 @@
       "epss": 0.21847,
       "in_kev": false,
       "safe_version": "3.18.0"
-    },
-    {
-      "id": "CVE-2026-33497",
-      "url": "https://osv.dev/vulnerability/CVE-2026-33497",
-      "package": "langflow",
-      "theme_ids": [
-        "agent_mcp"
-      ],
-      "epss": 0.21268,
-      "in_kev": false,
-      "safe_version": "1.10.3"
     },
     {
       "id": "CVE-2026-2652",
@@ -2178,13 +2156,35 @@
       "safe_version": "3.18.0"
     },
     {
+      "id": "CVE-2025-2828",
+      "url": "https://osv.dev/vulnerability/CVE-2025-2828",
+      "package": "langchain-community",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.19409,
+      "in_kev": false,
+      "safe_version": "0.3.27"
+    },
+    {
+      "id": "CVE-2026-33497",
+      "url": "https://osv.dev/vulnerability/CVE-2026-33497",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.19304,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
       "id": "CVE-2026-55450",
       "url": "https://osv.dev/vulnerability/CVE-2026-55450",
       "package": "langflow",
       "theme_ids": [
         "agent_mcp"
       ],
-      "epss": 0.16503,
+      "epss": 0.15336,
       "in_kev": false,
       "safe_version": "1.10.3"
     },
@@ -2219,7 +2219,7 @@
       "theme_ids": [
         "agent_mcp"
       ],
-      "epss": 0.10163,
+      "epss": 0.10679,
       "in_kev": false,
       "safe_version": "1.30.0"
     },
@@ -2274,7 +2274,7 @@
       "theme_ids": [
         "agent_mcp"
       ],
-      "epss": 0.06748,
+      "epss": 0.06371,
       "in_kev": false,
       "safe_version": "1.10.3"
     },
@@ -2285,7 +2285,7 @@
       "theme_ids": [
         "agent_mcp"
       ],
-      "epss": 0.06483,
+      "epss": 0.05802,
       "in_kev": false,
       "safe_version": "1.10.3"
     },
@@ -2296,7 +2296,7 @@
       "theme_ids": [
         "agent_mcp"
       ],
-      "epss": 0.06196,
+      "epss": 0.05558,
       "in_kev": false,
       "safe_version": "1.10.3"
     },
@@ -2310,17 +2310,6 @@
       "safe_version": "1.100.4"
     },
     {
-      "id": "CVE-2026-42048",
-      "url": "https://osv.dev/vulnerability/CVE-2026-42048",
-      "package": "langflow",
-      "theme_ids": [
-        "agent_mcp"
-      ],
-      "epss": 0.04357,
-      "in_kev": false,
-      "safe_version": "1.10.3"
-    },
-    {
       "id": "CVE-2026-0545",
       "url": "https://osv.dev/vulnerability/CVE-2026-0545",
       "package": "mlflow",
@@ -2332,33 +2321,24 @@
       "safe_version": "3.18.0"
     },
     {
+      "id": "CVE-2026-42048",
+      "url": "https://osv.dev/vulnerability/CVE-2026-42048",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.03906,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
       "id": "CVE-2023-6977",
       "url": "https://osv.dev/vulnerability/CVE-2023-6977",
       "package": "mlflow",
       "theme_ids": [
         "model_supply_chain"
       ],
-      "epss": 0.03924,
-      "in_kev": false,
-      "safe_version": "3.18.0"
-    },
-    {
-      "id": "CVE-2026-49468",
-      "url": "https://osv.dev/vulnerability/CVE-2026-49468",
-      "package": "litellm",
-      "theme_ids": [],
-      "epss": 0.0365,
-      "in_kev": false,
-      "safe_version": "1.100.4"
-    },
-    {
-      "id": "CVE-2026-2614",
-      "url": "https://osv.dev/vulnerability/CVE-2026-2614",
-      "package": "mlflow",
-      "theme_ids": [
-        "model_supply_chain"
-      ],
-      "epss": 0.03626,
+      "epss": 0.03452,
       "in_kev": false,
       "safe_version": "3.18.0"
     },
@@ -2385,13 +2365,15 @@
       "safe_version": "5.10.0"
     },
     {
-      "id": "CVE-2024-1135",
-      "url": "https://osv.dev/vulnerability/CVE-2024-1135",
-      "package": "gunicorn",
-      "theme_ids": [],
-      "epss": 0.02996,
+      "id": "CVE-2026-2614",
+      "url": "https://osv.dev/vulnerability/CVE-2026-2614",
+      "package": "mlflow",
+      "theme_ids": [
+        "model_supply_chain"
+      ],
+      "epss": 0.02997,
       "in_kev": false,
-      "safe_version": "22.0.0"
+      "safe_version": "3.18.0"
     },
     {
       "id": "CVE-2026-28414",
@@ -2403,6 +2385,15 @@
       "epss": 0.02989,
       "in_kev": false,
       "safe_version": "6.16.0"
+    },
+    {
+      "id": "CVE-2026-49468",
+      "url": "https://osv.dev/vulnerability/CVE-2026-49468",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.02805,
+      "in_kev": false,
+      "safe_version": "1.100.4"
     },
     {
       "id": "CVE-2024-11394",
@@ -2449,15 +2440,13 @@
       "safe_version": "3.18.0"
     },
     {
-      "id": "CVE-2025-32434",
-      "url": "https://osv.dev/vulnerability/CVE-2025-32434",
-      "package": "torch",
-      "theme_ids": [
-        "model_supply_chain"
-      ],
-      "epss": 0.02369,
+      "id": "CVE-2024-1135",
+      "url": "https://osv.dev/vulnerability/CVE-2024-1135",
+      "package": "gunicorn",
+      "theme_ids": [],
+      "epss": 0.02462,
       "in_kev": false,
-      "safe_version": "2.13.0"
+      "safe_version": "22.0.0"
     },
     {
       "id": "CVE-2024-52338",
@@ -2467,6 +2456,17 @@
       "epss": 0.02326,
       "in_kev": false,
       "safe_version": "23.0.1"
+    },
+    {
+      "id": "CVE-2025-32434",
+      "url": "https://osv.dev/vulnerability/CVE-2025-32434",
+      "package": "torch",
+      "theme_ids": [
+        "model_supply_chain"
+      ],
+      "epss": 0.02225,
+      "in_kev": false,
+      "safe_version": "2.13.0"
     },
     {
       "id": "CVE-2026-37004",
@@ -2619,17 +2619,6 @@
       "safe_version": "2.13.0"
     },
     {
-      "id": "CVE-2026-33873",
-      "url": "https://osv.dev/vulnerability/CVE-2026-33873",
-      "package": "langflow",
-      "theme_ids": [
-        "agent_mcp"
-      ],
-      "epss": 0.01588,
-      "in_kev": false,
-      "safe_version": "1.10.3"
-    },
-    {
       "id": "CVE-2023-6974",
       "url": "https://osv.dev/vulnerability/CVE-2023-6974",
       "package": "mlflow",
@@ -2639,28 +2628,6 @@
       "epss": 0.01507,
       "in_kev": false,
       "safe_version": "3.18.0"
-    },
-    {
-      "id": "CVE-2026-105697",
-      "url": "https://osv.dev/vulnerability/CVE-2026-105697",
-      "package": "langflow",
-      "theme_ids": [
-        "agent_mcp"
-      ],
-      "epss": 0.01494,
-      "in_kev": false,
-      "safe_version": "1.10.3"
-    },
-    {
-      "id": "CVE-2026-105697",
-      "url": "https://osv.dev/vulnerability/CVE-2026-105697",
-      "package": "langflow-base",
-      "theme_ids": [
-        "agent_mcp"
-      ],
-      "epss": 0.01494,
-      "in_kev": false,
-      "safe_version": "0.10.3"
     },
     {
       "id": "CVE-2026-34070",
@@ -2683,15 +2650,6 @@
       "epss": 0.01439,
       "in_kev": false,
       "safe_version": "3.18.0"
-    },
-    {
-      "id": "CVE-2026-47101",
-      "url": "https://osv.dev/vulnerability/CVE-2026-47101",
-      "package": "litellm",
-      "theme_ids": [],
-      "epss": 0.01396,
-      "in_kev": false,
-      "safe_version": "1.100.4"
     },
     {
       "id": "CVE-2026-0596",
@@ -2749,15 +2707,6 @@
       "safe_version": "3.18.0"
     },
     {
-      "id": "CVE-2026-47102",
-      "url": "https://osv.dev/vulnerability/CVE-2026-47102",
-      "package": "litellm",
-      "theme_ids": [],
-      "epss": 0.01048,
-      "in_kev": false,
-      "safe_version": "1.100.4"
-    },
-    {
       "id": "CVE-2024-4940",
       "url": "https://osv.dev/vulnerability/CVE-2024-4940",
       "package": "gradio",
@@ -2769,6 +2718,17 @@
       "safe_version": "6.16.0"
     },
     {
+      "id": "CVE-2026-33873",
+      "url": "https://osv.dev/vulnerability/CVE-2026-33873",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.0102,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
       "id": "CVE-2023-6976",
       "url": "https://osv.dev/vulnerability/CVE-2023-6976",
       "package": "mlflow",
@@ -2778,17 +2738,6 @@
       "epss": 0.01008,
       "in_kev": false,
       "safe_version": "3.18.0"
-    },
-    {
-      "id": "CVE-2025-23042",
-      "url": "https://osv.dev/vulnerability/CVE-2025-23042",
-      "package": "gradio",
-      "theme_ids": [
-        "model_supply_chain"
-      ],
-      "epss": 0.00997,
-      "in_kev": false,
-      "safe_version": "6.16.0"
     },
     {
       "id": "CVE-2024-23342",
@@ -2811,6 +2760,28 @@
       "safe_version": "3.18.0"
     },
     {
+      "id": "CVE-2026-105697",
+      "url": "https://osv.dev/vulnerability/CVE-2026-105697",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00949,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2026-105697",
+      "url": "https://osv.dev/vulnerability/CVE-2026-105697",
+      "package": "langflow-base",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00949,
+      "in_kev": false,
+      "safe_version": "0.10.3"
+    },
+    {
       "id": "CVE-2023-6709",
       "url": "https://osv.dev/vulnerability/CVE-2023-6709",
       "package": "mlflow",
@@ -2820,17 +2791,6 @@
       "epss": 0.0093,
       "in_kev": false,
       "safe_version": "3.18.0"
-    },
-    {
-      "id": "CVE-2026-48519",
-      "url": "https://osv.dev/vulnerability/CVE-2026-48519",
-      "package": "langflow",
-      "theme_ids": [
-        "agent_mcp"
-      ],
-      "epss": 0.00927,
-      "in_kev": false,
-      "safe_version": "1.10.3"
     },
     {
       "id": "CVE-2024-37061",
@@ -2844,6 +2804,17 @@
       "safe_version": "3.18.0"
     },
     {
+      "id": "CVE-2025-23042",
+      "url": "https://osv.dev/vulnerability/CVE-2025-23042",
+      "package": "gradio",
+      "theme_ids": [
+        "model_supply_chain"
+      ],
+      "epss": 0.00879,
+      "in_kev": false,
+      "safe_version": "6.16.0"
+    },
+    {
       "id": "CVE-2024-27132",
       "url": "https://osv.dev/vulnerability/CVE-2024-27132",
       "package": "mlflow",
@@ -2853,6 +2824,26 @@
       "epss": 0.00878,
       "in_kev": false,
       "safe_version": "3.18.0"
+    },
+    {
+      "id": "CVE-2026-47101",
+      "url": "https://osv.dev/vulnerability/CVE-2026-47101",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.00872,
+      "in_kev": false,
+      "safe_version": "1.100.4"
+    },
+    {
+      "id": "CVE-2026-48519",
+      "url": "https://osv.dev/vulnerability/CVE-2026-48519",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00869,
+      "in_kev": false,
+      "safe_version": "1.10.3"
     },
     {
       "id": "CVE-2024-39236",
@@ -2932,17 +2923,6 @@
       "safe_version": "6.16.0"
     },
     {
-      "id": "CVE-2026-10561",
-      "url": "https://osv.dev/vulnerability/CVE-2026-10561",
-      "package": "langflow",
-      "theme_ids": [
-        "agent_mcp"
-      ],
-      "epss": 0.0082,
-      "in_kev": false,
-      "safe_version": "1.10.3"
-    },
-    {
       "id": "CVE-2024-6827",
       "url": "https://osv.dev/vulnerability/CVE-2024-6827",
       "package": "gunicorn",
@@ -3018,6 +2998,17 @@
       "safe_version": "6.16.0"
     },
     {
+      "id": "CVE-2026-10561",
+      "url": "https://osv.dev/vulnerability/CVE-2026-10561",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00748,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
       "id": "CVE-2024-12720",
       "url": "https://osv.dev/vulnerability/CVE-2024-12720",
       "package": "transformers",
@@ -3049,15 +3040,6 @@
       "epss": 0.00733,
       "in_kev": false,
       "safe_version": "3.18.0"
-    },
-    {
-      "id": "CVE-2026-59821",
-      "url": "https://osv.dev/vulnerability/CVE-2026-59821",
-      "package": "litellm",
-      "theme_ids": [],
-      "epss": 0.00729,
-      "in_kev": false,
-      "safe_version": "1.100.4"
     },
     {
       "id": "CVE-2024-10648",
@@ -3135,15 +3117,6 @@
       "safe_version": "3.18.0"
     },
     {
-      "id": "CVE-2026-35030",
-      "url": "https://osv.dev/vulnerability/CVE-2026-35030",
-      "package": "litellm",
-      "theme_ids": [],
-      "epss": 0.00696,
-      "in_kev": false,
-      "safe_version": "1.100.4"
-    },
-    {
       "id": "CVE-2026-4372",
       "url": "https://osv.dev/vulnerability/CVE-2026-4372",
       "package": "transformers",
@@ -3210,17 +3183,6 @@
       "safe_version": "0.3.27"
     },
     {
-      "id": "CVE-2024-34510",
-      "url": "https://osv.dev/vulnerability/CVE-2024-34510",
-      "package": "gradio",
-      "theme_ids": [
-        "model_supply_chain"
-      ],
-      "epss": 0.00667,
-      "in_kev": false,
-      "safe_version": "6.16.0"
-    },
-    {
       "id": "CVE-2024-6838",
       "url": "https://osv.dev/vulnerability/CVE-2024-6838",
       "package": "mlflow",
@@ -3252,6 +3214,24 @@
       "epss": 0.00656,
       "in_kev": false,
       "safe_version": "3.18.0"
+    },
+    {
+      "id": "CVE-2026-111182",
+      "url": "https://osv.dev/vulnerability/CVE-2026-111182",
+      "package": "orjson",
+      "theme_ids": [],
+      "epss": 0.00655,
+      "in_kev": false,
+      "safe_version": "none"
+    },
+    {
+      "id": "CVE-2026-47102",
+      "url": "https://osv.dev/vulnerability/CVE-2026-47102",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.00654,
+      "in_kev": false,
+      "safe_version": "1.100.4"
     },
     {
       "id": "CVE-2024-27133",
@@ -3444,6 +3424,26 @@
       "safe_version": "5.10.0"
     },
     {
+      "id": "CVE-2024-34510",
+      "url": "https://osv.dev/vulnerability/CVE-2024-34510",
+      "package": "gradio",
+      "theme_ids": [
+        "model_supply_chain"
+      ],
+      "epss": 0.00567,
+      "in_kev": false,
+      "safe_version": "6.16.0"
+    },
+    {
+      "id": "CVE-2026-35030",
+      "url": "https://osv.dev/vulnerability/CVE-2026-35030",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.00546,
+      "in_kev": false,
+      "safe_version": "1.100.4"
+    },
+    {
       "id": "CVE-2025-55197",
       "url": "https://osv.dev/vulnerability/CVE-2025-55197",
       "package": "pypdf",
@@ -3451,17 +3451,6 @@
       "epss": 0.00544,
       "in_kev": false,
       "safe_version": "6.21.4"
-    },
-    {
-      "id": "CVE-2025-66416",
-      "url": "https://osv.dev/vulnerability/CVE-2025-66416",
-      "package": "mcp",
-      "theme_ids": [
-        "agent_mcp"
-      ],
-      "epss": 0.00544,
-      "in_kev": false,
-      "safe_version": "1.30.0"
     },
     {
       "id": "CVE-2025-3264",
@@ -3484,6 +3473,24 @@
       "epss": 0.00536,
       "in_kev": false,
       "safe_version": "5.10.0"
+    },
+    {
+      "id": "CVE-2026-111186",
+      "url": "https://osv.dev/vulnerability/CVE-2026-111186",
+      "package": "orjson",
+      "theme_ids": [],
+      "epss": 0.00533,
+      "in_kev": false,
+      "safe_version": "none"
+    },
+    {
+      "id": "CVE-2026-59821",
+      "url": "https://osv.dev/vulnerability/CVE-2026-59821",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.00531,
+      "in_kev": false,
+      "safe_version": "1.100.4"
     },
     {
       "id": "CVE-2026-59890",
@@ -3528,28 +3535,6 @@
       "safe_version": "1.3.3"
     },
     {
-      "id": "CVE-2026-34046",
-      "url": "https://osv.dev/vulnerability/CVE-2026-34046",
-      "package": "langflow",
-      "theme_ids": [
-        "agent_mcp"
-      ],
-      "epss": 0.00521,
-      "in_kev": false,
-      "safe_version": "1.10.3"
-    },
-    {
-      "id": "CVE-2026-34046",
-      "url": "https://osv.dev/vulnerability/CVE-2026-34046",
-      "package": "langflow-base",
-      "theme_ids": [
-        "agent_mcp"
-      ],
-      "epss": 0.00521,
-      "in_kev": false,
-      "safe_version": "0.10.3"
-    },
-    {
       "id": "CVE-2026-4035",
       "url": "https://osv.dev/vulnerability/CVE-2026-4035",
       "package": "mlflow",
@@ -3559,15 +3544,6 @@
       "epss": 0.00521,
       "in_kev": false,
       "safe_version": "3.18.0"
-    },
-    {
-      "id": "CVE-2026-84377",
-      "url": "https://osv.dev/vulnerability/CVE-2026-84377",
-      "package": "litellm",
-      "theme_ids": [],
-      "epss": 0.00521,
-      "in_kev": false,
-      "safe_version": "1.100.4"
     },
     {
       "id": "CVE-2024-12911",
@@ -3655,6 +3631,17 @@
       "safe_version": "6.16.0"
     },
     {
+      "id": "CVE-2025-66416",
+      "url": "https://osv.dev/vulnerability/CVE-2025-66416",
+      "package": "mcp",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00474,
+      "in_kev": false,
+      "safe_version": "1.30.0"
+    },
+    {
       "id": "CVE-2025-55558",
       "url": "https://osv.dev/vulnerability/CVE-2025-55558",
       "package": "torch",
@@ -3706,6 +3693,24 @@
       "safe_version": "6.21.4"
     },
     {
+      "id": "CVE-2026-22690",
+      "url": "https://osv.dev/vulnerability/CVE-2026-22690",
+      "package": "pypdf",
+      "theme_ids": [],
+      "epss": 0.00465,
+      "in_kev": false,
+      "safe_version": "6.21.4"
+    },
+    {
+      "id": "CVE-2026-22691",
+      "url": "https://osv.dev/vulnerability/CVE-2026-22691",
+      "package": "pypdf",
+      "theme_ids": [],
+      "epss": 0.00465,
+      "in_kev": false,
+      "safe_version": "6.21.4"
+    },
+    {
       "id": "CVE-2025-53365",
       "url": "https://osv.dev/vulnerability/CVE-2025-53365",
       "package": "mcp",
@@ -3726,6 +3731,28 @@
       "epss": 0.00454,
       "in_kev": false,
       "safe_version": "3.18.0"
+    },
+    {
+      "id": "CVE-2026-34046",
+      "url": "https://osv.dev/vulnerability/CVE-2026-34046",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00452,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
+      "id": "CVE-2026-34046",
+      "url": "https://osv.dev/vulnerability/CVE-2026-34046",
+      "package": "langflow-base",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00452,
+      "in_kev": false,
+      "safe_version": "0.10.3"
     },
     {
       "id": "CVE-2026-40260",
@@ -3846,24 +3873,6 @@
       "safe_version": "none"
     },
     {
-      "id": "CVE-2026-22690",
-      "url": "https://osv.dev/vulnerability/CVE-2026-22690",
-      "package": "pypdf",
-      "theme_ids": [],
-      "epss": 0.00433,
-      "in_kev": false,
-      "safe_version": "6.21.4"
-    },
-    {
-      "id": "CVE-2026-22691",
-      "url": "https://osv.dev/vulnerability/CVE-2026-22691",
-      "package": "pypdf",
-      "theme_ids": [],
-      "epss": 0.00433,
-      "in_kev": false,
-      "safe_version": "6.21.4"
-    },
-    {
       "id": "CVE-2025-3777",
       "url": "https://osv.dev/vulnerability/CVE-2025-3777",
       "package": "transformers",
@@ -3873,17 +3882,6 @@
       "epss": 0.00431,
       "in_kev": false,
       "safe_version": "5.10.0"
-    },
-    {
-      "id": "CVE-2026-55447",
-      "url": "https://osv.dev/vulnerability/CVE-2026-55447",
-      "package": "langflow",
-      "theme_ids": [
-        "agent_mcp"
-      ],
-      "epss": 0.00431,
-      "in_kev": false,
-      "safe_version": "1.10.3"
     },
     {
       "id": "CVE-2025-55553",
@@ -3996,13 +3994,13 @@
       "safe_version": "5.10.0"
     },
     {
-      "id": "CVE-2026-59820",
-      "url": "https://osv.dev/vulnerability/CVE-2026-59820",
-      "package": "litellm",
+      "id": "CVE-2026-120506",
+      "url": "https://osv.dev/vulnerability/CVE-2026-120506",
+      "package": "orjson",
       "theme_ids": [],
-      "epss": 0.0041,
+      "epss": 0.00409,
       "in_kev": false,
-      "safe_version": "1.100.4"
+      "safe_version": "none"
     },
     {
       "id": "CVE-2026-27888",
@@ -4075,6 +4073,15 @@
       "safe_version": "0.13.0"
     },
     {
+      "id": "CVE-2026-111189",
+      "url": "https://osv.dev/vulnerability/CVE-2026-111189",
+      "package": "orjson",
+      "theme_ids": [],
+      "epss": 0.00401,
+      "in_kev": false,
+      "safe_version": "none"
+    },
+    {
       "id": "CVE-2026-31241",
       "url": "https://osv.dev/vulnerability/CVE-2026-31241",
       "package": "mem0ai",
@@ -4082,17 +4089,6 @@
       "epss": 0.00401,
       "in_kev": false,
       "safe_version": "2.0.18"
-    },
-    {
-      "id": "CVE-2025-55552",
-      "url": "https://osv.dev/vulnerability/CVE-2025-55552",
-      "package": "torch",
-      "theme_ids": [
-        "model_supply_chain"
-      ],
-      "epss": 0.004,
-      "in_kev": false,
-      "safe_version": "2.13.0"
     },
     {
       "id": "CVE-2026-33123",
@@ -4124,17 +4120,6 @@
       "epss": 0.00396,
       "in_kev": false,
       "safe_version": "1.3.3"
-    },
-    {
-      "id": "CVE-2026-6597",
-      "url": "https://osv.dev/vulnerability/CVE-2026-6597",
-      "package": "langflow",
-      "theme_ids": [
-        "agent_mcp"
-      ],
-      "epss": 0.00396,
-      "in_kev": false,
-      "safe_version": "1.10.3"
     },
     {
       "id": "CVE-2026-82398",
@@ -4208,13 +4193,13 @@
       "safe_version": "2.13.0"
     },
     {
-      "id": "CVE-2026-48520",
-      "url": "https://osv.dev/vulnerability/CVE-2026-48520",
+      "id": "CVE-2026-55447",
+      "url": "https://osv.dev/vulnerability/CVE-2026-55447",
       "package": "langflow",
       "theme_ids": [
         "agent_mcp"
       ],
-      "epss": 0.00376,
+      "epss": 0.0038,
       "in_kev": false,
       "safe_version": "1.10.3"
     },
@@ -4356,17 +4341,6 @@
       "safe_version": "1.100.4"
     },
     {
-      "id": "CVE-2026-33760",
-      "url": "https://osv.dev/vulnerability/CVE-2026-33760",
-      "package": "langflow",
-      "theme_ids": [
-        "agent_mcp"
-      ],
-      "epss": 0.00357,
-      "in_kev": false,
-      "safe_version": "1.10.3"
-    },
-    {
       "id": "CVE-2025-14924",
       "url": "https://osv.dev/vulnerability/CVE-2025-14924",
       "package": "transformers",
@@ -4436,6 +4410,17 @@
       "safe_version": "6.21.4"
     },
     {
+      "id": "CVE-2026-48520",
+      "url": "https://osv.dev/vulnerability/CVE-2026-48520",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00352,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
       "id": "CVE-2026-48545",
       "url": "https://osv.dev/vulnerability/CVE-2026-48545",
       "package": "gradio",
@@ -4463,17 +4448,6 @@
       "epss": 0.00348,
       "in_kev": false,
       "safe_version": "2.0.18"
-    },
-    {
-      "id": "CVE-2026-42867",
-      "url": "https://osv.dev/vulnerability/CVE-2026-42867",
-      "package": "langflow",
-      "theme_ids": [
-        "agent_mcp"
-      ],
-      "epss": 0.00348,
-      "in_kev": false,
-      "safe_version": "1.10.3"
     },
     {
       "id": "CVE-2026-102993",
@@ -4514,11 +4488,22 @@
       "safe_version": "1.100.4"
     },
     {
-      "id": "CVE-2026-59819",
-      "url": "https://osv.dev/vulnerability/CVE-2026-59819",
+      "id": "CVE-2025-55552",
+      "url": "https://osv.dev/vulnerability/CVE-2025-55552",
+      "package": "torch",
+      "theme_ids": [
+        "model_supply_chain"
+      ],
+      "epss": 0.00343,
+      "in_kev": false,
+      "safe_version": "2.13.0"
+    },
+    {
+      "id": "CVE-2026-84377",
+      "url": "https://osv.dev/vulnerability/CVE-2026-84377",
       "package": "litellm",
       "theme_ids": [],
-      "epss": 0.00342,
+      "epss": 0.00343,
       "in_kev": false,
       "safe_version": "1.100.4"
     },
@@ -4637,6 +4622,17 @@
       "safe_version": "0.13.0"
     },
     {
+      "id": "CVE-2026-6597",
+      "url": "https://osv.dev/vulnerability/CVE-2026-6597",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00333,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
       "id": "CVE-2024-47168",
       "url": "https://osv.dev/vulnerability/CVE-2024-47168",
       "package": "gradio",
@@ -4713,6 +4709,15 @@
       "safe_version": "6.21.4"
     },
     {
+      "id": "CVE-2026-59820",
+      "url": "https://osv.dev/vulnerability/CVE-2026-59820",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.00325,
+      "in_kev": false,
+      "safe_version": "1.100.4"
+    },
+    {
       "id": "CVE-2025-5302",
       "url": "https://osv.dev/vulnerability/CVE-2025-5302",
       "package": "llama-index-core",
@@ -4742,6 +4747,17 @@
       "safe_version": "6.21.4"
     },
     {
+      "id": "CVE-2026-33760",
+      "url": "https://osv.dev/vulnerability/CVE-2026-33760",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00321,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
       "id": "CVE-2026-7597",
       "url": "https://osv.dev/vulnerability/CVE-2026-7597",
       "package": "mem0ai",
@@ -4751,17 +4767,6 @@
       "safe_version": "2.0.18"
     },
     {
-      "id": "CVE-2026-52869",
-      "url": "https://osv.dev/vulnerability/CVE-2026-52869",
-      "package": "mcp",
-      "theme_ids": [
-        "agent_mcp"
-      ],
-      "epss": 0.00319,
-      "in_kev": false,
-      "safe_version": "1.30.0"
-    },
-    {
       "id": "CVE-2026-41168",
       "url": "https://osv.dev/vulnerability/CVE-2026-41168",
       "package": "pypdf",
@@ -4769,6 +4774,17 @@
       "epss": 0.00315,
       "in_kev": false,
       "safe_version": "6.21.4"
+    },
+    {
+      "id": "CVE-2026-42867",
+      "url": "https://osv.dev/vulnerability/CVE-2026-42867",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00315,
+      "in_kev": false,
+      "safe_version": "1.10.3"
     },
     {
       "id": "CVE-2024-33663",
@@ -4915,17 +4931,6 @@
       "safe_version": "1.100.4"
     },
     {
-      "id": "CVE-2026-28415",
-      "url": "https://osv.dev/vulnerability/CVE-2026-28415",
-      "package": "gradio",
-      "theme_ids": [
-        "model_supply_chain"
-      ],
-      "epss": 0.00284,
-      "in_kev": false,
-      "safe_version": "6.16.0"
-    },
-    {
       "id": "CVE-2026-4538",
       "url": "https://osv.dev/vulnerability/CVE-2026-4538",
       "package": "torch",
@@ -4954,7 +4959,7 @@
       "theme_ids": [
         "agent_mcp"
       ],
-      "epss": 0.0027,
+      "epss": 0.00276,
       "in_kev": false,
       "safe_version": "1.1.2"
     },
@@ -4970,6 +4975,15 @@
       "safe_version": "2.13.0"
     },
     {
+      "id": "CVE-2026-59819",
+      "url": "https://osv.dev/vulnerability/CVE-2026-59819",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.00268,
+      "in_kev": false,
+      "safe_version": "1.100.4"
+    },
+    {
       "id": "CVE-2026-88029",
       "url": "https://osv.dev/vulnerability/CVE-2026-88029",
       "package": "pymongo",
@@ -4977,6 +4991,17 @@
       "epss": 0.00265,
       "in_kev": false,
       "safe_version": "4.18.3"
+    },
+    {
+      "id": "CVE-2026-28415",
+      "url": "https://osv.dev/vulnerability/CVE-2026-28415",
+      "package": "gradio",
+      "theme_ids": [
+        "model_supply_chain"
+      ],
+      "epss": 0.00264,
+      "in_kev": false,
+      "safe_version": "6.16.0"
     },
     {
       "id": "CVE-2026-12772",
@@ -5028,6 +5053,17 @@
       "epss": 0.00252,
       "in_kev": false,
       "safe_version": "3.18.0"
+    },
+    {
+      "id": "CVE-2026-52869",
+      "url": "https://osv.dev/vulnerability/CVE-2026-52869",
+      "package": "mcp",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.0025,
+      "in_kev": false,
+      "safe_version": "1.30.0"
     },
     {
       "id": "CVE-2026-3198",
@@ -5148,17 +5184,6 @@
       "epss": 0.00225,
       "in_kev": false,
       "safe_version": "2.13.0"
-    },
-    {
-      "id": "CVE-2026-55423",
-      "url": "https://osv.dev/vulnerability/CVE-2026-55423",
-      "package": "langflow",
-      "theme_ids": [
-        "agent_mcp"
-      ],
-      "epss": 0.0022,
-      "in_kev": false,
-      "safe_version": "1.10.3"
     },
     {
       "id": "CVE-2025-14279",
@@ -5308,6 +5333,17 @@
       "safe_version": "4.18.3"
     },
     {
+      "id": "CVE-2026-55423",
+      "url": "https://osv.dev/vulnerability/CVE-2026-55423",
+      "package": "langflow",
+      "theme_ids": [
+        "agent_mcp"
+      ],
+      "epss": 0.00189,
+      "in_kev": false,
+      "safe_version": "1.10.3"
+    },
+    {
       "id": "CVE-2026-27024",
       "url": "https://osv.dev/vulnerability/CVE-2026-27024",
       "package": "pypdf",
@@ -5370,7 +5406,7 @@
       "theme_ids": [
         "agent_mcp"
       ],
-      "epss": 0.00164,
+      "epss": 0.00161,
       "in_kev": false,
       "safe_version": "1.1.14"
     },
