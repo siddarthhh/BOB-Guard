@@ -37,3 +37,6 @@ data/cache/
 # Written while a refresh runs
 data/next.json
 data/refresh.lock
+
+# Office lock files
+~$*

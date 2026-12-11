@@ -25,11 +25,11 @@ jobs:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       GITHUB_REPO: ${{ github.repository }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0 # scorecard.py reads past snapshots from git history
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
           cache: pip
@@ -37,7 +37,7 @@ jobs:
       - run: pip install -r requirements-dev.txt
 
       # Yesterday's items, so a source that fails today falls back to its last good data.
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         with:
           path: |
             data/items.jsonl
@@ -62,7 +62,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add public/data.json data/blast_radius.json
           git diff --cached --quiet || git commit -m "Daily data update"
-          git pull --rebase
+          git pull --rebase --autostash # collect.py also changes tracked files that are not committed here
           git push
 
       # Dry run unless started by hand with dry_run off, or the repository variable

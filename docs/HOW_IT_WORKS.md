@@ -73,7 +73,7 @@ Our demo list, `requirements-demo.txt`, describes an example AI assistant with e
 
 The versions are old on purpose, so there is something real to find. Those eight lines lead to:
 
-- **381 packages**, 31 of them with known vulnerabilities
+- **380 packages**, 31 of them with known vulnerabilities
 - **351 different vulnerabilities**, shown as 364 findings because some affect more than one package
 - **7 vulnerabilities that are already being exploited**: five in langflow itself, one in mlflow, and one in litellm,
   a package we never chose that came along with langflow
@@ -118,9 +118,9 @@ Dividing by the square root stops small numbers from looking dramatic: going fro
 | Storm map | "Further right is closer to real attacks. A bigger circle has more items this week. The colour shows how far attack is ahead of defence." |
 | Hype vs harm | "Top left is the dangerous corner: high harm, little attention." |
 | Attack vs defence | "Where the orange line is above the blue one, attackers are moving faster than defenders." |
-| Blast radius | "Eight lines in our package list lead to 381 packages." |
+| Blast radius | "Eight lines in our package list lead to 380 packages." |
 | Evidence | "Every item links to its source, and every item is marked untrusted." |
-| Scorecard | "We check our own forecasts, and we say so when we don't have enough history." |
+| Scorecard | "We check our own forecasts." It stays hidden until there is a forecast old enough to check. |
 
 Clicking a storm filters the other views. The slider and PLAY button show the last 12 weeks.
 

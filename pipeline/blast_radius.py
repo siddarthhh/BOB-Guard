@@ -45,6 +45,10 @@ AI_PREFIXES = ("langflow", "langchain", "llama", "openai", "anthropic", "transfo
                "vllm", "ollama", "mlflow", "gradio", "mcp", "litellm", "chromadb")
 
 
+class NotFound(SourceError):
+    """The service answered: it does not know this package. Any other failure is temporary."""
+
+
 def call(url: str, *, params: dict | None = None, body: dict | None = None, retries: int = 3) -> dict:
     problem = ""
     for attempt in range(retries + 1):
@@ -55,6 +59,8 @@ def call(url: str, *, params: dict | None = None, body: dict | None = None, retr
             if resp.ok:
                 return resp.json()
             problem = f"HTTP {resp.status_code}"
+            if resp.status_code == 404:
+                raise NotFound(f"{problem} from {url}")
             if resp.status_code != 429 and resp.status_code < 500:
                 break
         except (requests.RequestException, ValueError) as exc:
@@ -110,8 +116,8 @@ def resolved_graph(name: str, version: str) -> list[tuple[str, str, str]] | None
     """(name, version, parent) for all transitive dependencies, nearest first.
     None when deps.dev has no resolution for this package."""
     try:
-        data = call(f"{DEPS_DEV}/{name}/versions/{version}:dependencies", retries=1)
-    except SourceError:
+        data = call(f"{DEPS_DEV}/{name}/versions/{version}:dependencies")
+    except NotFound:
         return None
     if data.get("error"):
         return None
@@ -147,7 +153,7 @@ def declared_dependencies(name: str, version: str) -> list[tuple[str, str]]:
     for dep, spec in wanted.items():
         try:
             matching = [v for v in stable_versions(dep) if spec.contains(v)]
-        except SourceError as exc:
+        except NotFound as exc:  # a temporary failure ends the scan: skipping would hide vulnerabilities
             print(f"  [WARN] {dep}: no version list ({exc}); skipped", file=sys.stderr)
             continue
         if matching:

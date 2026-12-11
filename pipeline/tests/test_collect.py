@@ -97,6 +97,22 @@ def test_unresolvable_package_falls_back_to_declared_requirements(monkeypatch):
         "name": "langflow-base", "version": "0.2.0", "parent": "langflow"}
 
 
+@pytest.mark.parametrize("error, expected", [(blast_radius.NotFound, []), (blast_radius.SourceError, None)])
+def test_only_an_unknown_package_may_be_skipped(monkeypatch, error, expected):
+    def call(url, **kw):
+        if url.endswith(":requirements"):
+            return {"pypi": {"dependencies": [{"projectName": "kubernetes", "versionSpecifier": ""}]}}
+        raise error("no version list")
+
+    monkeypatch.setattr(blast_radius, "call", call)
+    blast_radius._versions.clear()
+    if expected is None:  # network trouble: keep the last scan instead of publishing a smaller one
+        with pytest.raises(blast_radius.SourceError):
+            blast_radius.declared_dependencies("langflow", "1.2.0")
+    else:
+        assert blast_radius.declared_dependencies("langflow", "1.2.0") == expected
+
+
 def test_safe_version_is_never_a_downgrade(monkeypatch):
     monkeypatch.setattr(blast_radius, "stable_versions", lambda n: ["0.1", "1.0", "1.1", "1.2"])
     monkeypatch.setattr(blast_radius, "osv_ids", lambda pairs: [["V"] if v in ("1.0", "1.1") else [] for _, v in pairs])
