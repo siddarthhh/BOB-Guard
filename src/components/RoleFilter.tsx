@@ -4,7 +4,7 @@ import { Theme } from '../types/data';
 export type Role = 'developer' | 'vehicle' | 'security' | 'rnd';
 
 const ROLES: { id: Role; label: string; description: string }[] = [
-  { id: 'developer',  label: '💻 AI Developer',    description: 'Shows your project\'s direct vuln themes first' },
+  { id: 'developer',  label: '💻 AI Developer',    description: 'Puts themes found in the demo project\'s packages first' },
   { id: 'vehicle',    label: '🚗 Vehicle Engineer', description: 'Highlights supply-chain and data risks' },
   { id: 'security',   label: '🛡 Security Lead',    description: 'Sorts by real CVE impact — KEV then EPSS' },
   { id: 'rnd',        label: '🔬 R&D Lead',         description: 'Sorts by research gap — where defence lags most' },
@@ -56,11 +56,14 @@ export function roleAdvice(themes: Theme[], role: Role, projectThemes: Set<strin
   switch (role) {
     case 'developer':
       return projectThemes.has(top.id)
-        ? `Your project's dependencies have known vulnerabilities in "${top.label}" — harm score ${top.harm_score}.`
-        : `No theme matches your project's vulnerabilities. Highest harm: "${top.label}" (${top.harm_score}).`;
+        ? `The demo project's packages have known vulnerabilities in "${top.label}" — harm score ${top.harm_score}.`
+        : `No theme matches the demo project's vulnerabilities. Highest harm: "${top.label}" (${top.harm_score}).`;
     case 'vehicle': {
       const sc = themes.find(t => t.id === 'model_supply_chain');
       const dp = themes.find(t => t.id === 'data_poisoning');
+      if (sc && sc.kev_count === 0 && sc.max_epss === null) {
+        return `No scored vulnerabilities in "${sc.label}" in the last 28 days. Attack activity is ${sc.gap > 0 ? 'growing faster than' : 'not growing faster than'} defence (gap ${sc.gap.toFixed(2)}).`;
+      }
       if (sc) return `Model Supply Chain has harm ${sc.harm_score} and ${sc.kev_count} KEV entries in the last 28 days — check embedded model packages first.`;
       if (dp) return `Data Poisoning attack momentum is ${dp.attack_momentum.toFixed(2)} — validate training data inputs.`;
       return `Top embedded-system risk is "${top.label}" — harm score ${top.harm_score}.`;
@@ -132,7 +135,7 @@ export default function RoleFilter({ themes, role, projectThemes, onRoleChange, 
                 ...themeRow,
                 outline: selectedId === t.id ? '1px solid #3b82d4' : undefined,
                 borderLeft: isTop ? '3px solid #3b82d4' : '3px solid transparent',
-                opacity: dimmed.has(t.id) && selectedId !== t.id ? 0.3 : 1,
+                opacity: dimmed.has(t.id) && selectedId !== t.id ? 0.5 : 1,
               }}
             >
               <span style={{ ...rank, color: isTop ? '#3b82d4' : '#3a6a9a' }}>#{i + 1}</span>
@@ -157,7 +160,7 @@ const themeList: React.CSSProperties = { display: 'flex', flexDirection: 'column
 const themeRow: React.CSSProperties  = { border: 'none', font: 'inherit', textAlign: 'left', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: 8, padding: '5px 10px', background: '#080f1a', borderRadius: 4, flexWrap: 'wrap' };
 const rank: React.CSSProperties      = { fontSize: '12px', fontWeight: 700, minWidth: 24 };
 const themeName: React.CSSProperties = { fontSize: '15px', fontWeight: 600, flex: '1 1 120px' };
-const metaText: React.CSSProperties  = { fontSize: '12px', color: '#4a7a9a' };
+const metaText: React.CSSProperties  = { fontSize: '12px', color: '#8ab8d8' };
 const silentPill: React.CSSProperties   = { fontSize: '10px', fontWeight: 700, background: '#3d1f00', color: '#ff9944', padding: '1px 6px', borderRadius: 3, border: '1px solid #ff8800' };
 const breakoutPill: React.CSSProperties = { fontSize: '10px', fontWeight: 700, background: '#3d0000', color: '#ff4444', padding: '1px 6px', borderRadius: 3, border: '1px solid #ff2200' };
 const kevPill: React.CSSProperties      = { fontSize: '10px', fontWeight: 700, background: '#1a0d0d', color: '#ff4444', padding: '1px 6px', borderRadius: 3, border: '1px solid #ff2200' };

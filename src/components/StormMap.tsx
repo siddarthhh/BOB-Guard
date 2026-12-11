@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react';
 import * as d3 from 'd3';
 import { Theme, WeekEntry } from '../types/data';
+import { useWidth } from '../useWidth';
 
 interface StormDatum {
   id: string;
@@ -20,10 +21,13 @@ interface Props {
 }
 
 const ZONES = ['Papers', 'Developer buzz', 'Vulnerabilities', 'Attacked for real'];
-const W = 900;
-const H = 420;
-const MARGIN = { top: 30, right: 40, bottom: 70, left: 50 };
-const PLOT_W = W - MARGIN.left - MARGIN.right;
+const ZONES_SHORT = ['Papers', 'Buzz', 'CVEs', 'Attacked'];
+const NARROW = 640; // below this, the long zone names do not fit
+const H = 440;
+const MARGIN = { top: 34, right: 18, bottom: 34, left: 18 };
+const LEGEND: [string, number][] = [
+  ['Attack far ahead (gap ≥ 2)', 2], ['1 to 2', 1.5], ['0.5 to 1', 0.75], ['Near equal', 0], ['Defence ahead', -0.5],
+];
 const PLOT_H = H - MARGIN.top - MARGIN.bottom;
 
 function gapColour(gap: number): string {
@@ -57,14 +61,15 @@ function getThemeDatum(theme: Theme, weekIndex: number): StormDatum | null {
 
 export default function StormMap({ themes, weekIndex, selectedId, onSelect, dimmedOverride }: Props) {
   const svgRef = useRef<SVGSVGElement>(null);
+  const [boxRef, W] = useWidth<HTMLDivElement>(900);
 
   useEffect(() => {
+    const PLOT_W = W - MARGIN.left - MARGIN.right;
     const svg = d3.select(svgRef.current);
     svg.selectAll('*').remove();
 
     const g = svg
-      .attr('viewBox', `0 0 ${W} ${H}`)
-      .attr('width', '100%')
+      .attr('width', W)
       .attr('height', H)
       .append('g')
       .attr('transform', `translate(${MARGIN.left},${MARGIN.top})`);
@@ -88,7 +93,7 @@ export default function StormMap({ themes, weekIndex, selectedId, onSelect, dimm
         .attr('stroke-dasharray', '4 3');
     }
 
-    ZONES.forEach((name, i) => {
+    (W < NARROW ? ZONES_SHORT : ZONES).forEach((name, i) => {
       const cx = xScale(i + 1);
       g.append('text')
         .attr('x', cx).attr('y', -10)
@@ -110,10 +115,10 @@ export default function StormMap({ themes, weekIndex, selectedId, onSelect, dimm
     }
 
     const maxItems = d3.max(data, d => d.items) ?? 1;
-    const rScale = d3.scaleSqrt().domain([0, maxItems]).range([10, 34]);
+    const rScale = d3.scaleSqrt().domain([0, maxItems]).range([9, 27]);
 
     // One row per theme, in an order that does not change with role or week.
-    const yScale = d3.scalePoint<string>().domain(themes.map(t => t.id).sort()).range([44, PLOT_H - 24]);
+    const yScale = d3.scalePoint<string>().domain(themes.map(t => t.id).sort()).range([36, PLOT_H - 36]);
 
     data.forEach(d => {
       const cx = xScale(d.x);
@@ -122,7 +127,6 @@ export default function StormMap({ themes, weekIndex, selectedId, onSelect, dimm
       const fill = gapColour(d.gap);
       const dimmed = dimmedOverride ? dimmedOverride(d.id) : (selectedId !== null && selectedId !== d.id);
       const highlighted = selectedId === d.id;
-      
 
       if (d.breakout && !dimmed) {
         g.append('circle')
@@ -141,7 +145,7 @@ export default function StormMap({ themes, weekIndex, selectedId, onSelect, dimm
       // Clickable group
       const grp = g.append('g')
         .style('cursor', 'pointer')
-        .attr('opacity', dimmed ? 0.3 : 1)
+        .attr('opacity', dimmed ? 0.5 : 1)
         .on('click', () => onSelect(selectedId === d.id ? null : d.id));
 
       grp.append('circle')
@@ -155,7 +159,7 @@ export default function StormMap({ themes, weekIndex, selectedId, onSelect, dimm
         .attr('fill', 'none').attr('stroke', '#ffffff55').attr('stroke-width', 1);
 
       {
-        const right = cx < PLOT_W * 0.7;
+        const right = cx + r + 14 + Math.max(d.label.length * 8, 130) < PLOT_W; // else there is no room for the label
         const tx = right ? cx + r + 14 : cx - r - 14;
         const anchor = right ? 'start' : 'end';
         grp.append('text')
@@ -183,33 +187,21 @@ export default function StormMap({ themes, weekIndex, selectedId, onSelect, dimm
         .attr('text-anchor', 'middle').attr('fill', '#5588aa').attr('font-size', '12px')
         .text(`Zone ${z}`);
     }
-
-    const legendX = PLOT_W - 360;
-    const legendY = PLOT_H + 36;
-    const steps = [
-      { label: 'Attack ≥ 2',   gap: 2.0  },
-      { label: 'Attack 1–2',   gap: 1.5  },
-      { label: 'Attack 0.5–1', gap: 0.75 },
-      { label: 'Near equal',   gap: 0.0  },
-      { label: 'Defence ahead', gap: -0.5 },
-    ];
-    steps.forEach((s, i) => {
-      g.append('circle').attr('cx', legendX + i * 84).attr('cy', legendY)
-        .attr('r', 8).attr('fill', gapColour(s.gap));
-      g.append('text').attr('x', legendX + i * 84).attr('y', legendY + 18)
-        .attr('text-anchor', 'middle').attr('fill', '#8aaccf').attr('font-size', '10px')
-        .text(s.label);
-    });
-    g.append('text').attr('x', 0).attr('y', legendY + 4)
-      .attr('fill', '#8aaccf').attr('font-size', '11px')
-      .text('Colour = attack–defence gap · size = items this week · dashed ring = breakout');
-
-  }, [themes, weekIndex, selectedId, onSelect, dimmedOverride]);
+  }, [themes, weekIndex, selectedId, onSelect, dimmedOverride, W]);
 
   const absent = themes.filter(t => getThemeDatum(t, weekIndex) === null).map(t => t.label);
   return (
     <>
-      <svg ref={svgRef} style={{ display: 'block', width: '100%', background: 'transparent' }} />
+      <div ref={boxRef} style={{ overflow: 'hidden' }}><svg ref={svgRef} style={{ display: 'block' }} /></div>
+      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px 16px', padding: '4px 18px 12px', fontSize: 13, color: '#8aaccf' }}>
+        {LEGEND.map(([label, gap]) => (
+          <span key={label} style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+            <span style={{ width: 12, height: 12, borderRadius: '50%', background: gapColour(gap) }} />
+            {label}
+          </span>
+        ))}
+        <span>Bigger circle = more items this week · dashed ring = breakout</span>
+      </div>
       {absent.length > 0 && (
         <div style={{ padding: '0 18px 10px', fontSize: 13, color: '#7ab8e0' }}>
           Not on the map (no activity in 28 days): {absent.join(', ')}

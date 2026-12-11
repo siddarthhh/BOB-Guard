@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react';
 import * as d3 from 'd3';
 import { Theme } from '../types/data';
+import { useWidth } from '../useWidth';
 
 interface Props {
   themes: Theme[];
@@ -10,10 +11,8 @@ interface Props {
   dimmedOverride?: (id: string) => boolean;
 }
 
-const W = 480;
-const H = 380;
+const H = 390;
 const M = { top: 30, right: 30, bottom: 74, left: 56 };
-const PW = W - M.left - M.right;
 const PH = H - M.top - M.bottom;
 
 // Quadrant labels: x=hype, y=harm
@@ -30,14 +29,15 @@ const QUADRANTS = [
 
 export default function HypeHarmScatter({ themes, weekIndex, selectedId, onSelect, dimmedOverride }: Props) {
   const svgRef = useRef<SVGSVGElement>(null);
+  const [boxRef, W] = useWidth<HTMLDivElement>(480);
 
   useEffect(() => {
+    const PW = W - M.left - M.right;
     const svg = d3.select(svgRef.current);
     svg.selectAll('*').remove();
 
     const g = svg
-      .attr('viewBox', `0 0 ${W} ${H}`)
-      .attr('width', '100%')
+      .attr('width', W)
       .attr('height', H)
       .append('g')
       .attr('transform', `translate(${M.left},${M.top})`);
@@ -112,13 +112,13 @@ export default function HypeHarmScatter({ themes, weekIndex, selectedId, onSelec
       // Rank scores put many themes on one line: move a label up until it is free.
       const textW = t.label.length * 7;
       const x0 = right ? cx + 12 : cx - 12 - textW;
-      let labelY = cy + 5;
+      let labelY = cy > PH - 12 ? cy - 12 : cy + 5; // keep clear of the axis numbers
       while (placed.some(p => Math.abs(p.y - labelY) < 14 && p.x0 < x0 + textW && x0 < p.x1)) labelY -= 14;
       placed.push({ x0, x1: x0 + textW, y: labelY });
 
       const grp = g.append('g')
         .style('cursor', 'pointer')
-        .attr('opacity', dimmed ? 0.3 : 1)
+        .attr('opacity', dimmed ? 0.5 : 1)
         .on('click', () => onSelect(selectedId === t.id ? null : t.id));
 
       if (highlighted) {
@@ -157,16 +157,16 @@ export default function HypeHarmScatter({ themes, weekIndex, selectedId, onSelec
       { color: '#ff8800', label: 'Silent threat' },
       { color: '#3b82d4', label: 'Normal' },
     ].forEach((item, i) => {
-      g.append('circle').attr('cx', i * 110 + 10).attr('cy', ly).attr('r', 6).attr('fill', item.color);
-      g.append('text').attr('x', i * 110 + 22).attr('y', ly + 5)
+      g.append('circle').attr('cx', i * 100 - 30).attr('cy', ly).attr('r', 6).attr('fill', item.color);
+      g.append('text').attr('x', i * 100 - 18).attr('y', ly + 5)
         .attr('fill', '#7ab8e0').attr('font-size', '12px').text(item.label);
     });
 
-  }, [themes, weekIndex, selectedId, onSelect, dimmedOverride]);
+  }, [themes, weekIndex, selectedId, onSelect, dimmedOverride, W]);
 
   return (
-    <div>
-      <svg ref={svgRef} style={{ display: 'block', width: '100%', background: 'transparent' }} />
+    <div ref={boxRef} style={{ overflow: 'hidden' }}>
+      <svg ref={svgRef} style={{ display: 'block' }} />
     </div>
   );
 }

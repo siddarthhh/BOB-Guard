@@ -1,9 +1,18 @@
 # BOB-Guard — AI Storm Watch
 
 A daily AI-threat forecast: which attack trends are heading for your project, and what to fix first.
-The full brief is in [PROJECT.md](PROJECT.md).
 
-## See the dashboard
+**[Open the live dashboard](https://siddarthhh.github.io/BOB-Guard/)** ·
+[How it works](docs/HOW_IT_WORKS.md) · [Project brief](PROJECT.md)
+
+![The AI Storm Watch dashboard](docs/screenshot.png)
+
+New attacks on AI systems often show up in research papers first, then in developer discussions, then as known
+vulnerabilities, and finally in real attacks. AI Storm Watch tracks six kinds of attack along that path with public
+data from arXiv, Hacker News, GitHub Advisories and CISA KEV. It also scans a project's packages for known
+vulnerabilities, and a read-only MCP server lets an AI assistant answer "Is my project exposed today?".
+
+## Run the dashboard yourself
 
     npm install
     npm run dev
@@ -45,6 +54,12 @@ Linux change `command` to `.venv/bin/python`. If Bob cannot start it, use full p
 
 `.github/workflows/daily.yml` runs everything at 02:00 UTC and commits `public/data.json`. It files issues only
 if you start it by hand with `dry_run` off, or set the repository variable `ISSUES_LIVE` to `true`.
+
+## Website
+
+`.github/workflows/deploy.yml` tests, builds and publishes the dashboard to GitHub Pages after every push to the
+default branch and after every daily update. Turn it on once under **Settings > Pages > Source: GitHub Actions**.
+If the site moves to another address, change the links in `index.html` and `src/components/Intro.tsx`.
 
 ## Add a topic
 

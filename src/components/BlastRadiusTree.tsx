@@ -67,7 +67,9 @@ function nodeLabel(n: TreeNode, open: boolean, emptyNote: string): string {
 export default function BlastRadiusTree({ blastRadius, selectedId }: Props) {
   const svgRef = useRef<SVGSVGElement>(null);
   const [upgraded, setUpgraded] = useState(false);
-  const [open, setOpen] = useState<Set<string>>(() => new Set(['']));
+  const [open, setOpen] = useState<Set<string>>(
+    () => new Set(['', blastRadius.vulnerabilities.find(v => v.in_kev)?.package ?? '']), // start with a package under attack
+  );
 
   const inTheme = useMemo(
     () => blastRadius.vulnerabilities.filter(v => selectedId === null || v.theme_ids.includes(selectedId)),

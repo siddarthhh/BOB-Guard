@@ -10,13 +10,17 @@ import Scorecard from './components/Scorecard';
 import RoleFilter, { Role, sortedThemes, dimmedIds } from './components/RoleFilter';
 import SourcesPanel from './components/SourcesPanel';
 import RefreshControl from './components/RefreshControl';
+import Intro, { DOCS_URL, REPO_URL } from './components/Intro';
 
 const WEEK_COUNT = 12;
 
-function SectionCard({ title, children }: { title: string; children: React.ReactNode }) {
+function SectionCard({ title, hint, children }: { title: string; hint?: string; children: React.ReactNode }) {
   return (
     <div style={S.card}>
-      <div style={S.cardTitle}>{title}</div>
+      <div style={S.cardHead}>
+        <h3 style={S.cardTitle}>{title}</h3>
+        {hint && <p style={S.cardHint}>{hint}</p>}
+      </div>
       <div style={S.cardBody}>{children}</div>
     </div>
   );
@@ -120,9 +124,14 @@ export default function App() {
           </div>
         </header>
 
+        {/* ── What this is ── */}
+        <section style={S.section}>
+          <Intro data={data} />
+        </section>
+
         {/* ── Role filter ── */}
         <section style={S.section}>
-          <SectionCard title="⬡ ROLE VIEW">
+          <SectionCard title="⬡ ROLE VIEW" hint="Pick a role to put the threats that matter most to it first.">
             <RoleFilter
               themes={data.themes}
               role={role}
@@ -136,7 +145,7 @@ export default function App() {
 
         {/* ── Storm Map ── */}
         <section style={S.section}>
-          <SectionCard title="⬡ STORM MAP — click a storm to filter all views">
+          <SectionCard title="⬡ STORM MAP" hint="Further right is closer to real attacks. Press play to watch the last 12 weeks, or select a storm to filter every view.">
             <div style={S.weekBadgeRow}>
               <span style={S.weekBadge}>Week {weekIndex + 1} of {WEEK_COUNT} · {currentWeekLabel}</span>
             </div>
@@ -181,7 +190,7 @@ export default function App() {
 
         {/* ── Second row: Hype/Harm scatter + Momentum chart ── */}
         <section style={{ ...S.section, display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 440px), 1fr))', gap: 16 }}>
-          <SectionCard title="⬡ HYPE vs HARM">
+          <SectionCard title="⬡ HYPE vs HARM" hint="Top left is the dangerous corner: high harm, little attention. Scores rank the themes against each other.">
             <HypeHarmScatter
               themes={data.themes}
               weekIndex={weekIndex}
@@ -191,7 +200,10 @@ export default function App() {
             />
           </SectionCard>
 
-          <SectionCard title={selectedTheme ? `⬡ ATTACK vs DEFENCE — ${selectedTheme.label}` : '⬡ ATTACK vs DEFENCE — all themes'}>
+          <SectionCard
+            title={selectedTheme ? `⬡ ATTACK vs DEFENCE — ${selectedTheme.label}` : '⬡ ATTACK vs DEFENCE — all themes'}
+            hint="Where the orange line is above the blue one, attack activity is growing faster than defence."
+          >
             <MomentumChart
               themes={data.themes}
               selectedId={selectedId}
@@ -201,11 +213,14 @@ export default function App() {
 
         {/* ── Third row: Blast radius + Evidence ── */}
         <section style={{ ...S.section, display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 440px), 1fr))', gap: 16 }}>
-          <SectionCard title="⬡ BLAST RADIUS — Your project">
+          <SectionCard title="⬡ BLAST RADIUS — demo project" hint="An example AI assistant with old versions on purpose. Open a package to see what it brings along.">
             <BlastRadiusTree blastRadius={data.blast_radius} selectedId={selectedId} />
           </SectionCard>
 
-          <SectionCard title={selectedTheme ? `⬡ EVIDENCE — ${selectedTheme.label}` : '⬡ EVIDENCE — all themes (click storm to filter)'}>
+          <SectionCard
+            title={selectedTheme ? `⬡ EVIDENCE — ${selectedTheme.label}` : '⬡ EVIDENCE — all themes'}
+            hint="Text from the internet is never trusted. The red item is a prompt injection we planted to test the filter."
+          >
             <div style={S.evidenceScroll}>
               <EvidenceTimeline themes={data.themes} selectedId={selectedId} />
             </div>
@@ -236,7 +251,7 @@ export default function App() {
                   style={{
                     ...S.themeCard,
                     border: silent ? '1.5px solid #ff8800' : selectedId === t.id ? '1.5px solid #3b82d4' : isTop2 ? '1.5px solid #2a4a7a' : '1px solid #1e3a5a',
-                    opacity: dimmed ? 0.3 : 1,
+                    opacity: dimmed ? 0.5 : 1,
                     cursor: 'pointer',
                   }}
                 >
@@ -250,9 +265,9 @@ export default function App() {
                     {[
                       ['Gap', `${gapSign}${w.gap.toFixed(2)}`, gapColor],
                       ['Items', String(w.items), '#a8d8f8'],
-                      ['Atk', w.attack_momentum.toFixed(2), '#ff8855'],
-                      ['Def', w.defence_momentum.toFixed(2), '#44aacc'],
-                      ['Pos', w.storm_position?.toFixed(2) ?? '—', '#a8d8f8'],
+                      ['Attack', w.attack_momentum.toFixed(2), '#ff8855'],
+                      ['Defence', w.defence_momentum.toFixed(2), '#44aacc'],
+                      ['Position', w.storm_position?.toFixed(2) ?? '—', '#a8d8f8'],
                       ['Hype', String(w.hype_score), '#a8d8f8'],
                       ['Harm', String(w.harm_score), '#a8d8f8'],
                       ...(t.kev_count > 0 && weekIndex === t.weeks.length - 1 ? [['KEV', String(t.kev_count), '#ff4444']] : []),
@@ -269,12 +284,14 @@ export default function App() {
           </div>
         </section>
 
-        {/* ── Scorecard ── */}
-        <section style={S.section}>
-          <SectionCard title="⬡ FORECAST SCORECARD">
-            <Scorecard scorecard={data.scorecard} />
-          </SectionCard>
-        </section>
+        {/* ── Scorecard: hidden until there is enough history to score a forecast ── */}
+        {data.scorecard.precision !== null && (
+          <section style={S.section}>
+            <SectionCard title="⬡ FORECAST SCORECARD">
+              <Scorecard scorecard={data.scorecard} />
+            </SectionCard>
+          </section>
+        )}
 
         {/* ── Data sources ── */}
         <section style={S.section}>
@@ -284,7 +301,11 @@ export default function App() {
         </section>
 
         <footer style={S.footer}>
-          AI Storm Watch · BOB-Guard · {data.generated_at} · {data.sources.length} feeds
+          AI Storm Watch by BOB-Guard ·{' '}
+          <a href={REPO_URL} target="_blank" rel="noopener noreferrer" style={S.footerLink}>GitHub</a> ·{' '}
+          <a href={DOCS_URL} target="_blank" rel="noopener noreferrer" style={S.footerLink}>How it works</a>
+          <br />
+          Early-warning signals from public data, not a guarantee of safety.
         </footer>
       </div>
     </div>
@@ -301,7 +322,7 @@ const S: Record<string, React.CSSProperties> = {
     lineHeight: 1.5,
   },
   loading: { display: 'flex', alignItems: 'center', justifyContent: 'center', height: '100vh', background: '#060e18', color: '#7ab8e0', fontSize: '20px' },
-  header: { display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', flexWrap: 'wrap', gap: 12, padding: '20px 32px 16px', borderBottom: '1px solid #1e3a5a', background: '#060e18' },
+  header: { display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', flexWrap: 'wrap', gap: 12, padding: '20px clamp(12px, 2.5vw, 32px) 16px', borderBottom: '1px solid #1e3a5a', background: '#060e18' },
   headerLeft: { display: 'flex', alignItems: 'center', gap: 14 },
   headerRight: { display: 'flex', flexDirection: 'column', alignItems: 'flex-end', gap: 8 },
   radarIcon: { fontSize: 44, color: '#3b82d4', lineHeight: 1 },
@@ -312,9 +333,11 @@ const S: Record<string, React.CSSProperties> = {
   clearBtn: { padding: '5px 14px', border: '1px solid #3b82d4', borderRadius: 4, background: '#0d1e34', color: '#7ab8e0', fontSize: '14px', fontWeight: 700, cursor: 'pointer', letterSpacing: '0.02em' },
   sourceStatus: { display: 'flex', flexWrap: 'wrap', gap: 6 },
   sourcePill: { padding: '4px 10px', borderRadius: 4, border: '1px solid', fontSize: '13px', color: '#a0c0d8' },
-  section: { padding: '20px 32px 0' },
+  section: { padding: '20px clamp(12px, 2.5vw, 32px) 0' },
   card: { background: '#0a1a2e', border: '1px solid #1e3a5a', borderRadius: 8, overflow: 'hidden' },
-  cardTitle: { padding: '10px 18px', fontSize: '15px', fontWeight: 700, color: '#7ab8e0', letterSpacing: '0.07em', borderBottom: '1px solid #1e3a5a', background: '#080f1a' },
+  cardHead: { padding: '10px 18px', borderBottom: '1px solid #1e3a5a', background: '#080f1a' },
+  cardTitle: { margin: 0, fontSize: '15px', fontWeight: 700, color: '#7ab8e0', letterSpacing: '0.07em' },
+  cardHint: { margin: '2px 0 0', fontSize: '14px', color: '#8aaccf' },
   cardBody: { padding: '0' },
   weekBadgeRow: { padding: '8px 18px 0', display: 'flex' },
   weekBadge: { fontSize: '14px', fontWeight: 500, color: '#3b82d4', background: '#0d1e34', padding: '2px 10px', borderRadius: 4, border: '1px solid #1e3a5a' },
@@ -326,17 +349,18 @@ const S: Record<string, React.CSSProperties> = {
   weekMarks: { display: 'flex', gap: 4, flexWrap: 'wrap' },
   weekMark: { width: 28, height: 28, border: '1px solid #1e3a5a', borderRadius: 4, cursor: 'pointer', fontSize: '13px', fontWeight: 600 },
   sectionHead: { display: 'flex', alignItems: 'center', gap: 16, margin: '0 0 14px', fontSize: '18px', fontWeight: 700, color: '#7ab8e0', letterSpacing: '0.04em' },
-  themeGrid: { display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: 12 },
+  themeGrid: { display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(min(100%, 340px), 1fr))', gap: 12 },
   themeCard: { background: '#0a1a2e', borderRadius: 7, padding: '12px 14px', transition: 'opacity 0.2s' },
   themeCardHead: { display: 'flex', alignItems: 'center', gap: 8, marginBottom: 8, flexWrap: 'wrap' },
   topBadge: { fontSize: '11px', fontWeight: 700, background: '#0d2240', color: '#3b82d4', padding: '2px 7px', borderRadius: 3, border: '1px solid #3b82d4' },
   themeLabel: { fontSize: '17px', fontWeight: 700, color: '#d8eeff' },
   silentBadge: { fontSize: '11px', fontWeight: 700, background: '#3d1f00', color: '#ff9944', padding: '2px 7px', borderRadius: 3, border: '1px solid #ff8800' },
   breakoutBadge: { fontSize: '11px', fontWeight: 700, background: '#3d0000', color: '#ff4444', padding: '2px 7px', borderRadius: 3, border: '1px solid #ff2200' },
-  themeStats: { display: 'flex', flexWrap: 'wrap', gap: '5px 12px' },
-  stat: { display: 'flex', flexDirection: 'column', minWidth: 48 },
-  statLabel: { fontSize: '11px', color: '#4a7a9a', textTransform: 'uppercase', letterSpacing: '0.05em' },
+  themeStats: { display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '6px 12px' },
+  stat: { display: 'flex', flexDirection: 'column' },
+  statLabel: { fontSize: '11px', color: '#7aa0bc', textTransform: 'uppercase', letterSpacing: '0.05em' },
   statVal: { fontSize: '17px', fontWeight: 700 },
   evidenceScroll: { maxHeight: 360, overflowY: 'auto', padding: '12px 14px' },
-  footer: { padding: '16px 32px', marginTop: 24, borderTop: '1px solid #1e3a5a', color: '#2a4a6a', fontSize: '13px', textAlign: 'center' },
+  footer: { padding: '20px 16px', marginTop: 24, borderTop: '1px solid #1e3a5a', color: '#7aa0bc', fontSize: '14px', textAlign: 'center' },
+  footerLink: { color: '#7ab8e0' },
 };
