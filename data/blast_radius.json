@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-15T21:42:18Z",
+  "scanned_at": "2026-12-16T13:36:26Z",
   "source_file": "requirements-demo.txt",
   "packages": [
     {
@@ -1209,7 +1209,7 @@
     },
     {
       "name": "uv",
-      "version": "0.13.15",
+      "version": "0.13.16",
       "parent": "langflow"
     },
     {
