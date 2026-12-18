@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-17T08:30:02Z",
+  "scanned_at": "2026-12-18T08:13:55Z",
   "source_file": "requirements-demo.txt",
   "packages": [
     {
@@ -859,7 +859,7 @@
     },
     {
       "name": "ag2",
-      "version": "1.4.2",
+      "version": "1.4.3",
       "parent": "langflow"
     },
     {
@@ -1209,7 +1209,7 @@
     },
     {
       "name": "uv",
-      "version": "0.13.17",
+      "version": "0.14.0",
       "parent": "langflow"
     },
     {
@@ -2048,7 +2048,7 @@
       "theme_ids": [
         "model_supply_chain"
       ],
-      "epss": 0.43654,
+      "epss": 0.43927,
       "in_kev": false,
       "safe_version": "3.18.0"
     },
