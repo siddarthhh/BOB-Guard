@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-19T07:53:33Z",
+  "scanned_at": "2026-12-20T08:04:11Z",
   "source_file": "requirements-demo.txt",
   "packages": [
     {
@@ -1139,7 +1139,7 @@
     },
     {
       "name": "pydantic-ai",
-      "version": "2.82.0",
+      "version": "2.83.0",
       "parent": "langflow"
     },
     {
@@ -1992,7 +1992,7 @@
       "theme_ids": [
         "model_supply_chain"
       ],
-      "epss": 0.89967,
+      "epss": 0.89267,
       "in_kev": false,
       "safe_version": "3.18.0"
     },
@@ -2124,7 +2124,7 @@
       "theme_ids": [
         "model_supply_chain"
       ],
-      "epss": 0.28336,
+      "epss": 0.26716,
       "in_kev": false,
       "safe_version": "6.16.0"
     },
@@ -5110,6 +5110,15 @@
       "safe_version": "3.18.0"
     },
     {
+      "id": "CVE-2026-41182",
+      "url": "https://osv.dev/vulnerability/CVE-2026-41182",
+      "package": "langsmith",
+      "theme_ids": [],
+      "epss": 0.00251,
+      "in_kev": false,
+      "safe_version": "0.8.18"
+    },
+    {
       "id": "CVE-2026-3198",
       "url": "https://osv.dev/vulnerability/CVE-2026-3198",
       "package": "mlflow",
@@ -5172,15 +5181,6 @@
       "epss": 0.00234,
       "in_kev": false,
       "safe_version": "0.10.3"
-    },
-    {
-      "id": "CVE-2026-41182",
-      "url": "https://osv.dev/vulnerability/CVE-2026-41182",
-      "package": "langsmith",
-      "theme_ids": [],
-      "epss": 0.00227,
-      "in_kev": false,
-      "safe_version": "0.8.18"
     },
     {
       "id": "CVE-2026-12797",
