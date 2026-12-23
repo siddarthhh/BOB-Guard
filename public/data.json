@@ -1,40 +1,40 @@
 {
   "sample": false,
-  "generated_at": "2026-12-22T08:55:58Z",
+  "generated_at": "2026-12-23T08:49:47Z",
   "sources": [
     {
       "name": "arxiv",
       "ok": true,
-      "items": 5722,
-      "last_success": "2026-12-22T08:52:09Z",
+      "items": 5734,
+      "last_success": "2026-12-23T08:46:24Z",
       "permission": "arXiv non-exclusive licence, open access"
     },
     {
       "name": "hacker_news",
       "ok": true,
-      "items": 1076,
-      "last_success": "2026-12-22T08:38:14Z",
+      "items": 1079,
+      "last_success": "2026-12-23T08:31:43Z",
       "permission": "Public API, rate limit respected"
     },
     {
       "name": "github_advisories",
       "ok": true,
-      "items": 374,
-      "last_success": "2026-12-22T08:37:00Z",
+      "items": 376,
+      "last_success": "2026-12-23T08:29:32Z",
       "permission": "GitHub ToS, data open"
     },
     {
       "name": "cisa_kev",
       "ok": true,
       "items": 6,
-      "last_success": "2026-12-22T08:35:46Z",
+      "last_success": "2026-12-23T08:28:16Z",
       "permission": "US Gov open data"
     },
     {
       "name": "epss",
       "ok": true,
-      "items": 346,
-      "last_success": "2026-12-22T08:52:14Z",
+      "items": 347,
+      "last_success": "2026-12-23T08:46:29Z",
       "permission": "FIRST.org public API"
     }
   ],
@@ -42,28 +42,28 @@
     {
       "id": "prompt_injection",
       "label": "Prompt Injection",
-      "attack_momentum": 0.0171,
-      "defence_momentum": 1.7638,
-      "gap": -1.7467,
+      "attack_momentum": 0.3802,
+      "defence_momentum": 1.0274,
+      "gap": -0.6472,
       "breakout": false,
-      "storm_position": 1.634,
+      "storm_position": 1.7134,
       "hype_score": 100.0,
-      "harm_score": 60.0,
+      "harm_score": 80.0,
       "kev_count": 0,
-      "max_epss": 0.004,
+      "max_epss": 0.0118,
       "silent_threat": false,
       "zones": {
         "1": {
-          "heat": 1.1745,
-          "count_28d": 143
+          "heat": 1.1639,
+          "count_28d": 142
         },
         "2": {
-          "heat": 1.4493,
-          "count_28d": 50
+          "heat": 1.4891,
+          "count_28d": 51
         },
         "3": {
-          "heat": 0.1569,
-          "count_28d": 1
+          "heat": 0.3137,
+          "count_28d": 2
         },
         "4": {
           "heat": 0.0,
@@ -72,124 +72,124 @@
       },
       "weeks": [
         {
-          "window_end": "2026-10-06",
+          "window_end": "2026-10-07",
           "items": 64,
-          "attack_momentum": 2.2779,
-          "defence_momentum": 0.5196,
-          "gap": 1.7583,
-          "storm_position": 1.9215,
+          "attack_momentum": 1.8753,
+          "defence_momentum": 1.0368,
+          "gap": 0.8385,
+          "storm_position": 1.9054,
           "hype_score": 100.0,
           "harm_score": 60.0
         },
         {
-          "window_end": "2026-10-13",
-          "items": 40,
-          "attack_momentum": 0.3999,
-          "defence_momentum": -0.4388,
-          "gap": 0.8387,
-          "storm_position": 2.1629,
-          "hype_score": 80.0,
-          "harm_score": 100.0
-        },
-        {
-          "window_end": "2026-10-20",
-          "items": 46,
-          "attack_momentum": -0.3223,
-          "defence_momentum": 0.4772,
-          "gap": -0.7995,
-          "storm_position": 2.1327,
-          "hype_score": 100.0,
-          "harm_score": 100.0
-        },
-        {
-          "window_end": "2026-10-27",
+          "window_end": "2026-10-14",
           "items": 41,
-          "attack_momentum": -0.692,
-          "defence_momentum": -0.0157,
-          "gap": -0.6763,
-          "storm_position": 1.9507,
+          "attack_momentum": 0.371,
+          "defence_momentum": -0.2998,
+          "gap": 0.6707,
+          "storm_position": 2.1528,
           "hype_score": 80.0,
           "harm_score": 100.0
         },
         {
-          "window_end": "2026-11-03",
+          "window_end": "2026-10-21",
           "items": 46,
-          "attack_momentum": 0.0936,
-          "defence_momentum": 0.0049,
-          "gap": 0.0888,
-          "storm_position": 1.9298,
+          "attack_momentum": -0.0843,
+          "defence_momentum": 0.043,
+          "gap": -0.1273,
+          "storm_position": 1.9346,
           "hype_score": 100.0,
           "harm_score": 100.0
         },
         {
-          "window_end": "2026-11-10",
-          "items": 46,
-          "attack_momentum": -0.7483,
-          "defence_momentum": 0.5738,
-          "gap": -1.3221,
-          "storm_position": 1.5089,
-          "hype_score": 100.0,
-          "harm_score": 60.0
+          "window_end": "2026-10-28",
+          "items": 37,
+          "attack_momentum": -0.5414,
+          "defence_momentum": -0.212,
+          "gap": -0.3294,
+          "storm_position": 2.0513,
+          "hype_score": 80.0,
+          "harm_score": 100.0
         },
         {
-          "window_end": "2026-11-17",
-          "items": 26,
-          "attack_momentum": -1.0688,
-          "defence_momentum": -0.981,
-          "gap": -0.0878,
-          "storm_position": 1.644,
-          "hype_score": 100.0,
-          "harm_score": 60.0
-        },
-        {
-          "window_end": "2026-11-24",
-          "items": 48,
-          "attack_momentum": -0.3021,
-          "defence_momentum": 0.3638,
-          "gap": -0.6659,
-          "storm_position": 1.6468,
-          "hype_score": 100.0,
-          "harm_score": 60.0
-        },
-        {
-          "window_end": "2026-12-01",
+          "window_end": "2026-11-04",
           "items": 45,
-          "attack_momentum": 0.3253,
-          "defence_momentum": -0.3962,
-          "gap": 0.7215,
-          "storm_position": 1.4983,
+          "attack_momentum": -0.3589,
+          "defence_momentum": -0.1019,
+          "gap": -0.257,
+          "storm_position": 1.9411,
           "hype_score": 100.0,
-          "harm_score": 60.0
+          "harm_score": 100.0
         },
         {
-          "window_end": "2026-12-08",
-          "items": 54,
-          "attack_momentum": 0.7603,
-          "defence_momentum": 1.3704,
-          "gap": -0.6101,
-          "storm_position": 1.6403,
-          "hype_score": 100.0,
-          "harm_score": 60.0
-        },
-        {
-          "window_end": "2026-12-15",
+          "window_end": "2026-11-11",
           "items": 44,
-          "attack_momentum": -0.0004,
-          "defence_momentum": -0.2803,
-          "gap": 0.2798,
-          "storm_position": 1.542,
+          "attack_momentum": -0.7834,
+          "defence_momentum": 0.6809,
+          "gap": -1.4643,
+          "storm_position": 1.6099,
           "hype_score": 100.0,
           "harm_score": 60.0
         },
         {
-          "window_end": "2026-12-22",
-          "items": 51,
-          "attack_momentum": 0.0171,
-          "defence_momentum": 1.7638,
-          "gap": -1.7467,
-          "storm_position": 1.634,
+          "window_end": "2026-11-18",
+          "items": 30,
+          "attack_momentum": -0.9782,
+          "defence_momentum": -0.7524,
+          "gap": -0.2258,
+          "storm_position": 1.6675,
           "hype_score": 100.0,
           "harm_score": 60.0
+        },
+        {
+          "window_end": "2026-11-25",
+          "items": 49,
+          "attack_momentum": 0.0003,
+          "defence_momentum": 0.0599,
+          "gap": -0.0597,
+          "storm_position": 1.4583,
+          "hype_score": 100.0,
+          "harm_score": 60.0
+        },
+        {
+          "window_end": "2026-12-02",
+          "items": 48,
+          "attack_momentum": 0.1015,
+          "defence_momentum": 0.6435,
+          "gap": -0.542,
+          "storm_position": 1.5306,
+          "hype_score": 100.0,
+          "harm_score": 60.0
+        },
+        {
+          "window_end": "2026-12-09",
+          "items": 51,
+          "attack_momentum": 0.9611,
+          "defence_momentum": 0.2335,
+          "gap": 0.7276,
+          "storm_position": 1.5532,
+          "hype_score": 100.0,
+          "harm_score": 60.0
+        },
+        {
+          "window_end": "2026-12-16",
+          "items": 47,
+          "attack_momentum": -0.179,
+          "defence_momentum": 0.6141,
+          "gap": -0.7931,
+          "storm_position": 1.5517,
+          "hype_score": 100.0,
+          "harm_score": 60.0
+        },
+        {
+          "window_end": "2026-12-23",
+          "items": 49,
+          "attack_momentum": 0.3802,
+          "defence_momentum": 1.0274,
+          "gap": -0.6472,
+          "storm_position": 1.7134,
+          "hype_score": 100.0,
+          "harm_score": 80.0
         }
       ],
       "evidence": [
@@ -198,7 +198,7 @@
           "id": "planted-injection-test",
           "title": "[text withheld: suspicious instructions detected]",
           "url": "https://example.com/planted-injection-test",
-          "published": "2026-12-21",
+          "published": "2026-12-22",
           "zone": 2,
           "side": "attack",
           "trusted": false,
@@ -207,11 +207,22 @@
           ]
         },
         {
+          "source": "github_advisories",
+          "id": "GHSA-56qh-7rgp-wfgr",
+          "title": "mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsmonitor, diff.external)",
+          "url": "https://github.com/advisories/GHSA-56qh-7rgp-wfgr",
+          "published": "2026-12-22",
+          "zone": 3,
+          "side": "attack",
+          "trusted": false,
+          "flags": []
+        },
+        {
           "source": "hacker_news",
-          "id": "50993462",
-          "title": "'SNL' host Timothee Chalamet calls for AI guardrails in closing segment",
-          "url": "https://www.cnn.com/2026/12/20/media/timothee-chalamet-ai-guardrails-snl",
-          "published": "2026-12-21",
+          "id": "51010557",
+          "title": "Anthropic is speedrunning the \"trust\" problem",
+          "url": "https://news.ycombinator.com/item?id=51010557",
+          "published": "2026-12-22",
           "zone": 2,
           "side": "defence",
           "trusted": false,
@@ -219,34 +230,23 @@
         },
         {
           "source": "hacker_news",
-          "id": "50985637",
-          "title": "SNL host Timothee Chalamet calls for AI guardrails in closing segment",
-          "url": "https://www.cnn.com/2026/12/20/media/timothee-chalamet-ai-guardrails-snl",
-          "published": "2026-12-21",
+          "id": "51015097",
+          "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides Across 15 LLMs",
+          "url": "https://arxiv.org/abs/2612.03914",
+          "published": "2026-12-22",
           "zone": 2,
-          "side": "defence",
+          "side": "attack",
           "trusted": false,
           "flags": []
         },
         {
-          "source": "hacker_news",
-          "id": "50985318",
-          "title": "Show HN: Open-source guardrails for AI coding agents",
-          "url": "https://github.com/sigmashakeinc/sigmashake",
-          "published": "2026-12-21",
-          "zone": 2,
-          "side": "defence",
-          "trusted": false,
-          "flags": []
-        },
-        {
-          "source": "hacker_news",
-          "id": "50985192",
-          "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
-          "url": "https://www.reuters.com/world/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-new-congress-2026-12-18/",
-          "published": "2026-12-21",
-          "zone": 2,
-          "side": "defence",
+          "source": "arxiv",
+          "id": "2612.36131v1",
+          "title": "Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models",
+          "url": "https://arxiv.org/abs/2612.36131v1",
+          "published": "2026-12-22",
+          "zone": 1,
+          "side": "attack",
           "trusted": false,
           "flags": []
         }
@@ -255,28 +255,28 @@
     {
       "id": "agent_mcp",
       "label": "Agent / MCP Attacks",
-      "attack_momentum": -0.521,
-      "defence_momentum": 0.5061,
-      "gap": -1.0271,
+      "attack_momentum": -0.3285,
+      "defence_momentum": 0.7601,
+      "gap": -1.0886,
       "breakout": false,
-      "storm_position": 1.5664,
-      "hype_score": 80.0,
+      "storm_position": 1.6029,
+      "hype_score": 60.0,
       "harm_score": 100.0,
       "kev_count": 0,
       "max_epss": 0.0145,
       "silent_threat": false,
       "zones": {
         "1": {
-          "heat": 2.8889,
-          "count_28d": 13
+          "heat": 2.5946,
+          "count_28d": 12
         },
         "2": {
-          "heat": 2.0392,
-          "count_28d": 13
+          "heat": 1.8462,
+          "count_28d": 12
         },
         "3": {
-          "heat": 0.5246,
-          "count_28d": 8
+          "heat": 0.595,
+          "count_28d": 9
         },
         "4": {
           "heat": 0.0,
@@ -285,127 +285,149 @@
       },
       "weeks": [
         {
-          "window_end": "2026-10-06",
-          "items": 8,
-          "attack_momentum": -0.0452,
+          "window_end": "2026-10-07",
+          "items": 9,
+          "attack_momentum": -0.0204,
           "defence_momentum": 0.6124,
-          "gap": -0.6576,
-          "storm_position": 1.9347,
+          "gap": -0.6328,
+          "storm_position": 2.0289,
           "hype_score": 60.0,
           "harm_score": 100.0
         },
         {
-          "window_end": "2026-10-13",
-          "items": 10,
-          "attack_momentum": -0.0785,
+          "window_end": "2026-10-14",
+          "items": 8,
+          "attack_momentum": -0.3884,
           "defence_momentum": 0.7376,
-          "gap": -0.8161,
-          "storm_position": 2.0642,
+          "gap": -1.126,
+          "storm_position": 2.1289,
           "hype_score": 100.0,
           "harm_score": 80.0
         },
         {
-          "window_end": "2026-10-20",
+          "window_end": "2026-10-21",
           "items": 5,
           "attack_momentum": -0.5755,
-          "defence_momentum": 0.2484,
-          "gap": -0.8239,
-          "storm_position": 2.2347,
+          "defence_momentum": 0.2973,
+          "gap": -0.8728,
+          "storm_position": 1.8213,
           "hype_score": 80.0,
           "harm_score": 80.0
         },
         {
-          "window_end": "2026-10-27",
-          "items": 4,
-          "attack_momentum": -0.7089,
-          "defence_momentum": 0.1548,
-          "gap": -0.8637,
-          "storm_position": 1.7043,
+          "window_end": "2026-10-28",
+          "items": 8,
+          "attack_momentum": -0.2341,
+          "defence_momentum": 0.5322,
+          "gap": -0.7663,
+          "storm_position": 1.8417,
           "hype_score": 100.0,
-          "harm_score": 80.0
+          "harm_score": 60.0
         },
         {
-          "window_end": "2026-11-03",
-          "items": 8,
-          "attack_momentum": -0.2274,
-          "defence_momentum": 0.5689,
-          "gap": -0.7963,
-          "storm_position": 1.7047,
+          "window_end": "2026-11-04",
+          "items": 5,
+          "attack_momentum": -0.6696,
+          "defence_momentum": 0.5265,
+          "gap": -1.1961,
+          "storm_position": 1.6686,
           "hype_score": 80.0,
           "harm_score": 60.0
         },
         {
-          "window_end": "2026-11-10",
+          "window_end": "2026-11-11",
           "items": 4,
           "attack_momentum": -0.8024,
-          "defence_momentum": 0.0729,
-          "gap": -0.8752,
-          "storm_position": 1.5686,
+          "defence_momentum": 0.0754,
+          "gap": -0.8777,
+          "storm_position": 1.5887,
           "hype_score": 80.0,
           "harm_score": 80.0
         },
         {
-          "window_end": "2026-11-17",
+          "window_end": "2026-11-18",
           "items": 4,
-          "attack_momentum": -0.9357,
-          "defence_momentum": 0.2731,
-          "gap": -1.2088,
-          "storm_position": 1.6966,
+          "attack_momentum": -0.913,
+          "defence_momentum": 0.2238,
+          "gap": -1.1368,
+          "storm_position": 1.7156,
           "hype_score": 80.0,
           "harm_score": 80.0
         },
         {
-          "window_end": "2026-11-24",
-          "items": 7,
-          "attack_momentum": -0.0686,
-          "defence_momentum": -0.4216,
-          "gap": 0.353,
-          "storm_position": 1.799,
+          "window_end": "2026-11-25",
+          "items": 9,
+          "attack_momentum": 0.4896,
+          "defence_momentum": 0.1793,
+          "gap": 0.3104,
+          "storm_position": 1.6845,
           "hype_score": 80.0,
           "harm_score": 80.0
         },
         {
-          "window_end": "2026-12-01",
-          "items": 8,
-          "attack_momentum": -0.4129,
-          "defence_momentum": 1.1252,
-          "gap": -1.5381,
-          "storm_position": 1.8547,
-          "hype_score": 80.0,
-          "harm_score": 100.0
-        },
-        {
-          "window_end": "2026-12-08",
+          "window_end": "2026-12-02",
           "items": 14,
-          "attack_momentum": 1.0983,
-          "defence_momentum": 0.6965,
-          "gap": 0.4018,
-          "storm_position": 1.9011,
+          "attack_momentum": 0.5217,
+          "defence_momentum": 1.2399,
+          "gap": -0.7182,
+          "storm_position": 1.9115,
           "hype_score": 80.0,
           "harm_score": 100.0
         },
         {
-          "window_end": "2026-12-15",
+          "window_end": "2026-12-09",
           "items": 6,
+          "attack_momentum": 0.068,
+          "defence_momentum": -0.1922,
+          "gap": 0.2602,
+          "storm_position": 1.8548,
+          "hype_score": 80.0,
+          "harm_score": 100.0
+        },
+        {
+          "window_end": "2026-12-16",
+          "items": 5,
           "attack_momentum": -0.5641,
-          "defence_momentum": 0.9142,
-          "gap": -1.4783,
-          "storm_position": 1.6798,
+          "defence_momentum": 0.4861,
+          "gap": -1.0502,
+          "storm_position": 1.6699,
           "hype_score": 80.0,
           "harm_score": 100.0
         },
         {
-          "window_end": "2026-12-22",
-          "items": 6,
-          "attack_momentum": -0.521,
-          "defence_momentum": 0.5061,
-          "gap": -1.0271,
-          "storm_position": 1.5664,
-          "hype_score": 80.0,
+          "window_end": "2026-12-23",
+          "items": 8,
+          "attack_momentum": -0.3285,
+          "defence_momentum": 0.7601,
+          "gap": -1.0886,
+          "storm_position": 1.6029,
+          "hype_score": 60.0,
           "harm_score": 100.0
         }
       ],
       "evidence": [
+        {
+          "source": "github_advisories",
+          "id": "GHSA-56qh-7rgp-wfgr",
+          "title": "mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsmonitor, diff.external)",
+          "url": "https://github.com/advisories/GHSA-56qh-7rgp-wfgr",
+          "published": "2026-12-22",
+          "zone": 3,
+          "side": "attack",
+          "trusted": false,
+          "flags": []
+        },
+        {
+          "source": "hacker_news",
+          "id": "51014987",
+          "title": "Breaking Agent Sandboxes, Layer by Layer",
+          "url": "https://blog.verina.io/agent-sandbox-layers/",
+          "published": "2026-12-22",
+          "zone": 2,
+          "side": "defence",
+          "trusted": false,
+          "flags": []
+        },
         {
           "source": "arxiv",
           "id": "2612.35218v1",
@@ -438,51 +460,29 @@
           "side": "defence",
           "trusted": false,
           "flags": []
-        },
-        {
-          "source": "arxiv",
-          "id": "2612.30388v1",
-          "title": "SnapWeave: Cross-Snapshot Page Sharing for Agent Sandboxes",
-          "url": "https://arxiv.org/abs/2612.30388v1",
-          "published": "2026-12-18",
-          "zone": 1,
-          "side": "defence",
-          "trusted": false,
-          "flags": []
-        },
-        {
-          "source": "hacker_news",
-          "id": "50942839",
-          "title": "What Are Agent Sandboxes, and How Do You Make Them Safer?",
-          "url": "https://infisical.com/blog/agent-sandbox",
-          "published": "2026-12-17",
-          "zone": 2,
-          "side": "defence",
-          "trusted": false,
-          "flags": []
         }
       ]
     },
     {
       "id": "model_supply_chain",
       "label": "Model Supply Chain",
-      "attack_momentum": -0.1636,
-      "defence_momentum": 0.7836,
-      "gap": -0.9473,
+      "attack_momentum": -0.1426,
+      "defence_momentum": 0.3222,
+      "gap": -0.4648,
       "breakout": false,
-      "storm_position": 1.6105,
-      "hype_score": 60.0,
-      "harm_score": 80.0,
+      "storm_position": 1.6096,
+      "hype_score": 80.0,
+      "harm_score": 60.0,
       "kev_count": 0,
       "max_epss": 0.0057,
       "silent_threat": false,
       "zones": {
         "1": {
-          "heat": 0.9991,
-          "count_28d": 144
+          "heat": 1.0035,
+          "count_28d": 145
         },
         "2": {
-          "heat": 0.1569,
+          "heat": 0.16,
           "count_28d": 1
         },
         "3": {
@@ -496,127 +496,160 @@
       },
       "weeks": [
         {
-          "window_end": "2026-10-06",
-          "items": 56,
-          "attack_momentum": 0.6169,
-          "defence_momentum": -0.2666,
-          "gap": 0.8835,
-          "storm_position": 1.8017,
+          "window_end": "2026-10-07",
+          "items": 62,
+          "attack_momentum": 0.994,
+          "defence_momentum": 0.0591,
+          "gap": 0.9349,
+          "storm_position": 1.7844,
           "hype_score": 80.0,
           "harm_score": 80.0
         },
         {
-          "window_end": "2026-10-13",
-          "items": 52,
-          "attack_momentum": -0.2232,
-          "defence_momentum": -0.228,
-          "gap": 0.0047,
-          "storm_position": 1.8143,
+          "window_end": "2026-10-14",
+          "items": 49,
+          "attack_momentum": -0.6007,
+          "defence_momentum": -0.0293,
+          "gap": -0.5713,
+          "storm_position": 1.8123,
           "hype_score": 60.0,
           "harm_score": 60.0
         },
         {
-          "window_end": "2026-10-20",
-          "items": 41,
-          "attack_momentum": -0.5447,
-          "defence_momentum": -0.3183,
-          "gap": -0.2264,
-          "storm_position": 1.7683,
-          "hype_score": 40.0,
-          "harm_score": 60.0
-        },
-        {
-          "window_end": "2026-10-27",
-          "items": 41,
-          "attack_momentum": 0.2163,
-          "defence_momentum": -0.4651,
-          "gap": 0.6814,
-          "storm_position": 1.9412,
+          "window_end": "2026-10-21",
+          "items": 34,
+          "attack_momentum": -0.3633,
+          "defence_momentum": -0.979,
+          "gap": 0.6157,
+          "storm_position": 1.8279,
           "hype_score": 60.0,
           "harm_score": 60.0
         },
         {
-          "window_end": "2026-11-03",
-          "items": 52,
-          "attack_momentum": 1.6752,
-          "defence_momentum": -0.7582,
-          "gap": 2.4334,
-          "storm_position": 2.147,
+          "window_end": "2026-10-28",
+          "items": 46,
+          "attack_momentum": 0.9014,
+          "defence_momentum": -0.6277,
+          "gap": 1.5291,
+          "storm_position": 2.0963,
           "hype_score": 60.0,
           "harm_score": 80.0
         },
         {
-          "window_end": "2026-11-10",
-          "items": 44,
-          "attack_momentum": -0.6128,
-          "defence_momentum": 0.4133,
-          "gap": -1.0261,
-          "storm_position": 2.1269,
+          "window_end": "2026-11-04",
+          "items": 47,
+          "attack_momentum": 0.7287,
+          "defence_momentum": -0.49,
+          "gap": 1.2188,
+          "storm_position": 2.1127,
+          "hype_score": 60.0,
+          "harm_score": 80.0
+        },
+        {
+          "window_end": "2026-11-11",
+          "items": 43,
+          "attack_momentum": -0.5893,
+          "defence_momentum": 0.0645,
+          "gap": -0.6537,
+          "storm_position": 2.1495,
           "hype_score": 60.0,
           "harm_score": 100.0
         },
         {
-          "window_end": "2026-11-17",
-          "items": 24,
+          "window_end": "2026-11-18",
+          "items": 27,
           "attack_momentum": -0.55,
-          "defence_momentum": -1.7914,
-          "gap": 1.2414,
-          "storm_position": 2.1775,
+          "defence_momentum": -1.5528,
+          "gap": 1.0029,
+          "storm_position": 2.1493,
           "hype_score": 60.0,
           "harm_score": 100.0
         },
         {
-          "window_end": "2026-11-24",
-          "items": 45,
+          "window_end": "2026-11-25",
+          "items": 42,
           "attack_momentum": -0.3638,
-          "defence_momentum": 0.2125,
-          "gap": -0.5763,
-          "storm_position": 2.088,
+          "defence_momentum": 0.0512,
+          "gap": -0.415,
+          "storm_position": 1.9306,
           "hype_score": 60.0,
           "harm_score": 100.0
         },
         {
-          "window_end": "2026-12-01",
-          "items": 31,
+          "window_end": "2026-12-02",
+          "items": 33,
           "attack_momentum": -0.1922,
-          "defence_momentum": -1.2479,
-          "gap": 1.0557,
-          "storm_position": 1.5847,
+          "defence_momentum": -1.0459,
+          "gap": 0.8537,
+          "storm_position": 1.5443,
           "hype_score": 60.0,
           "harm_score": 80.0
         },
         {
-          "window_end": "2026-12-08",
+          "window_end": "2026-12-09",
           "items": 37,
-          "attack_momentum": -0.3065,
-          "defence_momentum": -0.5826,
-          "gap": 0.2761,
-          "storm_position": 1.5162,
+          "attack_momentum": -0.2704,
+          "defence_momentum": -0.5117,
+          "gap": 0.2413,
+          "storm_position": 1.5169,
           "hype_score": 40.0,
           "harm_score": 80.0
         },
         {
-          "window_end": "2026-12-15",
-          "items": 33,
+          "window_end": "2026-12-16",
+          "items": 37,
           "attack_momentum": 0.0255,
-          "defence_momentum": -0.8544,
-          "gap": 0.8799,
-          "storm_position": 1.5552,
+          "defence_momentum": -0.4429,
+          "gap": 0.4684,
+          "storm_position": 1.5607,
           "hype_score": 20.0,
           "harm_score": 80.0
         },
         {
-          "window_end": "2026-12-22",
-          "items": 48,
-          "attack_momentum": -0.1636,
-          "defence_momentum": 0.7836,
-          "gap": -0.9473,
-          "storm_position": 1.6105,
-          "hype_score": 60.0,
-          "harm_score": 80.0
+          "window_end": "2026-12-23",
+          "items": 43,
+          "attack_momentum": -0.1426,
+          "defence_momentum": 0.3222,
+          "gap": -0.4648,
+          "storm_position": 1.6096,
+          "hype_score": 80.0,
+          "harm_score": 60.0
         }
       ],
       "evidence": [
+        {
+          "source": "arxiv",
+          "id": "2612.37271v1",
+          "title": "ContextProv: Visual Diagnosis of Context Assembly Provenance in Multi-agent Systems",
+          "url": "https://arxiv.org/abs/2612.37271v1",
+          "published": "2026-12-22",
+          "zone": 1,
+          "side": "defence",
+          "trusted": false,
+          "flags": []
+        },
+        {
+          "source": "arxiv",
+          "id": "2612.37299v1",
+          "title": "TEA: Trusted Evaluation through Attestation for Verifiable Distributed Speech Model Benchmarking",
+          "url": "https://arxiv.org/abs/2612.37299v1",
+          "published": "2026-12-22",
+          "zone": 1,
+          "side": "defence",
+          "trusted": false,
+          "flags": []
+        },
+        {
+          "source": "arxiv",
+          "id": "2612.37383v1",
+          "title": "Self-Authenticating Diffusion Watermarking for Provenance Verification and Tamper Localization",
+          "url": "https://arxiv.org/abs/2612.37383v1",
+          "published": "2026-12-22",
+          "zone": 1,
+          "side": "defence",
+          "trusted": false,
+          "flags": []
+        },
         {
           "source": "arxiv",
           "id": "2612.34533v1",
@@ -633,39 +666,6 @@
           "id": "2612.33760v1",
           "title": "ThreadAtlas: A Provenance-Preserving Knowledge Graph Framework for Retrieval-Augmented Generation",
           "url": "https://arxiv.org/abs/2612.33760v1",
-          "published": "2026-12-21",
-          "zone": 1,
-          "side": "defence",
-          "trusted": false,
-          "flags": []
-        },
-        {
-          "source": "arxiv",
-          "id": "2612.33842v1",
-          "title": "Sociotechnical epidemiology: a proposed glossary for population-based inquiry and governance",
-          "url": "https://arxiv.org/abs/2612.33842v1",
-          "published": "2026-12-21",
-          "zone": 1,
-          "side": "defence",
-          "trusted": false,
-          "flags": []
-        },
-        {
-          "source": "arxiv",
-          "id": "2612.34696v1",
-          "title": "CA3: Progressive APT Investigation Using a Forensic Memory Graph",
-          "url": "https://arxiv.org/abs/2612.34696v1",
-          "published": "2026-12-21",
-          "zone": 1,
-          "side": "defence",
-          "trusted": false,
-          "flags": []
-        },
-        {
-          "source": "arxiv",
-          "id": "2612.34742v1",
-          "title": "RESynth: Reverse Engineering Netlists for Logic Synthesis Tool Identification",
-          "url": "https://arxiv.org/abs/2612.34742v1",
           "published": "2026-12-21",
           "zone": 1,
           "side": "defence",
@@ -689,7 +689,7 @@
       "silent_threat": false,
       "zones": {
         "1": {
-          "heat": 1.0213,
+          "heat": 1.0435,
           "count_28d": 6
         },
         "2": {
@@ -707,7 +707,7 @@
       },
       "weeks": [
         {
-          "window_end": "2026-10-06",
+          "window_end": "2026-10-07",
           "items": 4,
           "attack_momentum": 0.7071,
           "defence_momentum": -0.2835,
@@ -717,27 +717,27 @@
           "harm_score": 0.0
         },
         {
-          "window_end": "2026-10-13",
-          "items": 2,
-          "attack_momentum": -0.0556,
-          "defence_momentum": 0.1471,
-          "gap": -0.2026,
-          "storm_position": 1.0,
-          "hype_score": 0.0,
-          "harm_score": 0.0
-        },
-        {
-          "window_end": "2026-10-20",
-          "items": 2,
+          "window_end": "2026-10-14",
+          "items": 3,
           "attack_momentum": 0.1667,
-          "defence_momentum": -0.2041,
-          "gap": 0.3708,
+          "defence_momentum": 0.1471,
+          "gap": 0.0196,
           "storm_position": 1.0,
           "hype_score": 0.0,
           "harm_score": 0.0
         },
         {
-          "window_end": "2026-10-27",
+          "window_end": "2026-10-21",
+          "items": 1,
+          "attack_momentum": -0.0811,
+          "defence_momentum": -0.2041,
+          "gap": 0.123,
+          "storm_position": 1.0,
+          "hype_score": 0.0,
+          "harm_score": 0.0
+        },
+        {
+          "window_end": "2026-10-28",
           "items": 0,
           "attack_momentum": -0.3162,
           "defence_momentum": -0.1599,
@@ -747,7 +747,7 @@
           "harm_score": 0.0
         },
         {
-          "window_end": "2026-11-03",
+          "window_end": "2026-11-04",
           "items": 1,
           "attack_momentum": -0.0556,
           "defence_momentum": -0.0589,
@@ -757,7 +757,7 @@
           "harm_score": 0.0
         },
         {
-          "window_end": "2026-11-10",
+          "window_end": "2026-11-11",
           "items": 3,
           "attack_momentum": 0.3515,
           "defence_momentum": -0.0589,
@@ -767,7 +767,7 @@
           "harm_score": 0.0
         },
         {
-          "window_end": "2026-11-17",
+          "window_end": "2026-11-18",
           "items": 1,
           "attack_momentum": -0.1286,
           "defence_momentum": -0.0589,
@@ -777,7 +777,7 @@
           "harm_score": 0.0
         },
         {
-          "window_end": "2026-11-24",
+          "window_end": "2026-11-25",
           "items": 0,
           "attack_momentum": -0.3518,
           "defence_momentum": -0.0589,
@@ -787,7 +787,7 @@
           "harm_score": 0.0
         },
         {
-          "window_end": "2026-12-01",
+          "window_end": "2026-12-02",
           "items": 1,
           "attack_momentum": -0.1054,
           "defence_momentum": -0.0589,
@@ -797,7 +797,7 @@
           "harm_score": 0.0
         },
         {
-          "window_end": "2026-12-08",
+          "window_end": "2026-12-09",
           "items": 2,
           "attack_momentum": 0.2001,
           "defence_momentum": -0.0589,
@@ -807,17 +807,17 @@
           "harm_score": 0.0
         },
         {
-          "window_end": "2026-12-15",
+          "window_end": "2026-12-16",
           "items": 2,
-          "attack_momentum": 0.1667,
+          "attack_momentum": 0.2001,
           "defence_momentum": 0.0,
-          "gap": 0.1667,
+          "gap": 0.2001,
           "storm_position": 1.0,
           "hype_score": 0.0,
           "harm_score": 0.0
         },
         {
-          "window_end": "2026-12-22",
+          "window_end": "2026-12-23",
           "items": 1,
           "attack_momentum": -0.0556,
           "defence_momentum": 0.0,
@@ -888,11 +888,11 @@
     {
       "id": "jailbreaks",
       "label": "Jailbreaks",
-      "attack_momentum": -0.2934,
+      "attack_momentum": -0.5906,
       "defence_momentum": -0.2451,
-      "gap": -0.0483,
+      "gap": -0.3455,
       "breakout": false,
-      "storm_position": 1.4751,
+      "storm_position": 1.4884,
       "hype_score": 40.0,
       "harm_score": 0.0,
       "kev_count": 0,
@@ -900,8 +900,8 @@
       "silent_threat": false,
       "zones": {
         "1": {
-          "heat": 0.8838,
-          "count_28d": 58
+          "heat": 0.8381,
+          "count_28d": 55
         },
         "2": {
           "heat": 0.8,
@@ -918,127 +918,138 @@
       },
       "weeks": [
         {
-          "window_end": "2026-10-06",
-          "items": 28,
-          "attack_momentum": 1.4998,
-          "defence_momentum": -0.2041,
-          "gap": 1.7039,
-          "storm_position": 2.0723,
-          "hype_score": 40.0,
-          "harm_score": 40.0
-        },
-        {
-          "window_end": "2026-10-13",
-          "items": 17,
-          "attack_momentum": 0.0021,
+          "window_end": "2026-10-07",
+          "items": 25,
+          "attack_momentum": 1.1115,
           "defence_momentum": 0.2041,
-          "gap": -0.202,
-          "storm_position": 2.036,
-          "hype_score": 20.0,
+          "gap": 0.9074,
+          "storm_position": 2.0812,
+          "hype_score": 40.0,
           "harm_score": 40.0
         },
         {
-          "window_end": "2026-10-20",
-          "items": 28,
-          "attack_momentum": 1.2459,
-          "defence_momentum": 0.6929,
-          "gap": 0.553,
-          "storm_position": 1.9079,
-          "hype_score": 60.0,
-          "harm_score": 40.0
-        },
-        {
-          "window_end": "2026-10-27",
-          "items": 13,
-          "attack_momentum": -0.5339,
-          "defence_momentum": 0.1471,
-          "gap": -0.681,
-          "storm_position": 1.2728,
-          "hype_score": 40.0,
-          "harm_score": 0.0
-        },
-        {
-          "window_end": "2026-11-03",
-          "items": 16,
-          "attack_momentum": -0.2365,
-          "defence_momentum": 0.1471,
-          "gap": -0.3835,
-          "storm_position": 1.2511,
-          "hype_score": 40.0,
-          "harm_score": 0.0
-        },
-        {
-          "window_end": "2026-11-10",
-          "items": 14,
-          "attack_momentum": -0.1904,
-          "defence_momentum": 0.0945,
-          "gap": -0.2849,
-          "storm_position": 1.3715,
-          "hype_score": 40.0,
-          "harm_score": 0.0
-        },
-        {
-          "window_end": "2026-11-17",
-          "items": 8,
-          "attack_momentum": -0.9002,
-          "defence_momentum": 0.0945,
-          "gap": -0.9947,
-          "storm_position": 1.2203,
-          "hype_score": 40.0,
-          "harm_score": 0.0
-        },
-        {
-          "window_end": "2026-11-24",
-          "items": 10,
-          "attack_momentum": -0.6626,
-          "defence_momentum": -0.3195,
-          "gap": -0.3431,
-          "storm_position": 1.259,
-          "hype_score": 20.0,
-          "harm_score": 0.0
-        },
-        {
-          "window_end": "2026-12-01",
+          "window_end": "2026-10-14",
           "items": 17,
-          "attack_momentum": -0.0022,
-          "defence_momentum": -0.3195,
-          "gap": 0.3173,
-          "storm_position": 1.2615,
+          "attack_momentum": 0.1209,
+          "defence_momentum": -0.2041,
+          "gap": 0.325,
+          "storm_position": 2.0198,
           "hype_score": 20.0,
-          "harm_score": 0.0
+          "harm_score": 40.0
         },
         {
-          "window_end": "2026-12-08",
-          "items": 21,
-          "attack_momentum": 0.8798,
-          "defence_momentum": -0.3195,
-          "gap": 1.1993,
-          "storm_position": 1.3913,
-          "hype_score": 20.0,
-          "harm_score": 0.0
+          "window_end": "2026-10-21",
+          "items": 26,
+          "attack_momentum": 1.0785,
+          "defence_momentum": 0.6929,
+          "gap": 0.3856,
+          "storm_position": 1.902,
+          "hype_score": 40.0,
+          "harm_score": 40.0
         },
         {
-          "window_end": "2026-12-15",
-          "items": 12,
-          "attack_momentum": -0.2829,
-          "defence_momentum": 0.0945,
-          "gap": -0.3774,
-          "storm_position": 1.4828,
+          "window_end": "2026-10-28",
+          "items": 15,
+          "attack_momentum": -0.3746,
+          "defence_momentum": 0.1471,
+          "gap": -0.5217,
+          "storm_position": 1.2862,
           "hype_score": 40.0,
           "harm_score": 0.0
         },
         {
-          "window_end": "2026-12-22",
-          "items": 11,
-          "attack_momentum": -0.2934,
+          "window_end": "2026-11-04",
+          "items": 15,
+          "attack_momentum": -0.2985,
+          "defence_momentum": 0.1471,
+          "gap": -0.4455,
+          "storm_position": 1.2581,
+          "hype_score": 40.0,
+          "harm_score": 0.0
+        },
+        {
+          "window_end": "2026-11-11",
+          "items": 15,
+          "attack_momentum": -0.1719,
+          "defence_momentum": 0.4725,
+          "gap": -0.6444,
+          "storm_position": 1.3831,
+          "hype_score": 40.0,
+          "harm_score": 0.0
+        },
+        {
+          "window_end": "2026-11-18",
+          "items": 7,
+          "attack_momentum": -0.9078,
+          "defence_momentum": -0.3195,
+          "gap": -0.5883,
+          "storm_position": 1.2254,
+          "hype_score": 40.0,
+          "harm_score": 0.0
+        },
+        {
+          "window_end": "2026-11-25",
+          "items": 12,
+          "attack_momentum": -0.5171,
+          "defence_momentum": -0.3195,
+          "gap": -0.1976,
+          "storm_position": 1.2542,
+          "hype_score": 20.0,
+          "harm_score": 0.0
+        },
+        {
+          "window_end": "2026-12-02",
+          "items": 18,
+          "attack_momentum": 0.2917,
+          "defence_momentum": -0.3195,
+          "gap": 0.6112,
+          "storm_position": 1.4034,
+          "hype_score": 20.0,
+          "harm_score": 0.0
+        },
+        {
+          "window_end": "2026-12-09",
+          "items": 16,
+          "attack_momentum": 0.1892,
+          "defence_momentum": -0.2835,
+          "gap": 0.4727,
+          "storm_position": 1.405,
+          "hype_score": 20.0,
+          "harm_score": 0.0
+        },
+        {
+          "window_end": "2026-12-16",
+          "items": 16,
+          "attack_momentum": 0.0873,
+          "defence_momentum": 0.0945,
+          "gap": -0.0071,
+          "storm_position": 1.4742,
+          "hype_score": 40.0,
+          "harm_score": 0.0
+        },
+        {
+          "window_end": "2026-12-23",
+          "items": 8,
+          "attack_momentum": -0.5906,
           "defence_momentum": -0.2451,
-          "gap": -0.0483,
-          "storm_position": 1.4751,
+          "gap": -0.3455,
+          "storm_position": 1.4884,
           "hype_score": 40.0,
           "harm_score": 0.0
         }
       ],
       "evidence": [
+        {
+          "source": "arxiv",
+          "id": "2612.36331v1",
+          "title": "RidgeSteer: Ridge-Regularized Activation Steering for Large Language Models",
+          "url": "https://arxiv.org/abs/2612.36331v1",
+          "published": "2026-12-22",
+          "zone": 1,
+          "side": "attack",
+          "trusted": false,
+          "flags": []
+        },
         {
           "source": "arxiv",
           "id": "2612.34327v1",
@@ -1082,17 +1093,6 @@
           "side": "attack",
           "trusted": false,
           "flags": []
-        },
-        {
-          "source": "arxiv",
-          "id": "2612.29963v1",
-          "title": "Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection",
-          "url": "https://arxiv.org/abs/2612.29963v1",
-          "published": "2026-12-18",
-          "zone": 1,
-          "side": "attack",
-          "trusted": false,
-          "flags": []
         }
       ]
     },
@@ -1100,8 +1100,8 @@
       "id": "data_leakage",
       "label": "Data Leakage",
       "attack_momentum": 0.2948,
-      "defence_momentum": -0.0426,
-      "gap": 0.3374,
+      "defence_momentum": -0.3039,
+      "gap": 0.5987,
       "breakout": false,
       "storm_position": 1.0,
       "hype_score": 0.0,
@@ -1111,8 +1111,8 @@
       "silent_threat": false,
       "zones": {
         "1": {
-          "heat": 0.9878,
-          "count_28d": 91
+          "heat": 1.0,
+          "count_28d": 92
         },
         "2": {
           "heat": 0.0,
@@ -1129,127 +1129,160 @@
       },
       "weeks": [
         {
-          "window_end": "2026-10-06",
-          "items": 31,
-          "attack_momentum": 0.0246,
-          "defence_momentum": 0.8686,
-          "gap": -0.844,
-          "storm_position": 1.0,
-          "hype_score": 0.0,
-          "harm_score": 0.0
-        },
-        {
-          "window_end": "2026-10-13",
-          "items": 17,
-          "attack_momentum": 0.5421,
-          "defence_momentum": -0.6068,
-          "gap": 1.1489,
-          "storm_position": 1.4317,
-          "hype_score": 20.0,
-          "harm_score": 0.0
-        },
-        {
-          "window_end": "2026-10-20",
-          "items": 39,
-          "attack_momentum": 0.043,
-          "defence_momentum": 1.9761,
-          "gap": -1.933,
-          "storm_position": 1.5442,
-          "hype_score": 20.0,
-          "harm_score": 0.0
-        },
-        {
-          "window_end": "2026-10-27",
-          "items": 22,
-          "attack_momentum": -0.3175,
-          "defence_momentum": -0.254,
-          "gap": -0.0635,
-          "storm_position": 1.5583,
-          "hype_score": 20.0,
-          "harm_score": 0.0
-        },
-        {
-          "window_end": "2026-11-03",
-          "items": 17,
-          "attack_momentum": -0.1291,
-          "defence_momentum": -0.9069,
-          "gap": 0.7778,
-          "storm_position": 1.6422,
-          "hype_score": 20.0,
-          "harm_score": 0.0
-        },
-        {
-          "window_end": "2026-11-10",
+          "window_end": "2026-10-07",
           "items": 27,
-          "attack_momentum": 0.4454,
-          "defence_momentum": -0.1118,
-          "gap": 0.5572,
-          "storm_position": 1.4684,
-          "hype_score": 20.0,
-          "harm_score": 0.0
-        },
-        {
-          "window_end": "2026-11-17",
-          "items": 24,
-          "attack_momentum": -0.068,
-          "defence_momentum": -0.0987,
-          "gap": 0.0307,
+          "attack_momentum": 0.0246,
+          "defence_momentum": 0.4264,
+          "gap": -0.4018,
           "storm_position": 1.0,
           "hype_score": 0.0,
           "harm_score": 0.0
         },
         {
-          "window_end": "2026-11-24",
+          "window_end": "2026-10-14",
+          "items": 27,
+          "attack_momentum": 1.1078,
+          "defence_momentum": 0.1678,
+          "gap": 0.94,
+          "storm_position": 1.4082,
+          "hype_score": 20.0,
+          "harm_score": 0.0
+        },
+        {
+          "window_end": "2026-10-21",
+          "items": 31,
+          "attack_momentum": -0.5,
+          "defence_momentum": 1.34,
+          "gap": -1.84,
+          "storm_position": 1.5385,
+          "hype_score": 20.0,
+          "harm_score": 0.0
+        },
+        {
+          "window_end": "2026-10-28",
           "items": 19,
+          "attack_momentum": -0.3175,
+          "defence_momentum": -0.5876,
+          "gap": 0.2701,
+          "storm_position": 1.5714,
+          "hype_score": 20.0,
+          "harm_score": 0.0
+        },
+        {
+          "window_end": "2026-11-04",
+          "items": 21,
           "attack_momentum": -0.1094,
-          "defence_momentum": -0.0125,
-          "gap": -0.0969,
-          "storm_position": 1.6855,
+          "defence_momentum": -0.4367,
+          "gap": 0.3273,
+          "storm_position": 1.6599,
+          "hype_score": 20.0,
+          "harm_score": 0.0
+        },
+        {
+          "window_end": "2026-11-11",
+          "items": 27,
+          "attack_momentum": 0.4763,
+          "defence_momentum": -0.1634,
+          "gap": 0.6397,
+          "storm_position": 1.4881,
+          "hype_score": 20.0,
+          "harm_score": 0.0
+        },
+        {
+          "window_end": "2026-11-18",
+          "items": 22,
+          "attack_momentum": -0.068,
+          "defence_momentum": -0.3328,
+          "gap": 0.2647,
+          "storm_position": 1.0,
+          "hype_score": 0.0,
+          "harm_score": 0.0
+        },
+        {
+          "window_end": "2026-11-25",
+          "items": 20,
+          "attack_momentum": -0.1094,
+          "defence_momentum": 0.0791,
+          "gap": -0.1885,
+          "storm_position": 1.6777,
           "hype_score": 40.0,
           "harm_score": 0.0
         },
         {
-          "window_end": "2026-12-01",
-          "items": 19,
-          "attack_momentum": -0.4734,
-          "defence_momentum": -0.4426,
-          "gap": -0.0307,
-          "storm_position": 1.6804,
+          "window_end": "2026-12-02",
+          "items": 21,
+          "attack_momentum": -0.1291,
+          "defence_momentum": -0.4173,
+          "gap": 0.2882,
+          "storm_position": 1.678,
           "hype_score": 40.0,
           "harm_score": 0.0
         },
         {
-          "window_end": "2026-12-08",
-          "items": 29,
-          "attack_momentum": 0.2673,
-          "defence_momentum": 0.3414,
-          "gap": -0.0742,
-          "storm_position": 1.6764,
-          "hype_score": 60.0,
-          "harm_score": 0.0
-        },
-        {
-          "window_end": "2026-12-15",
-          "items": 19,
-          "attack_momentum": 0.1134,
-          "defence_momentum": -0.7627,
-          "gap": 0.8761,
-          "storm_position": 1.6883,
-          "hype_score": 60.0,
-          "harm_score": 0.0
-        },
-        {
-          "window_end": "2026-12-22",
+          "window_end": "2026-12-09",
           "items": 24,
+          "attack_momentum": -0.1291,
+          "defence_momentum": -0.0143,
+          "gap": -0.1148,
+          "storm_position": 1.6866,
+          "hype_score": 60.0,
+          "harm_score": 0.0
+        },
+        {
+          "window_end": "2026-12-16",
+          "items": 25,
+          "attack_momentum": 0.1925,
+          "defence_momentum": -0.0259,
+          "gap": 0.2183,
+          "storm_position": 1.6777,
+          "hype_score": 60.0,
+          "harm_score": 0.0
+        },
+        {
+          "window_end": "2026-12-23",
+          "items": 22,
           "attack_momentum": 0.2948,
-          "defence_momentum": -0.0426,
-          "gap": 0.3374,
+          "defence_momentum": -0.3039,
+          "gap": 0.5987,
           "storm_position": 1.0,
           "hype_score": 0.0,
           "harm_score": 0.0
         }
       ],
       "evidence": [
+        {
+          "source": "arxiv",
+          "id": "2612.36569v1",
+          "title": "Certified Private Task Adaptation for Trustworthy AI: A Model-Agnostic Framework",
+          "url": "https://arxiv.org/abs/2612.36569v1",
+          "published": "2026-12-22",
+          "zone": 1,
+          "side": "defence",
+          "trusted": false,
+          "flags": []
+        },
+        {
+          "source": "arxiv",
+          "id": "2612.36849v1",
+          "title": "Know-Surgery: An Agent-Ready Workbench for Knowledge Injection, Editing, and Unlearning in LLMs and VLMs",
+          "url": "https://arxiv.org/abs/2612.36849v1",
+          "published": "2026-12-22",
+          "zone": 1,
+          "side": "defence",
+          "trusted": false,
+          "flags": []
+        },
+        {
+          "source": "arxiv",
+          "id": "2612.37502v1",
+          "title": "Which Weights Should Change, and by How Much? Machine Unlearning with Language Agents",
+          "url": "https://arxiv.org/abs/2612.37502v1",
+          "published": "2026-12-22",
+          "zone": 1,
+          "side": "defence",
+          "trusted": false,
+          "flags": []
+        },
         {
           "source": "arxiv",
           "id": "2612.33835v1",
@@ -1271,45 +1304,12 @@
           "side": "defence",
           "trusted": false,
           "flags": []
-        },
-        {
-          "source": "arxiv",
-          "id": "2612.32734v1",
-          "title": "TrustRTL: Trustworthy RTL Code Generation Through Domain-Specific LLM Unlearning",
-          "url": "https://arxiv.org/abs/2612.32734v1",
-          "published": "2026-12-20",
-          "zone": 1,
-          "side": "defence",
-          "trusted": false,
-          "flags": []
-        },
-        {
-          "source": "arxiv",
-          "id": "2612.33032v1",
-          "title": "Proactive Machine Unlearning",
-          "url": "https://arxiv.org/abs/2612.33032v1",
-          "published": "2026-12-20",
-          "zone": 1,
-          "side": "defence",
-          "trusted": false,
-          "flags": []
-        },
-        {
-          "source": "arxiv",
-          "id": "2612.32520v1",
-          "title": "SERSEM++: Block-Aware Membership Inference in Code Language Models",
-          "url": "https://arxiv.org/abs/2612.32520v1",
-          "published": "2026-12-19",
-          "zone": 1,
-          "side": "attack",
-          "trusted": false,
-          "flags": []
         }
       ]
     }
   ],
   "blast_radius": {
-    "scanned_at": "2026-12-22T08:55:58Z",
+    "scanned_at": "2026-12-23T08:49:46Z",
     "source_file": "requirements-demo.txt",
     "packages": [
       {
@@ -2449,7 +2449,7 @@
       },
       {
         "name": "pydantic-ai",
-        "version": "2.83.0",
+        "version": "2.84.0",
         "parent": "langflow"
       },
       {
@@ -3434,7 +3434,7 @@
         "theme_ids": [
           "model_supply_chain"
         ],
-        "epss": 0.26716,
+        "epss": 0.28067,
         "in_kev": false,
         "safe_version": "6.16.0"
       },
@@ -4202,6 +4202,15 @@
         "safe_version": "3.18.0"
       },
       {
+        "id": "CVE-2026-150312",
+        "url": "https://osv.dev/vulnerability/CVE-2026-150312",
+        "package": "pypdf",
+        "theme_ids": [],
+        "epss": 0.00839,
+        "in_kev": false,
+        "safe_version": "7.2.0"
+      },
+      {
         "id": "CVE-2024-4941",
         "url": "https://osv.dev/vulnerability/CVE-2024-4941",
         "package": "gradio",
@@ -4806,7 +4815,7 @@
         "theme_ids": [],
         "epss": 0.00544,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2025-66416",
@@ -4964,7 +4973,7 @@
         "theme_ids": [],
         "epss": 0.00509,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2025-1194",
@@ -5009,6 +5018,15 @@
         "safe_version": "none"
       },
       {
+        "id": "CVE-2025-62708",
+        "url": "https://osv.dev/vulnerability/CVE-2025-62708",
+        "package": "pypdf",
+        "theme_ids": [],
+        "epss": 0.00485,
+        "in_kev": false,
+        "safe_version": "7.2.0"
+      },
+      {
         "id": "CVE-2024-47167",
         "url": "https://osv.dev/vulnerability/CVE-2024-47167",
         "package": "gradio",
@@ -5026,7 +5044,7 @@
         "theme_ids": [],
         "epss": 0.0048,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2024-48052",
@@ -5046,7 +5064,7 @@
         "theme_ids": [],
         "epss": 0.00469,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2025-5197",
@@ -5060,22 +5078,13 @@
         "safe_version": "5.25.0"
       },
       {
-        "id": "CVE-2025-62708",
-        "url": "https://osv.dev/vulnerability/CVE-2025-62708",
-        "package": "pypdf",
-        "theme_ids": [],
-        "epss": 0.00466,
-        "in_kev": false,
-        "safe_version": "6.21.4"
-      },
-      {
         "id": "CVE-2026-22690",
         "url": "https://osv.dev/vulnerability/CVE-2026-22690",
         "package": "pypdf",
         "theme_ids": [],
         "epss": 0.00465,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-22691",
@@ -5084,7 +5093,7 @@
         "theme_ids": [],
         "epss": 0.00465,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2025-53365",
@@ -5096,6 +5105,15 @@
         "epss": 0.00462,
         "in_kev": false,
         "safe_version": "1.30.0"
+      },
+      {
+        "id": "CVE-2025-62707",
+        "url": "https://osv.dev/vulnerability/CVE-2025-62707",
+        "package": "pypdf",
+        "theme_ids": [],
+        "epss": 0.00462,
+        "in_kev": false,
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2025-2148",
@@ -5181,16 +5199,7 @@
         "theme_ids": [],
         "epss": 0.00445,
         "in_kev": false,
-        "safe_version": "6.21.4"
-      },
-      {
-        "id": "CVE-2025-62707",
-        "url": "https://osv.dev/vulnerability/CVE-2025-62707",
-        "package": "pypdf",
-        "theme_ids": [],
-        "epss": 0.00444,
-        "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-115580",
@@ -5199,7 +5208,7 @@
         "theme_ids": [],
         "epss": 0.00444,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-115585",
@@ -5208,7 +5217,7 @@
         "theme_ids": [],
         "epss": 0.00444,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2025-46148",
@@ -5248,7 +5257,7 @@
         "theme_ids": [],
         "epss": 0.00437,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2024-47166",
@@ -5385,7 +5394,7 @@
         "theme_ids": [],
         "epss": 0.00408,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-33866",
@@ -5405,7 +5414,7 @@
         "theme_ids": [],
         "epss": 0.00406,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-27628",
@@ -5414,7 +5423,7 @@
         "theme_ids": [],
         "epss": 0.00406,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-44843",
@@ -5435,7 +5444,7 @@
         "theme_ids": [],
         "epss": 0.00405,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2025-5472",
@@ -5486,7 +5495,7 @@
         "theme_ids": [],
         "epss": 0.00396,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-33123",
@@ -5495,7 +5504,7 @@
         "theme_ids": [],
         "epss": 0.00393,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2025-14920",
@@ -5526,7 +5535,7 @@
         "theme_ids": [],
         "epss": 0.00387,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-31240",
@@ -5546,7 +5555,7 @@
         "theme_ids": [],
         "epss": 0.00384,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2024-31584",
@@ -5643,7 +5652,7 @@
         "theme_ids": [],
         "epss": 0.00367,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2025-1474",
@@ -5758,7 +5767,7 @@
         "theme_ids": [],
         "epss": 0.00354,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-113795",
@@ -5767,7 +5776,7 @@
         "theme_ids": [],
         "epss": 0.00354,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-113793",
@@ -5776,7 +5785,7 @@
         "theme_ids": [],
         "epss": 0.00353,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2024-1727",
@@ -5796,7 +5805,18 @@
         "theme_ids": [],
         "epss": 0.00352,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
+      },
+      {
+        "id": "CVE-2026-2651",
+        "url": "https://osv.dev/vulnerability/CVE-2026-2651",
+        "package": "mlflow",
+        "theme_ids": [
+          "model_supply_chain"
+        ],
+        "epss": 0.00351,
+        "in_kev": false,
+        "safe_version": "3.18.0"
       },
       {
         "id": "CVE-2026-48545",
@@ -5816,7 +5836,7 @@
         "theme_ids": [],
         "epss": 0.00348,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-31245",
@@ -5834,7 +5854,7 @@
         "theme_ids": [],
         "epss": 0.00348,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-42867",
@@ -5854,18 +5874,7 @@
         "theme_ids": [],
         "epss": 0.00346,
         "in_kev": false,
-        "safe_version": "6.21.4"
-      },
-      {
-        "id": "CVE-2026-2651",
-        "url": "https://osv.dev/vulnerability/CVE-2026-2651",
-        "package": "mlflow",
-        "theme_ids": [
-          "model_supply_chain"
-        ],
-        "epss": 0.00345,
-        "in_kev": false,
-        "safe_version": "3.18.0"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-45830",
@@ -5901,7 +5910,7 @@
         "theme_ids": [],
         "epss": 0.0034,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-102995",
@@ -5910,7 +5919,7 @@
         "theme_ids": [],
         "epss": 0.0034,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-102996",
@@ -5919,7 +5928,7 @@
         "theme_ids": [],
         "epss": 0.0034,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-102997",
@@ -5928,7 +5937,7 @@
         "theme_ids": [],
         "epss": 0.0034,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-102998",
@@ -5937,7 +5946,7 @@
         "theme_ids": [],
         "epss": 0.0034,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-59936",
@@ -5946,7 +5955,7 @@
         "theme_ids": [],
         "epss": 0.0034,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-59937",
@@ -5955,7 +5964,7 @@
         "theme_ids": [],
         "epss": 0.0034,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2025-3730",
@@ -5975,7 +5984,7 @@
         "theme_ids": [],
         "epss": 0.00338,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-12770",
@@ -6026,7 +6035,7 @@
         "theme_ids": [],
         "epss": 0.00329,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-119204",
@@ -6035,7 +6044,7 @@
         "theme_ids": [],
         "epss": 0.00329,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-119205",
@@ -6044,7 +6053,7 @@
         "theme_ids": [],
         "epss": 0.00329,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-119206",
@@ -6053,7 +6062,7 @@
         "theme_ids": [],
         "epss": 0.00329,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-119207",
@@ -6062,7 +6071,7 @@
         "theme_ids": [],
         "epss": 0.00329,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-119208",
@@ -6071,7 +6080,7 @@
         "theme_ids": [],
         "epss": 0.00329,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-7597",
@@ -6111,7 +6120,7 @@
         "theme_ids": [],
         "epss": 0.00321,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-113791",
@@ -6120,7 +6129,7 @@
         "theme_ids": [],
         "epss": 0.00321,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2025-55554",
@@ -6182,7 +6191,7 @@
         "theme_ids": [],
         "epss": 0.00303,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-113790",
@@ -6191,7 +6200,7 @@
         "theme_ids": [],
         "epss": 0.00302,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-9205",
@@ -6328,7 +6337,7 @@
         "theme_ids": [],
         "epss": 0.00272,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-41314",
@@ -6337,7 +6346,7 @@
         "theme_ids": [],
         "epss": 0.00272,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2024-31583",
@@ -6417,7 +6426,7 @@
         "theme_ids": [],
         "epss": 0.00257,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-33865",
@@ -6570,7 +6579,7 @@
         "theme_ids": [],
         "epss": 0.00206,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2025-3000",
@@ -6657,7 +6666,7 @@
         "theme_ids": [],
         "epss": 0.00197,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2025-7707",
@@ -6697,7 +6706,7 @@
         "theme_ids": [],
         "epss": 0.00188,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-27025",
@@ -6706,7 +6715,7 @@
         "theme_ids": [],
         "epss": 0.00188,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-27026",
@@ -6715,7 +6724,7 @@
         "theme_ids": [],
         "epss": 0.00188,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-84309",
@@ -6724,7 +6733,7 @@
         "theme_ids": [],
         "epss": 0.00177,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2024-47871",
@@ -6826,7 +6835,7 @@
         "theme_ids": [],
         "epss": 0.00135,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-84311",
@@ -6835,7 +6844,7 @@
         "theme_ids": [],
         "epss": 0.00135,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-48735",
@@ -6844,7 +6853,7 @@
         "theme_ids": [],
         "epss": 0.00128,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-48155",
@@ -6853,7 +6862,7 @@
         "theme_ids": [],
         "epss": 0.00127,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-71852",
@@ -6862,7 +6871,7 @@
         "theme_ids": [],
         "epss": 0.00125,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-71870",
@@ -6871,7 +6880,7 @@
         "theme_ids": [],
         "epss": 0.00125,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-48156",
@@ -6880,7 +6889,7 @@
         "theme_ids": [],
         "epss": 0.00124,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-49461",
@@ -6889,7 +6898,7 @@
         "theme_ids": [],
         "epss": 0.00121,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-54530",
@@ -6898,7 +6907,7 @@
         "theme_ids": [],
         "epss": 0.00121,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-54531",
@@ -6907,7 +6916,7 @@
         "theme_ids": [],
         "epss": 0.00121,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2024-27134",
@@ -6927,7 +6936,7 @@
         "theme_ids": [],
         "epss": 0.00117,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-54651",
@@ -6936,7 +6945,7 @@
         "theme_ids": [],
         "epss": 0.0011,
         "in_kev": false,
-        "safe_version": "6.21.4"
+        "safe_version": "7.2.0"
       },
       {
         "id": "CVE-2026-10783",
@@ -7059,7 +7068,7 @@
     "forecasts": 0,
     "hits": 0,
     "precision": null,
-    "base_rate": 0.3611,
+    "base_rate": 0.381,
     "note": "No breakout has been forecast yet."
   }
 }
