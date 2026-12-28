@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-27T08:45:30Z",
+  "scanned_at": "2026-12-28T09:50:36Z",
   "source_file": "requirements-demo.txt",
   "packages": [
     {
@@ -3540,6 +3540,17 @@
       "safe_version": "0.13.0"
     },
     {
+      "id": "CVE-2025-55558",
+      "url": "https://osv.dev/vulnerability/CVE-2025-55558",
+      "package": "torch",
+      "theme_ids": [
+        "model_supply_chain"
+      ],
+      "epss": 0.00539,
+      "in_kev": false,
+      "safe_version": "2.13.0"
+    },
+    {
       "id": "CVE-2025-3264",
       "url": "https://osv.dev/vulnerability/CVE-2025-3264",
       "package": "transformers",
@@ -3677,17 +3688,6 @@
       "safe_version": "5.25.0"
     },
     {
-      "id": "CVE-2025-55558",
-      "url": "https://osv.dev/vulnerability/CVE-2025-55558",
-      "package": "torch",
-      "theme_ids": [
-        "model_supply_chain"
-      ],
-      "epss": 0.00502,
-      "in_kev": false,
-      "safe_version": "2.13.0"
-    },
-    {
       "id": "CVE-2024-1729",
       "url": "https://osv.dev/vulnerability/CVE-2024-1729",
       "package": "gradio",
@@ -3697,6 +3697,39 @@
       "epss": 0.00497,
       "in_kev": false,
       "safe_version": "6.16.0"
+    },
+    {
+      "id": "CVE-2025-55553",
+      "url": "https://osv.dev/vulnerability/CVE-2025-55553",
+      "package": "torch",
+      "theme_ids": [
+        "model_supply_chain"
+      ],
+      "epss": 0.00488,
+      "in_kev": false,
+      "safe_version": "2.13.0"
+    },
+    {
+      "id": "CVE-2025-55557",
+      "url": "https://osv.dev/vulnerability/CVE-2025-55557",
+      "package": "torch",
+      "theme_ids": [
+        "model_supply_chain"
+      ],
+      "epss": 0.00488,
+      "in_kev": false,
+      "safe_version": "2.13.0"
+    },
+    {
+      "id": "CVE-2025-55560",
+      "url": "https://osv.dev/vulnerability/CVE-2025-55560",
+      "package": "torch",
+      "theme_ids": [
+        "model_supply_chain"
+      ],
+      "epss": 0.00488,
+      "in_kev": false,
+      "safe_version": "2.13.0"
     },
     {
       "id": "CVE-2026-111186",
@@ -3715,6 +3748,17 @@
       "epss": 0.00485,
       "in_kev": false,
       "safe_version": "7.2.0"
+    },
+    {
+      "id": "CVE-2025-55551",
+      "url": "https://osv.dev/vulnerability/CVE-2025-55551",
+      "package": "torch",
+      "theme_ids": [
+        "model_supply_chain"
+      ],
+      "epss": 0.00482,
+      "in_kev": false,
+      "safe_version": "2.13.0"
     },
     {
       "id": "CVE-2024-47167",
@@ -3737,6 +3781,26 @@
       "safe_version": "7.2.0"
     },
     {
+      "id": "CVE-2025-46148",
+      "url": "https://osv.dev/vulnerability/CVE-2025-46148",
+      "package": "torch",
+      "theme_ids": [
+        "model_supply_chain"
+      ],
+      "epss": 0.00476,
+      "in_kev": false,
+      "safe_version": "2.13.0"
+    },
+    {
+      "id": "CVE-2026-28351",
+      "url": "https://osv.dev/vulnerability/CVE-2026-28351",
+      "package": "pypdf",
+      "theme_ids": [],
+      "epss": 0.00473,
+      "in_kev": false,
+      "safe_version": "7.2.0"
+    },
+    {
       "id": "CVE-2024-48052",
       "url": "https://osv.dev/vulnerability/CVE-2024-48052",
       "package": "gradio",
@@ -3748,8 +3812,17 @@
       "safe_version": "6.16.0"
     },
     {
-      "id": "CVE-2026-28351",
-      "url": "https://osv.dev/vulnerability/CVE-2026-28351",
+      "id": "CVE-2026-22690",
+      "url": "https://osv.dev/vulnerability/CVE-2026-22690",
+      "package": "pypdf",
+      "theme_ids": [],
+      "epss": 0.00469,
+      "in_kev": false,
+      "safe_version": "7.2.0"
+    },
+    {
+      "id": "CVE-2026-22691",
+      "url": "https://osv.dev/vulnerability/CVE-2026-22691",
       "package": "pypdf",
       "theme_ids": [],
       "epss": 0.00469,
@@ -3768,22 +3841,15 @@
       "safe_version": "5.25.0"
     },
     {
-      "id": "CVE-2026-22690",
-      "url": "https://osv.dev/vulnerability/CVE-2026-22690",
-      "package": "pypdf",
-      "theme_ids": [],
-      "epss": 0.00465,
+      "id": "CVE-2025-55552",
+      "url": "https://osv.dev/vulnerability/CVE-2025-55552",
+      "package": "torch",
+      "theme_ids": [
+        "model_supply_chain"
+      ],
+      "epss": 0.00464,
       "in_kev": false,
-      "safe_version": "7.2.0"
-    },
-    {
-      "id": "CVE-2026-22691",
-      "url": "https://osv.dev/vulnerability/CVE-2026-22691",
-      "package": "pypdf",
-      "theme_ids": [],
-      "epss": 0.00465,
-      "in_kev": false,
-      "safe_version": "7.2.0"
+      "safe_version": "2.13.0"
     },
     {
       "id": "CVE-2025-52967",
@@ -3828,39 +3894,6 @@
       "safe_version": "2.13.0"
     },
     {
-      "id": "CVE-2025-55553",
-      "url": "https://osv.dev/vulnerability/CVE-2025-55553",
-      "package": "torch",
-      "theme_ids": [
-        "model_supply_chain"
-      ],
-      "epss": 0.00454,
-      "in_kev": false,
-      "safe_version": "2.13.0"
-    },
-    {
-      "id": "CVE-2025-55557",
-      "url": "https://osv.dev/vulnerability/CVE-2025-55557",
-      "package": "torch",
-      "theme_ids": [
-        "model_supply_chain"
-      ],
-      "epss": 0.00454,
-      "in_kev": false,
-      "safe_version": "2.13.0"
-    },
-    {
-      "id": "CVE-2025-55560",
-      "url": "https://osv.dev/vulnerability/CVE-2025-55560",
-      "package": "torch",
-      "theme_ids": [
-        "model_supply_chain"
-      ],
-      "epss": 0.00454,
-      "in_kev": false,
-      "safe_version": "2.13.0"
-    },
-    {
       "id": "CVE-2025-6051",
       "url": "https://osv.dev/vulnerability/CVE-2025-6051",
       "package": "transformers",
@@ -3870,17 +3903,6 @@
       "epss": 0.00453,
       "in_kev": false,
       "safe_version": "5.25.0"
-    },
-    {
-      "id": "CVE-2025-55551",
-      "url": "https://osv.dev/vulnerability/CVE-2025-55551",
-      "package": "torch",
-      "theme_ids": [
-        "model_supply_chain"
-      ],
-      "epss": 0.00448,
-      "in_kev": false,
-      "safe_version": "2.13.0"
     },
     {
       "id": "CVE-2026-24688",
@@ -3919,17 +3941,6 @@
       "epss": 0.00444,
       "in_kev": false,
       "safe_version": "7.2.0"
-    },
-    {
-      "id": "CVE-2025-46148",
-      "url": "https://osv.dev/vulnerability/CVE-2025-46148",
-      "package": "torch",
-      "theme_ids": [
-        "model_supply_chain"
-      ],
-      "epss": 0.00443,
-      "in_kev": false,
-      "safe_version": "2.13.0"
     },
     {
       "id": "CVE-2024-3099",
@@ -3990,17 +4001,6 @@
       "epss": 0.00433,
       "in_kev": false,
       "safe_version": "1.10.3"
-    },
-    {
-      "id": "CVE-2025-55552",
-      "url": "https://osv.dev/vulnerability/CVE-2025-55552",
-      "package": "torch",
-      "theme_ids": [
-        "model_supply_chain"
-      ],
-      "epss": 0.00432,
-      "in_kev": false,
-      "safe_version": "2.13.0"
     },
     {
       "id": "CVE-2025-3777",
@@ -4462,6 +4462,15 @@
       "safe_version": "1.10.3"
     },
     {
+      "id": "CVE-2026-7597",
+      "url": "https://osv.dev/vulnerability/CVE-2026-7597",
+      "package": "mem0ai",
+      "theme_ids": [],
+      "epss": 0.00356,
+      "in_kev": false,
+      "safe_version": "2.0.18"
+    },
+    {
       "id": "CVE-2026-113794",
       "url": "https://osv.dev/vulnerability/CVE-2026-113794",
       "package": "pypdf",
@@ -4583,6 +4592,17 @@
       "epss": 0.00345,
       "in_kev": false,
       "safe_version": "none"
+    },
+    {
+      "id": "CVE-2025-55554",
+      "url": "https://osv.dev/vulnerability/CVE-2025-55554",
+      "package": "torch",
+      "theme_ids": [
+        "model_supply_chain"
+      ],
+      "epss": 0.00343,
+      "in_kev": false,
+      "safe_version": "2.13.0"
     },
     {
       "id": "CVE-2026-59819",
@@ -4773,15 +4793,6 @@
       "safe_version": "7.2.0"
     },
     {
-      "id": "CVE-2026-7597",
-      "url": "https://osv.dev/vulnerability/CVE-2026-7597",
-      "package": "mem0ai",
-      "theme_ids": [],
-      "epss": 0.00327,
-      "in_kev": false,
-      "safe_version": "2.0.18"
-    },
-    {
       "id": "CVE-2026-6596",
       "url": "https://osv.dev/vulnerability/CVE-2026-6596",
       "package": "langflow-base",
@@ -4820,17 +4831,6 @@
       "epss": 0.00321,
       "in_kev": false,
       "safe_version": "7.2.0"
-    },
-    {
-      "id": "CVE-2025-55554",
-      "url": "https://osv.dev/vulnerability/CVE-2025-55554",
-      "package": "torch",
-      "theme_ids": [
-        "model_supply_chain"
-      ],
-      "epss": 0.0032,
-      "in_kev": false,
-      "safe_version": "2.13.0"
     },
     {
       "id": "CVE-2026-52869",
