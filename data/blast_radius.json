@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-30T09:25:43Z",
+  "scanned_at": "2026-12-31T09:23:05Z",
   "source_file": "requirements-demo.txt",
   "packages": [
     {
@@ -859,7 +859,7 @@
     },
     {
       "name": "ag2",
-      "version": "1.4.4",
+      "version": "1.4.5",
       "parent": "langflow"
     },
     {
@@ -5128,6 +5128,17 @@
       "safe_version": "7.2.0"
     },
     {
+      "id": "CVE-2026-3198",
+      "url": "https://osv.dev/vulnerability/CVE-2026-3198",
+      "package": "mlflow",
+      "theme_ids": [
+        "model_supply_chain"
+      ],
+      "epss": 0.00253,
+      "in_kev": false,
+      "safe_version": "3.18.0"
+    },
+    {
       "id": "CVE-2026-33865",
       "url": "https://osv.dev/vulnerability/CVE-2026-33865",
       "package": "mlflow",
@@ -5146,17 +5157,6 @@
       "epss": 0.00251,
       "in_kev": false,
       "safe_version": "0.8.18"
-    },
-    {
-      "id": "CVE-2026-3198",
-      "url": "https://osv.dev/vulnerability/CVE-2026-3198",
-      "package": "mlflow",
-      "theme_ids": [
-        "model_supply_chain"
-      ],
-      "epss": 0.00244,
-      "in_kev": false,
-      "safe_version": "3.18.0"
     },
     {
       "id": "CVE-2025-10279",
