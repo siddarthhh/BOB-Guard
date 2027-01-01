@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-31T09:23:05Z",
+  "scanned_at": "2027-01-01T09:46:47Z",
   "source_file": "requirements-demo.txt",
   "packages": [
     {
@@ -3208,15 +3208,6 @@
       "safe_version": "3.18.0"
     },
     {
-      "id": "CVE-2026-35030",
-      "url": "https://osv.dev/vulnerability/CVE-2026-35030",
-      "package": "litellm",
-      "theme_ids": [],
-      "epss": 0.00696,
-      "in_kev": false,
-      "safe_version": "1.101.3"
-    },
-    {
       "id": "CVE-2024-6838",
       "url": "https://osv.dev/vulnerability/CVE-2024-6838",
       "package": "mlflow",
@@ -3301,6 +3292,15 @@
       "safe_version": "1.101.3"
     },
     {
+      "id": "CVE-2026-35030",
+      "url": "https://osv.dev/vulnerability/CVE-2026-35030",
+      "package": "litellm",
+      "theme_ids": [],
+      "epss": 0.00685,
+      "in_kev": false,
+      "safe_version": "1.101.3"
+    },
+    {
       "id": "CVE-2024-2057",
       "url": "https://osv.dev/vulnerability/CVE-2024-2057",
       "package": "langchain-community",
@@ -3351,7 +3351,7 @@
       "theme_ids": [
         "model_supply_chain"
       ],
-      "epss": 0.00627,
+      "epss": 0.00633,
       "in_kev": false,
       "safe_version": "5.25.0"
     },
@@ -3362,7 +3362,7 @@
       "theme_ids": [
         "model_supply_chain"
       ],
-      "epss": 0.00625,
+      "epss": 0.0063,
       "in_kev": false,
       "safe_version": "5.25.0"
     },
@@ -3455,6 +3455,17 @@
       "safe_version": "5.25.0"
     },
     {
+      "id": "CVE-2026-5241",
+      "url": "https://osv.dev/vulnerability/CVE-2026-5241",
+      "package": "transformers",
+      "theme_ids": [
+        "model_supply_chain"
+      ],
+      "epss": 0.00607,
+      "in_kev": false,
+      "safe_version": "5.25.0"
+    },
+    {
       "id": "CVE-2026-12773",
       "url": "https://osv.dev/vulnerability/CVE-2026-12773",
       "package": "litellm",
@@ -3471,17 +3482,6 @@
       "epss": 0.00599,
       "in_kev": false,
       "safe_version": "5.6.4"
-    },
-    {
-      "id": "CVE-2026-5241",
-      "url": "https://osv.dev/vulnerability/CVE-2026-5241",
-      "package": "transformers",
-      "theme_ids": [
-        "model_supply_chain"
-      ],
-      "epss": 0.00597,
-      "in_kev": false,
-      "safe_version": "5.25.0"
     },
     {
       "id": "CVE-2025-57760",
@@ -3537,6 +3537,28 @@
       "safe_version": "1.30.0"
     },
     {
+      "id": "CVE-2025-3264",
+      "url": "https://osv.dev/vulnerability/CVE-2025-3264",
+      "package": "transformers",
+      "theme_ids": [
+        "model_supply_chain"
+      ],
+      "epss": 0.00543,
+      "in_kev": false,
+      "safe_version": "5.25.0"
+    },
+    {
+      "id": "CVE-2026-4035",
+      "url": "https://osv.dev/vulnerability/CVE-2026-4035",
+      "package": "mlflow",
+      "theme_ids": [
+        "model_supply_chain"
+      ],
+      "epss": 0.00542,
+      "in_kev": false,
+      "safe_version": "3.18.0"
+    },
+    {
       "id": "CVE-2024-12911",
       "url": "https://osv.dev/vulnerability/CVE-2024-12911",
       "package": "llama-index",
@@ -3558,17 +3580,6 @@
       "epss": 0.00539,
       "in_kev": false,
       "safe_version": "2.13.0"
-    },
-    {
-      "id": "CVE-2025-3264",
-      "url": "https://osv.dev/vulnerability/CVE-2025-3264",
-      "package": "transformers",
-      "theme_ids": [
-        "model_supply_chain"
-      ],
-      "epss": 0.00538,
-      "in_kev": false,
-      "safe_version": "5.25.0"
     },
     {
       "id": "CVE-2026-59890",
@@ -3613,24 +3624,13 @@
       "safe_version": "6.16.0"
     },
     {
-      "id": "CVE-2026-4035",
-      "url": "https://osv.dev/vulnerability/CVE-2026-4035",
-      "package": "mlflow",
-      "theme_ids": [
-        "model_supply_chain"
-      ],
-      "epss": 0.00521,
-      "in_kev": false,
-      "safe_version": "3.18.0"
-    },
-    {
       "id": "CVE-2025-3263",
       "url": "https://osv.dev/vulnerability/CVE-2025-3263",
       "package": "transformers",
       "theme_ids": [
         "model_supply_chain"
       ],
-      "epss": 0.00513,
+      "epss": 0.00517,
       "in_kev": false,
       "safe_version": "5.25.0"
     },
@@ -3641,7 +3641,7 @@
       "theme_ids": [
         "model_supply_chain"
       ],
-      "epss": 0.00513,
+      "epss": 0.00517,
       "in_kev": false,
       "safe_version": "5.25.0"
     },
@@ -3781,6 +3781,17 @@
       "safe_version": "6.16.0"
     },
     {
+      "id": "CVE-2025-46148",
+      "url": "https://osv.dev/vulnerability/CVE-2025-46148",
+      "package": "torch",
+      "theme_ids": [
+        "model_supply_chain"
+      ],
+      "epss": 0.0048,
+      "in_kev": false,
+      "safe_version": "2.13.0"
+    },
+    {
       "id": "CVE-2026-40260",
       "url": "https://osv.dev/vulnerability/CVE-2026-40260",
       "package": "pypdf",
@@ -3799,17 +3810,6 @@
       "safe_version": "7.2.0"
     },
     {
-      "id": "CVE-2025-46148",
-      "url": "https://osv.dev/vulnerability/CVE-2025-46148",
-      "package": "torch",
-      "theme_ids": [
-        "model_supply_chain"
-      ],
-      "epss": 0.00476,
-      "in_kev": false,
-      "safe_version": "2.13.0"
-    },
-    {
       "id": "CVE-2026-28351",
       "url": "https://osv.dev/vulnerability/CVE-2026-28351",
       "package": "pypdf",
@@ -3817,6 +3817,17 @@
       "epss": 0.00473,
       "in_kev": false,
       "safe_version": "7.2.0"
+    },
+    {
+      "id": "CVE-2025-5197",
+      "url": "https://osv.dev/vulnerability/CVE-2025-5197",
+      "package": "transformers",
+      "theme_ids": [
+        "model_supply_chain"
+      ],
+      "epss": 0.00472,
+      "in_kev": false,
+      "safe_version": "5.25.0"
     },
     {
       "id": "CVE-2024-48052",
@@ -3846,17 +3857,6 @@
       "epss": 0.00469,
       "in_kev": false,
       "safe_version": "7.2.0"
-    },
-    {
-      "id": "CVE-2025-5197",
-      "url": "https://osv.dev/vulnerability/CVE-2025-5197",
-      "package": "transformers",
-      "theme_ids": [
-        "model_supply_chain"
-      ],
-      "epss": 0.00468,
-      "in_kev": false,
-      "safe_version": "5.25.0"
     },
     {
       "id": "CVE-2025-55552",
@@ -3918,7 +3918,7 @@
       "theme_ids": [
         "model_supply_chain"
       ],
-      "epss": 0.00453,
+      "epss": 0.00457,
       "in_kev": false,
       "safe_version": "5.25.0"
     },
@@ -3992,6 +3992,17 @@
       "safe_version": "none"
     },
     {
+      "id": "CVE-2025-3777",
+      "url": "https://osv.dev/vulnerability/CVE-2025-3777",
+      "package": "transformers",
+      "theme_ids": [
+        "model_supply_chain"
+      ],
+      "epss": 0.00434,
+      "in_kev": false,
+      "safe_version": "5.25.0"
+    },
+    {
       "id": "CVE-2026-111189",
       "url": "https://osv.dev/vulnerability/CVE-2026-111189",
       "package": "orjson",
@@ -4010,17 +4021,6 @@
       "epss": 0.00433,
       "in_kev": false,
       "safe_version": "1.10.3"
-    },
-    {
-      "id": "CVE-2025-3777",
-      "url": "https://osv.dev/vulnerability/CVE-2025-3777",
-      "package": "transformers",
-      "theme_ids": [
-        "model_supply_chain"
-      ],
-      "epss": 0.00431,
-      "in_kev": false,
-      "safe_version": "5.25.0"
     },
     {
       "id": "CVE-2026-55447",
@@ -4585,6 +4585,17 @@
       "safe_version": "1.10.3"
     },
     {
+      "id": "CVE-2025-55554",
+      "url": "https://osv.dev/vulnerability/CVE-2025-55554",
+      "package": "torch",
+      "theme_ids": [
+        "model_supply_chain"
+      ],
+      "epss": 0.00346,
+      "in_kev": false,
+      "safe_version": "2.13.0"
+    },
+    {
       "id": "CVE-2026-102993",
       "url": "https://osv.dev/vulnerability/CVE-2026-102993",
       "package": "pypdf",
@@ -4601,17 +4612,6 @@
       "epss": 0.00345,
       "in_kev": false,
       "safe_version": "none"
-    },
-    {
-      "id": "CVE-2025-55554",
-      "url": "https://osv.dev/vulnerability/CVE-2025-55554",
-      "package": "torch",
-      "theme_ids": [
-        "model_supply_chain"
-      ],
-      "epss": 0.00343,
-      "in_kev": false,
-      "safe_version": "2.13.0"
     },
     {
       "id": "CVE-2026-59819",
@@ -5653,7 +5653,7 @@
       "theme_ids": [
         "model_supply_chain"
       ],
-      "epss": 0.00106,
+      "epss": 0.00108,
       "in_kev": false,
       "safe_version": "6.16.0"
     },
